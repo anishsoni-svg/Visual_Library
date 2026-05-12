@@ -1,0 +1,2936 @@
+{
+  "3-d-view": {
+    "encodedCode": "\\ea01",
+    "prefix": "gh-standard",
+    "className": "gh-standard-3-d-view",
+    "unicode": "&#59905;"
+  },
+  "activity-05": {
+    "encodedCode": "\\ea02",
+    "prefix": "gh-standard",
+    "className": "gh-standard-activity-05",
+    "unicode": "&#59906;"
+  },
+  "activity-circle": {
+    "encodedCode": "\\ea03",
+    "prefix": "gh-standard",
+    "className": "gh-standard-activity-circle",
+    "unicode": "&#59907;"
+  },
+  "activity-spark": {
+    "encodedCode": "\\ea04",
+    "prefix": "gh-standard",
+    "className": "gh-standard-activity-spark",
+    "unicode": "&#59908;"
+  },
+  "add-01": {
+    "encodedCode": "\\ea05",
+    "prefix": "gh-standard",
+    "className": "gh-standard-add-01",
+    "unicode": "&#59909;"
+  },
+  "add-circle": {
+    "encodedCode": "\\ea06",
+    "prefix": "gh-standard",
+    "className": "gh-standard-add-circle",
+    "unicode": "&#59910;"
+  },
+  "add-square": {
+    "encodedCode": "\\ea07",
+    "prefix": "gh-standard",
+    "className": "gh-standard-add-square",
+    "unicode": "&#59911;"
+  },
+  "adjust-position": {
+    "encodedCode": "\\ea08",
+    "prefix": "gh-standard",
+    "className": "gh-standard-adjust-position",
+    "unicode": "&#59912;"
+  },
+  "ai-beautify": {
+    "encodedCode": "\\ea09",
+    "prefix": "gh-standard",
+    "className": "gh-standard-ai-beautify",
+    "unicode": "&#59913;"
+  },
+  "ai-generative": {
+    "encodedCode": "\\ea0a",
+    "prefix": "gh-standard",
+    "className": "gh-standard-ai-generative",
+    "unicode": "&#59914;"
+  },
+  "ai-magic": {
+    "encodedCode": "\\ea0b",
+    "prefix": "gh-standard",
+    "className": "gh-standard-ai-magic",
+    "unicode": "&#59915;"
+  },
+  "alarm-clock": {
+    "encodedCode": "\\ea0c",
+    "prefix": "gh-standard",
+    "className": "gh-standard-alarm-clock",
+    "unicode": "&#59916;"
+  },
+  "album-02": {
+    "encodedCode": "\\ea0d",
+    "prefix": "gh-standard",
+    "className": "gh-standard-album-02",
+    "unicode": "&#59917;"
+  },
+  "alert-02": {
+    "encodedCode": "\\ea0e",
+    "prefix": "gh-standard",
+    "className": "gh-standard-alert-02",
+    "unicode": "&#59918;"
+  },
+  "alert-circle": {
+    "encodedCode": "\\ea0f",
+    "prefix": "gh-standard",
+    "className": "gh-standard-alert-circle",
+    "unicode": "&#59919;"
+  },
+  "all-bookmark": {
+    "encodedCode": "\\ea10",
+    "prefix": "gh-standard",
+    "className": "gh-standard-all-bookmark",
+    "unicode": "&#59920;"
+  },
+  "analytics-01": {
+    "encodedCode": "\\ea11",
+    "prefix": "gh-standard",
+    "className": "gh-standard-analytics-01",
+    "unicode": "&#59921;"
+  },
+  "anchor": {
+    "encodedCode": "\\ea12",
+    "prefix": "gh-standard",
+    "className": "gh-standard-anchor",
+    "unicode": "&#59922;"
+  },
+  "api": {
+    "encodedCode": "\\ea13",
+    "prefix": "gh-standard",
+    "className": "gh-standard-api",
+    "unicode": "&#59923;"
+  },
+  "apple-reminder": {
+    "encodedCode": "\\ea14",
+    "prefix": "gh-standard",
+    "className": "gh-standard-apple-reminder",
+    "unicode": "&#59924;"
+  },
+  "approximately-equal": {
+    "encodedCode": "\\ea15",
+    "prefix": "gh-standard",
+    "className": "gh-standard-approximately-equal",
+    "unicode": "&#59925;"
+  },
+  "arrow-all-direction": {
+    "encodedCode": "\\ea16",
+    "prefix": "gh-standard",
+    "className": "gh-standard-arrow-all-direction",
+    "unicode": "&#59926;"
+  },
+  "arrow-down-01": {
+    "encodedCode": "\\ea17",
+    "prefix": "gh-standard",
+    "className": "gh-standard-arrow-down-01",
+    "unicode": "&#59927;"
+  },
+  "arrow-down-02": {
+    "encodedCode": "\\ea18",
+    "prefix": "gh-standard",
+    "className": "gh-standard-arrow-down-02",
+    "unicode": "&#59928;"
+  },
+  "arrow-down-left-01": {
+    "encodedCode": "\\ea19",
+    "prefix": "gh-standard",
+    "className": "gh-standard-arrow-down-left-01",
+    "unicode": "&#59929;"
+  },
+  "arrow-down-right-01": {
+    "encodedCode": "\\ea1a",
+    "prefix": "gh-standard",
+    "className": "gh-standard-arrow-down-right-01",
+    "unicode": "&#59930;"
+  },
+  "arrow-left-01": {
+    "encodedCode": "\\ea1b",
+    "prefix": "gh-standard",
+    "className": "gh-standard-arrow-left-01",
+    "unicode": "&#59931;"
+  },
+  "arrow-left-right": {
+    "encodedCode": "\\ea1c",
+    "prefix": "gh-standard",
+    "className": "gh-standard-arrow-left-right",
+    "unicode": "&#59932;"
+  },
+  "arrow-right-01": {
+    "encodedCode": "\\ea1d",
+    "prefix": "gh-standard",
+    "className": "gh-standard-arrow-right-01",
+    "unicode": "&#59933;"
+  },
+  "arrow-right-02": {
+    "encodedCode": "\\ea1e",
+    "prefix": "gh-standard",
+    "className": "gh-standard-arrow-right-02",
+    "unicode": "&#59934;"
+  },
+  "arrow-right-double": {
+    "encodedCode": "\\ea1f",
+    "prefix": "gh-standard",
+    "className": "gh-standard-arrow-right-double",
+    "unicode": "&#59935;"
+  },
+  "arrow-shrink-02": {
+    "encodedCode": "\\ea20",
+    "prefix": "gh-standard",
+    "className": "gh-standard-arrow-shrink-02",
+    "unicode": "&#59936;"
+  },
+  "arrow-shrink": {
+    "encodedCode": "\\ea21",
+    "prefix": "gh-standard",
+    "className": "gh-standard-arrow-shrink",
+    "unicode": "&#59937;"
+  },
+  "arrow-up-01": {
+    "encodedCode": "\\ea22",
+    "prefix": "gh-standard",
+    "className": "gh-standard-arrow-up-01",
+    "unicode": "&#59938;"
+  },
+  "arrow-up-02": {
+    "encodedCode": "\\ea23",
+    "prefix": "gh-standard",
+    "className": "gh-standard-arrow-up-02",
+    "unicode": "&#59939;"
+  },
+  "arrow-up-down": {
+    "encodedCode": "\\ea24",
+    "prefix": "gh-standard",
+    "className": "gh-standard-arrow-up-down",
+    "unicode": "&#59940;"
+  },
+  "arrow-up-left-01": {
+    "encodedCode": "\\ea25",
+    "prefix": "gh-standard",
+    "className": "gh-standard-arrow-up-left-01",
+    "unicode": "&#59941;"
+  },
+  "arrow-up-right-01": {
+    "encodedCode": "\\ea26",
+    "prefix": "gh-standard",
+    "className": "gh-standard-arrow-up-right-01",
+    "unicode": "&#59942;"
+  },
+  "arrow-up-right-stack": {
+    "encodedCode": "\\ea27",
+    "prefix": "gh-standard",
+    "className": "gh-standard-arrow-up-right-stack",
+    "unicode": "&#59943;"
+  },
+  "arrow-vertical": {
+    "encodedCode": "\\ea28",
+    "prefix": "gh-standard",
+    "className": "gh-standard-arrow-vertical",
+    "unicode": "&#59944;"
+  },
+  "at": {
+    "encodedCode": "\\ea29",
+    "prefix": "gh-standard",
+    "className": "gh-standard-at",
+    "unicode": "&#59945;"
+  },
+  "atm-02": {
+    "encodedCode": "\\ea2a",
+    "prefix": "gh-standard",
+    "className": "gh-standard-atm-02",
+    "unicode": "&#59946;"
+  },
+  "attachment-01": {
+    "encodedCode": "\\ea2b",
+    "prefix": "gh-standard",
+    "className": "gh-standard-attachment-01",
+    "unicode": "&#59947;"
+  },
+  "attachment": {
+    "encodedCode": "\\ea2c",
+    "prefix": "gh-standard",
+    "className": "gh-standard-attachment",
+    "unicode": "&#59948;"
+  },
+  "audio-wave-01": {
+    "encodedCode": "\\ea2d",
+    "prefix": "gh-standard",
+    "className": "gh-standard-audio-wave-01",
+    "unicode": "&#59949;"
+  },
+  "bank": {
+    "encodedCode": "\\ea2e",
+    "prefix": "gh-standard",
+    "className": "gh-standard-bank",
+    "unicode": "&#59950;"
+  },
+  "battery-charging-01": {
+    "encodedCode": "\\ea2f",
+    "prefix": "gh-standard",
+    "className": "gh-standard-battery-charging-01",
+    "unicode": "&#59951;"
+  },
+  "battery-empty": {
+    "encodedCode": "\\ea30",
+    "prefix": "gh-standard",
+    "className": "gh-standard-battery-empty",
+    "unicode": "&#59952;"
+  },
+  "battery-full": {
+    "encodedCode": "\\ea31",
+    "prefix": "gh-standard",
+    "className": "gh-standard-battery-full",
+    "unicode": "&#59953;"
+  },
+  "battery-low": {
+    "encodedCode": "\\ea32",
+    "prefix": "gh-standard",
+    "className": "gh-standard-battery-low",
+    "unicode": "&#59954;"
+  },
+  "bluetooth-not-connected": {
+    "encodedCode": "\\ea33",
+    "prefix": "gh-standard",
+    "className": "gh-standard-bluetooth-not-connected",
+    "unicode": "&#59955;"
+  },
+  "bluetooth-square": {
+    "encodedCode": "\\ea34",
+    "prefix": "gh-standard",
+    "className": "gh-standard-bluetooth-square",
+    "unicode": "&#59956;"
+  },
+  "bluetooth": {
+    "encodedCode": "\\ea35",
+    "prefix": "gh-standard",
+    "className": "gh-standard-bluetooth",
+    "unicode": "&#59957;"
+  },
+  "book-open-01": {
+    "encodedCode": "\\ea36",
+    "prefix": "gh-standard",
+    "className": "gh-standard-book-open-01",
+    "unicode": "&#59958;"
+  },
+  "book-open-02": {
+    "encodedCode": "\\ea37",
+    "prefix": "gh-standard",
+    "className": "gh-standard-book-open-02",
+    "unicode": "&#59959;"
+  },
+  "bookmark-02": {
+    "encodedCode": "\\ea38",
+    "prefix": "gh-standard",
+    "className": "gh-standard-bookmark-02",
+    "unicode": "&#59960;"
+  },
+  "bookmark-03": {
+    "encodedCode": "\\ea39",
+    "prefix": "gh-standard",
+    "className": "gh-standard-bookmark-03",
+    "unicode": "&#59961;"
+  },
+  "border-horizontal": {
+    "encodedCode": "\\ea3a",
+    "prefix": "gh-standard",
+    "className": "gh-standard-border-horizontal",
+    "unicode": "&#59962;"
+  },
+  "border-left-02": {
+    "encodedCode": "\\ea3b",
+    "prefix": "gh-standard",
+    "className": "gh-standard-border-left-02",
+    "unicode": "&#59963;"
+  },
+  "border-none-01": {
+    "encodedCode": "\\ea3c",
+    "prefix": "gh-standard",
+    "className": "gh-standard-border-none-01",
+    "unicode": "&#59964;"
+  },
+  "border-right-02": {
+    "encodedCode": "\\ea3d",
+    "prefix": "gh-standard",
+    "className": "gh-standard-border-right-02",
+    "unicode": "&#59965;"
+  },
+  "border-vertical": {
+    "encodedCode": "\\ea3e",
+    "prefix": "gh-standard",
+    "className": "gh-standard-border-vertical",
+    "unicode": "&#59966;"
+  },
+  "briefcase-02": {
+    "encodedCode": "\\ea3f",
+    "prefix": "gh-standard",
+    "className": "gh-standard-briefcase-02",
+    "unicode": "&#59967;"
+  },
+  "bubble-chat-question": {
+    "encodedCode": "\\ea40",
+    "prefix": "gh-standard",
+    "className": "gh-standard-bubble-chat-question",
+    "unicode": "&#59968;"
+  },
+  "bubble-chat": {
+    "encodedCode": "\\ea41",
+    "prefix": "gh-standard",
+    "className": "gh-standard-bubble-chat",
+    "unicode": "&#59969;"
+  },
+  "bug-02": {
+    "encodedCode": "\\ea42",
+    "prefix": "gh-standard",
+    "className": "gh-standard-bug-02",
+    "unicode": "&#59970;"
+  },
+  "bulb": {
+    "encodedCode": "\\ea43",
+    "prefix": "gh-standard",
+    "className": "gh-standard-bulb",
+    "unicode": "&#59971;"
+  },
+  "calculate": {
+    "encodedCode": "\\ea44",
+    "prefix": "gh-standard",
+    "className": "gh-standard-calculate",
+    "unicode": "&#59972;"
+  },
+  "calculator-01": {
+    "encodedCode": "\\ea45",
+    "prefix": "gh-standard",
+    "className": "gh-standard-calculator-01",
+    "unicode": "&#59973;"
+  },
+  "calendar-03": {
+    "encodedCode": "\\ea46",
+    "prefix": "gh-standard",
+    "className": "gh-standard-calendar-03",
+    "unicode": "&#59974;"
+  },
+  "calendar-04": {
+    "encodedCode": "\\ea47",
+    "prefix": "gh-standard",
+    "className": "gh-standard-calendar-04",
+    "unicode": "&#59975;"
+  },
+  "calendar-05": {
+    "encodedCode": "\\ea48",
+    "prefix": "gh-standard",
+    "className": "gh-standard-calendar-05",
+    "unicode": "&#59976;"
+  },
+  "calendar-add-01": {
+    "encodedCode": "\\ea49",
+    "prefix": "gh-standard",
+    "className": "gh-standard-calendar-add-01",
+    "unicode": "&#59977;"
+  },
+  "calendar-check-out-01": {
+    "encodedCode": "\\ea4a",
+    "prefix": "gh-standard",
+    "className": "gh-standard-calendar-check-out-01",
+    "unicode": "&#59978;"
+  },
+  "calendar-remove-02": {
+    "encodedCode": "\\ea4b",
+    "prefix": "gh-standard",
+    "className": "gh-standard-calendar-remove-02",
+    "unicode": "&#59979;"
+  },
+  "calendar-sync": {
+    "encodedCode": "\\ea4c",
+    "prefix": "gh-standard",
+    "className": "gh-standard-calendar-sync",
+    "unicode": "&#59980;"
+  },
+  "call-add": {
+    "encodedCode": "\\ea4d",
+    "prefix": "gh-standard",
+    "className": "gh-standard-call-add",
+    "unicode": "&#59981;"
+  },
+  "call-disabled": {
+    "encodedCode": "\\ea4e",
+    "prefix": "gh-standard",
+    "className": "gh-standard-call-disabled",
+    "unicode": "&#59982;"
+  },
+  "call-end-02": {
+    "encodedCode": "\\ea4f",
+    "prefix": "gh-standard",
+    "className": "gh-standard-call-end-02",
+    "unicode": "&#59983;"
+  },
+  "call-incoming-02": {
+    "encodedCode": "\\ea50",
+    "prefix": "gh-standard",
+    "className": "gh-standard-call-incoming-02",
+    "unicode": "&#59984;"
+  },
+  "call-missed-04": {
+    "encodedCode": "\\ea51",
+    "prefix": "gh-standard",
+    "className": "gh-standard-call-missed-04",
+    "unicode": "&#59985;"
+  },
+  "call-outgoing-02": {
+    "encodedCode": "\\ea52",
+    "prefix": "gh-standard",
+    "className": "gh-standard-call-outgoing-02",
+    "unicode": "&#59986;"
+  },
+  "call-ringing-01": {
+    "encodedCode": "\\ea53",
+    "prefix": "gh-standard",
+    "className": "gh-standard-call-ringing-01",
+    "unicode": "&#59987;"
+  },
+  "call": {
+    "encodedCode": "\\ea54",
+    "prefix": "gh-standard",
+    "className": "gh-standard-call",
+    "unicode": "&#59988;"
+  },
+  "camera-01": {
+    "encodedCode": "\\ea55",
+    "prefix": "gh-standard",
+    "className": "gh-standard-camera-01",
+    "unicode": "&#59989;"
+  },
+  "camera-microphone-02": {
+    "encodedCode": "\\ea56",
+    "prefix": "gh-standard",
+    "className": "gh-standard-camera-microphone-02",
+    "unicode": "&#59990;"
+  },
+  "cancel-01": {
+    "encodedCode": "\\ea57",
+    "prefix": "gh-standard",
+    "className": "gh-standard-cancel-01",
+    "unicode": "&#59991;"
+  },
+  "cancel-circle": {
+    "encodedCode": "\\ea58",
+    "prefix": "gh-standard",
+    "className": "gh-standard-cancel-circle",
+    "unicode": "&#59992;"
+  },
+  "cancel-square": {
+    "encodedCode": "\\ea59",
+    "prefix": "gh-standard",
+    "className": "gh-standard-cancel-square",
+    "unicode": "&#59993;"
+  },
+  "carousel-horizontal-02": {
+    "encodedCode": "\\ea5a",
+    "prefix": "gh-standard",
+    "className": "gh-standard-carousel-horizontal-02",
+    "unicode": "&#59994;"
+  },
+  "carousel-vertical": {
+    "encodedCode": "\\ea5b",
+    "prefix": "gh-standard",
+    "className": "gh-standard-carousel-vertical",
+    "unicode": "&#59995;"
+  },
+  "chart-01": {
+    "encodedCode": "\\ea5c",
+    "prefix": "gh-standard",
+    "className": "gh-standard-chart-01",
+    "unicode": "&#59996;"
+  },
+  "chart-02": {
+    "encodedCode": "\\ea5d",
+    "prefix": "gh-standard",
+    "className": "gh-standard-chart-02",
+    "unicode": "&#59997;"
+  },
+  "chart-03": {
+    "encodedCode": "\\ea5e",
+    "prefix": "gh-standard",
+    "className": "gh-standard-chart-03",
+    "unicode": "&#59998;"
+  },
+  "chart-analysis": {
+    "encodedCode": "\\ea5f",
+    "prefix": "gh-standard",
+    "className": "gh-standard-chart-analysis",
+    "unicode": "&#59999;"
+  },
+  "chart-bubble-02": {
+    "encodedCode": "\\ea60",
+    "prefix": "gh-standard",
+    "className": "gh-standard-chart-bubble-02",
+    "unicode": "&#60000;"
+  },
+  "chart-candle": {
+    "encodedCode": "\\ea61",
+    "prefix": "gh-standard",
+    "className": "gh-standard-chart-candle",
+    "unicode": "&#60001;"
+  },
+  "chart-line-data-02": {
+    "encodedCode": "\\ea62",
+    "prefix": "gh-standard",
+    "className": "gh-standard-chart-line-data-02",
+    "unicode": "&#60002;"
+  },
+  "check-list": {
+    "encodedCode": "\\ea63",
+    "prefix": "gh-standard",
+    "className": "gh-standard-check-list",
+    "unicode": "&#60003;"
+  },
+  "check-unread-04": {
+    "encodedCode": "\\ea64",
+    "prefix": "gh-standard",
+    "className": "gh-standard-check-unread-04",
+    "unicode": "&#60004;"
+  },
+  "checkmark-badge-02": {
+    "encodedCode": "\\ea65",
+    "prefix": "gh-standard",
+    "className": "gh-standard-checkmark-badge-02",
+    "unicode": "&#60005;"
+  },
+  "checkmark-circle-02": {
+    "encodedCode": "\\ea66",
+    "prefix": "gh-standard",
+    "className": "gh-standard-checkmark-circle-02",
+    "unicode": "&#60006;"
+  },
+  "checkmark-square-01": {
+    "encodedCode": "\\ea67",
+    "prefix": "gh-standard",
+    "className": "gh-standard-checkmark-square-01",
+    "unicode": "&#60007;"
+  },
+  "checkmark-square-02": {
+    "encodedCode": "\\ea68",
+    "prefix": "gh-standard",
+    "className": "gh-standard-checkmark-square-02",
+    "unicode": "&#60008;"
+  },
+  "chevron-double-close": {
+    "encodedCode": "\\ea69",
+    "prefix": "gh-standard",
+    "className": "gh-standard-chevron-double-close",
+    "unicode": "&#60009;"
+  },
+  "circle-arrow-down-02": {
+    "encodedCode": "\\ea6a",
+    "prefix": "gh-standard",
+    "className": "gh-standard-circle-arrow-down-02",
+    "unicode": "&#60010;"
+  },
+  "circle-arrow-left-right": {
+    "encodedCode": "\\ea6b",
+    "prefix": "gh-standard",
+    "className": "gh-standard-circle-arrow-left-right",
+    "unicode": "&#60011;"
+  },
+  "circle-arrow-move-up-right": {
+    "encodedCode": "\\ea6c",
+    "prefix": "gh-standard",
+    "className": "gh-standard-circle-arrow-move-up-right",
+    "unicode": "&#60012;"
+  },
+  "circle-arrow-up-02": {
+    "encodedCode": "\\ea6d",
+    "prefix": "gh-standard",
+    "className": "gh-standard-circle-arrow-up-02",
+    "unicode": "&#60013;"
+  },
+  "circle-arrow-up-down": {
+    "encodedCode": "\\ea6e",
+    "prefix": "gh-standard",
+    "className": "gh-standard-circle-arrow-up-down",
+    "unicode": "&#60014;"
+  },
+  "circle-arrow-up-right": {
+    "encodedCode": "\\ea6f",
+    "prefix": "gh-standard",
+    "className": "gh-standard-circle-arrow-up-right",
+    "unicode": "&#60015;"
+  },
+  "circle-lock-check-02": {
+    "encodedCode": "\\ea70",
+    "prefix": "gh-standard",
+    "className": "gh-standard-circle-lock-check-02",
+    "unicode": "&#60016;"
+  },
+  "circle-unlock-01": {
+    "encodedCode": "\\ea71",
+    "prefix": "gh-standard",
+    "className": "gh-standard-circle-unlock-01",
+    "unicode": "&#60017;"
+  },
+  "circle": {
+    "encodedCode": "\\ea72",
+    "prefix": "gh-standard",
+    "className": "gh-standard-circle",
+    "unicode": "&#60018;"
+  },
+  "clock-01": {
+    "encodedCode": "\\ea73",
+    "prefix": "gh-standard",
+    "className": "gh-standard-clock-01",
+    "unicode": "&#60019;"
+  },
+  "clock-02": {
+    "encodedCode": "\\ea74",
+    "prefix": "gh-standard",
+    "className": "gh-standard-clock-02",
+    "unicode": "&#60020;"
+  },
+  "clock-add": {
+    "encodedCode": "\\ea75",
+    "prefix": "gh-standard",
+    "className": "gh-standard-clock-add",
+    "unicode": "&#60021;"
+  },
+  "cloud-download": {
+    "encodedCode": "\\ea76",
+    "prefix": "gh-standard",
+    "className": "gh-standard-cloud-download",
+    "unicode": "&#60022;"
+  },
+  "cloud-saving-done-01": {
+    "encodedCode": "\\ea77",
+    "prefix": "gh-standard",
+    "className": "gh-standard-cloud-saving-done-01",
+    "unicode": "&#60023;"
+  },
+  "cloud-upload": {
+    "encodedCode": "\\ea78",
+    "prefix": "gh-standard",
+    "className": "gh-standard-cloud-upload",
+    "unicode": "&#60024;"
+  },
+  "cloud": {
+    "encodedCode": "\\ea79",
+    "prefix": "gh-standard",
+    "className": "gh-standard-cloud",
+    "unicode": "&#60025;"
+  },
+  "coins-02": {
+    "encodedCode": "\\ea7a",
+    "prefix": "gh-standard",
+    "className": "gh-standard-coins-02",
+    "unicode": "&#60026;"
+  },
+  "comment-01": {
+    "encodedCode": "\\ea7b",
+    "prefix": "gh-standard",
+    "className": "gh-standard-comment-01",
+    "unicode": "&#60027;"
+  },
+  "comment-add-02": {
+    "encodedCode": "\\ea7c",
+    "prefix": "gh-standard",
+    "className": "gh-standard-comment-add-02",
+    "unicode": "&#60028;"
+  },
+  "computer-remove": {
+    "encodedCode": "\\ea7d",
+    "prefix": "gh-standard",
+    "className": "gh-standard-computer-remove",
+    "unicode": "&#60029;"
+  },
+  "conference": {
+    "encodedCode": "\\ea7e",
+    "prefix": "gh-standard",
+    "className": "gh-standard-conference",
+    "unicode": "&#60030;"
+  },
+  "configuration-01": {
+    "encodedCode": "\\ea7f",
+    "prefix": "gh-standard",
+    "className": "gh-standard-configuration-01",
+    "unicode": "&#60031;"
+  },
+  "contact-book": {
+    "encodedCode": "\\ea80",
+    "prefix": "gh-standard",
+    "className": "gh-standard-contact-book",
+    "unicode": "&#60032;"
+  },
+  "contact": {
+    "encodedCode": "\\ea81",
+    "prefix": "gh-standard",
+    "className": "gh-standard-contact",
+    "unicode": "&#60033;"
+  },
+  "copy-02": {
+    "encodedCode": "\\ea82",
+    "prefix": "gh-standard",
+    "className": "gh-standard-copy-02",
+    "unicode": "&#60034;"
+  },
+  "copyright": {
+    "encodedCode": "\\ea83",
+    "prefix": "gh-standard",
+    "className": "gh-standard-copyright",
+    "unicode": "&#60035;"
+  },
+  "credit-card": {
+    "encodedCode": "\\ea84",
+    "prefix": "gh-standard",
+    "className": "gh-standard-credit-card",
+    "unicode": "&#60036;"
+  },
+  "cursor-rectangle-selection-01": {
+    "encodedCode": "\\ea85",
+    "prefix": "gh-standard",
+    "className": "gh-standard-cursor-rectangle-selection-01",
+    "unicode": "&#60037;"
+  },
+  "dashboard-square-02": {
+    "encodedCode": "\\ea86",
+    "prefix": "gh-standard",
+    "className": "gh-standard-dashboard-square-02",
+    "unicode": "&#60038;"
+  },
+  "dashboard-square-add": {
+    "encodedCode": "\\ea87",
+    "prefix": "gh-standard",
+    "className": "gh-standard-dashboard-square-add",
+    "unicode": "&#60039;"
+  },
+  "dashed-line-circle": {
+    "encodedCode": "\\ea88",
+    "prefix": "gh-standard",
+    "className": "gh-standard-dashed-line-circle",
+    "unicode": "&#60040;"
+  },
+  "delete-01": {
+    "encodedCode": "\\ea89",
+    "prefix": "gh-standard",
+    "className": "gh-standard-delete-01",
+    "unicode": "&#60041;"
+  },
+  "delete-02": {
+    "encodedCode": "\\ea8a",
+    "prefix": "gh-standard",
+    "className": "gh-standard-delete-02",
+    "unicode": "&#60042;"
+  },
+  "delete-04": {
+    "encodedCode": "\\ea8b",
+    "prefix": "gh-standard",
+    "className": "gh-standard-delete-04",
+    "unicode": "&#60043;"
+  },
+  "delete-throw": {
+    "encodedCode": "\\ea8c",
+    "prefix": "gh-standard",
+    "className": "gh-standard-delete-throw",
+    "unicode": "&#60044;"
+  },
+  "delivery-box-02": {
+    "encodedCode": "\\ea8d",
+    "prefix": "gh-standard",
+    "className": "gh-standard-delivery-box-02",
+    "unicode": "&#60045;"
+  },
+  "device-access": {
+    "encodedCode": "\\ea8e",
+    "prefix": "gh-standard",
+    "className": "gh-standard-device-access",
+    "unicode": "&#60046;"
+  },
+  "dialpad-square-02": {
+    "encodedCode": "\\ea8f",
+    "prefix": "gh-standard",
+    "className": "gh-standard-dialpad-square-02",
+    "unicode": "&#60047;"
+  },
+  "disability-01": {
+    "encodedCode": "\\ea90",
+    "prefix": "gh-standard",
+    "className": "gh-standard-disability-01",
+    "unicode": "&#60048;"
+  },
+  "disability-02": {
+    "encodedCode": "\\ea91",
+    "prefix": "gh-standard",
+    "className": "gh-standard-disability-02",
+    "unicode": "&#60049;"
+  },
+  "discover-circle": {
+    "encodedCode": "\\ea92",
+    "prefix": "gh-standard",
+    "className": "gh-standard-discover-circle",
+    "unicode": "&#60050;"
+  },
+  "distribute-horizontal-center": {
+    "encodedCode": "\\ea93",
+    "prefix": "gh-standard",
+    "className": "gh-standard-distribute-horizontal-center",
+    "unicode": "&#60051;"
+  },
+  "document-code": {
+    "encodedCode": "\\ea94",
+    "prefix": "gh-standard",
+    "className": "gh-standard-document-code",
+    "unicode": "&#60052;"
+  },
+  "dollar-01": {
+    "encodedCode": "\\ea95",
+    "prefix": "gh-standard",
+    "className": "gh-standard-dollar-01",
+    "unicode": "&#60053;"
+  },
+  "dollar-circle": {
+    "encodedCode": "\\ea96",
+    "prefix": "gh-standard",
+    "className": "gh-standard-dollar-circle",
+    "unicode": "&#60054;"
+  },
+  "dollar-square": {
+    "encodedCode": "\\ea97",
+    "prefix": "gh-standard",
+    "className": "gh-standard-dollar-square",
+    "unicode": "&#60055;"
+  },
+  "download-03": {
+    "encodedCode": "\\ea98",
+    "prefix": "gh-standard",
+    "className": "gh-standard-download-03",
+    "unicode": "&#60056;"
+  },
+  "download-04": {
+    "encodedCode": "\\ea99",
+    "prefix": "gh-standard",
+    "className": "gh-standard-download-04",
+    "unicode": "&#60057;"
+  },
+  "drag-drop-vertical": {
+    "encodedCode": "\\ea9a",
+    "prefix": "gh-standard",
+    "className": "gh-standard-drag-drop-vertical",
+    "unicode": "&#60058;"
+  },
+  "eco-power": {
+    "encodedCode": "\\ea9b",
+    "prefix": "gh-standard",
+    "className": "gh-standard-eco-power",
+    "unicode": "&#60059;"
+  },
+  "edge-style": {
+    "encodedCode": "\\ea9c",
+    "prefix": "gh-standard",
+    "className": "gh-standard-edge-style",
+    "unicode": "&#60060;"
+  },
+  "edit-off": {
+    "encodedCode": "\\ea9d",
+    "prefix": "gh-standard",
+    "className": "gh-standard-edit-off",
+    "unicode": "&#60061;"
+  },
+  "electricity-stack": {
+    "encodedCode": "\\ea9e",
+    "prefix": "gh-standard",
+    "className": "gh-standard-electricity-stack",
+    "unicode": "&#60062;"
+  },
+  "energy-ellipse": {
+    "encodedCode": "\\ea9f",
+    "prefix": "gh-standard",
+    "className": "gh-standard-energy-ellipse",
+    "unicode": "&#60063;"
+  },
+  "energy": {
+    "encodedCode": "\\eaa0",
+    "prefix": "gh-standard",
+    "className": "gh-standard-energy",
+    "unicode": "&#60064;"
+  },
+  "eraser-01": {
+    "encodedCode": "\\eaa1",
+    "prefix": "gh-standard",
+    "className": "gh-standard-eraser-01",
+    "unicode": "&#60065;"
+  },
+  "estimate-02": {
+    "encodedCode": "\\eaa2",
+    "prefix": "gh-standard",
+    "className": "gh-standard-estimate-02",
+    "unicode": "&#60066;"
+  },
+  "euro": {
+    "encodedCode": "\\eaa3",
+    "prefix": "gh-standard",
+    "className": "gh-standard-euro",
+    "unicode": "&#60067;"
+  },
+  "favourite": {
+    "encodedCode": "\\eaa4",
+    "prefix": "gh-standard",
+    "className": "gh-standard-favourite",
+    "unicode": "&#60068;"
+  },
+  "file-02": {
+    "encodedCode": "\\eaa5",
+    "prefix": "gh-standard",
+    "className": "gh-standard-file-02",
+    "unicode": "&#60069;"
+  },
+  "file-attachment": {
+    "encodedCode": "\\eaa6",
+    "prefix": "gh-standard",
+    "className": "gh-standard-file-attachment",
+    "unicode": "&#60070;"
+  },
+  "file-download": {
+    "encodedCode": "\\eaa7",
+    "prefix": "gh-standard",
+    "className": "gh-standard-file-download",
+    "unicode": "&#60071;"
+  },
+  "file-empty-01": {
+    "encodedCode": "\\eaa8",
+    "prefix": "gh-standard",
+    "className": "gh-standard-file-empty-01",
+    "unicode": "&#60072;"
+  },
+  "file-search": {
+    "encodedCode": "\\eaa9",
+    "prefix": "gh-standard",
+    "className": "gh-standard-file-search",
+    "unicode": "&#60073;"
+  },
+  "file-upload": {
+    "encodedCode": "\\eaaa",
+    "prefix": "gh-standard",
+    "className": "gh-standard-file-upload",
+    "unicode": "&#60074;"
+  },
+  "file-validation": {
+    "encodedCode": "\\eaab",
+    "prefix": "gh-standard",
+    "className": "gh-standard-file-validation",
+    "unicode": "&#60075;"
+  },
+  "file-view": {
+    "encodedCode": "\\eaac",
+    "prefix": "gh-standard",
+    "className": "gh-standard-file-view",
+    "unicode": "&#60076;"
+  },
+  "film-02": {
+    "encodedCode": "\\eaad",
+    "prefix": "gh-standard",
+    "className": "gh-standard-film-02",
+    "unicode": "&#60077;"
+  },
+  "filter-mail-circle": {
+    "encodedCode": "\\eaae",
+    "prefix": "gh-standard",
+    "className": "gh-standard-filter-mail-circle",
+    "unicode": "&#60078;"
+  },
+  "filter": {
+    "encodedCode": "\\eaaf",
+    "prefix": "gh-standard",
+    "className": "gh-standard-filter",
+    "unicode": "&#60079;"
+  },
+  "finger-access": {
+    "encodedCode": "\\eab0",
+    "prefix": "gh-standard",
+    "className": "gh-standard-finger-access",
+    "unicode": "&#60080;"
+  },
+  "first-aid-kit": {
+    "encodedCode": "\\eab1",
+    "prefix": "gh-standard",
+    "className": "gh-standard-first-aid-kit",
+    "unicode": "&#60081;"
+  },
+  "flag-02": {
+    "encodedCode": "\\eab2",
+    "prefix": "gh-standard",
+    "className": "gh-standard-flag-02",
+    "unicode": "&#60082;"
+  },
+  "flashlight": {
+    "encodedCode": "\\eab3",
+    "prefix": "gh-standard",
+    "className": "gh-standard-flashlight",
+    "unicode": "&#60083;"
+  },
+  "floppy-disk": {
+    "encodedCode": "\\eab4",
+    "prefix": "gh-standard",
+    "className": "gh-standard-floppy-disk",
+    "unicode": "&#60084;"
+  },
+  "folder-add": {
+    "encodedCode": "\\eab5",
+    "prefix": "gh-standard",
+    "className": "gh-standard-folder-add",
+    "unicode": "&#60085;"
+  },
+  "folder-details": {
+    "encodedCode": "\\eab6",
+    "prefix": "gh-standard",
+    "className": "gh-standard-folder-details",
+    "unicode": "&#60086;"
+  },
+  "folder-export": {
+    "encodedCode": "\\eab7",
+    "prefix": "gh-standard",
+    "className": "gh-standard-folder-export",
+    "unicode": "&#60087;"
+  },
+  "folder-file-storage": {
+    "encodedCode": "\\eab8",
+    "prefix": "gh-standard",
+    "className": "gh-standard-folder-file-storage",
+    "unicode": "&#60088;"
+  },
+  "folder-shared-01": {
+    "encodedCode": "\\eab9",
+    "prefix": "gh-standard",
+    "className": "gh-standard-folder-shared-01",
+    "unicode": "&#60089;"
+  },
+  "folder-upload": {
+    "encodedCode": "\\eaba",
+    "prefix": "gh-standard",
+    "className": "gh-standard-folder-upload",
+    "unicode": "&#60090;"
+  },
+  "forward-01": {
+    "encodedCode": "\\eabb",
+    "prefix": "gh-standard",
+    "className": "gh-standard-forward-01",
+    "unicode": "&#60091;"
+  },
+  "full-screen": {
+    "encodedCode": "\\eabc",
+    "prefix": "gh-standard",
+    "className": "gh-standard-full-screen",
+    "unicode": "&#60092;"
+  },
+  "gif-01": {
+    "encodedCode": "\\eabd",
+    "prefix": "gh-standard",
+    "className": "gh-standard-gif-01",
+    "unicode": "&#60093;"
+  },
+  "gift-card-02": {
+    "encodedCode": "\\eabe",
+    "prefix": "gh-standard",
+    "className": "gh-standard-gift-card-02",
+    "unicode": "&#60094;"
+  },
+  "gift-card": {
+    "encodedCode": "\\eabf",
+    "prefix": "gh-standard",
+    "className": "gh-standard-gift-card",
+    "unicode": "&#60095;"
+  },
+  "global-search": {
+    "encodedCode": "\\eac0",
+    "prefix": "gh-standard",
+    "className": "gh-standard-global-search",
+    "unicode": "&#60096;"
+  },
+  "gold-buy": {
+    "encodedCode": "\\eac1",
+    "prefix": "gh-standard",
+    "className": "gh-standard-gold-buy",
+    "unicode": "&#60097;"
+  },
+  "gold-sell": {
+    "encodedCode": "\\eac2",
+    "prefix": "gh-standard",
+    "className": "gh-standard-gold-sell",
+    "unicode": "&#60098;"
+  },
+  "google-doc": {
+    "encodedCode": "\\eac3",
+    "prefix": "gh-standard",
+    "className": "gh-standard-google-doc",
+    "unicode": "&#60099;"
+  },
+  "gps-01": {
+    "encodedCode": "\\eac4",
+    "prefix": "gh-standard",
+    "className": "gh-standard-gps-01",
+    "unicode": "&#60100;"
+  },
+  "gps-02": {
+    "encodedCode": "\\eac5",
+    "prefix": "gh-standard",
+    "className": "gh-standard-gps-02",
+    "unicode": "&#60101;"
+  },
+  "gps-off-01": {
+    "encodedCode": "\\eac6",
+    "prefix": "gh-standard",
+    "className": "gh-standard-gps-off-01",
+    "unicode": "&#60102;"
+  },
+  "gr-1": {
+    "encodedCode": "\\eac7",
+    "prefix": "gh-standard",
+    "className": "gh-standard-gr-1",
+    "unicode": "&#60103;"
+  },
+  "grid-02": {
+    "encodedCode": "\\eac8",
+    "prefix": "gh-standard",
+    "className": "gh-standard-grid-02",
+    "unicode": "&#60104;"
+  },
+  "headset": {
+    "encodedCode": "\\eac9",
+    "prefix": "gh-standard",
+    "className": "gh-standard-headset",
+    "unicode": "&#60105;"
+  },
+  "help-circle": {
+    "encodedCode": "\\eaca",
+    "prefix": "gh-standard",
+    "className": "gh-standard-help-circle",
+    "unicode": "&#60106;"
+  },
+  "help-square": {
+    "encodedCode": "\\eacb",
+    "prefix": "gh-standard",
+    "className": "gh-standard-help-square",
+    "unicode": "&#60107;"
+  },
+  "hierarchy-square-05": {
+    "encodedCode": "\\eacc",
+    "prefix": "gh-standard",
+    "className": "gh-standard-hierarchy-square-05",
+    "unicode": "&#60108;"
+  },
+  "hold-03": {
+    "encodedCode": "\\eacd",
+    "prefix": "gh-standard",
+    "className": "gh-standard-hold-03",
+    "unicode": "&#60109;"
+  },
+  "home-11": {
+    "encodedCode": "\\eace",
+    "prefix": "gh-standard",
+    "className": "gh-standard-home-11",
+    "unicode": "&#60110;"
+  },
+  "hotspot-offline": {
+    "encodedCode": "\\eacf",
+    "prefix": "gh-standard",
+    "className": "gh-standard-hotspot-offline",
+    "unicode": "&#60111;"
+  },
+  "hotspot": {
+    "encodedCode": "\\ead0",
+    "prefix": "gh-standard",
+    "className": "gh-standard-hotspot",
+    "unicode": "&#60112;"
+  },
+  "hourglass-off": {
+    "encodedCode": "\\ead1",
+    "prefix": "gh-standard",
+    "className": "gh-standard-hourglass-off",
+    "unicode": "&#60113;"
+  },
+  "hourglass": {
+    "encodedCode": "\\ead2",
+    "prefix": "gh-standard",
+    "className": "gh-standard-hourglass",
+    "unicode": "&#60114;"
+  },
+  "id": {
+    "encodedCode": "\\ead3",
+    "prefix": "gh-standard",
+    "className": "gh-standard-id",
+    "unicode": "&#60115;"
+  },
+  "identity-card": {
+    "encodedCode": "\\ead4",
+    "prefix": "gh-standard",
+    "className": "gh-standard-identity-card",
+    "unicode": "&#60116;"
+  },
+  "image-02": {
+    "encodedCode": "\\ead5",
+    "prefix": "gh-standard",
+    "className": "gh-standard-image-02",
+    "unicode": "&#60117;"
+  },
+  "image-03": {
+    "encodedCode": "\\ead6",
+    "prefix": "gh-standard",
+    "className": "gh-standard-image-03",
+    "unicode": "&#60118;"
+  },
+  "image-add-02": {
+    "encodedCode": "\\ead7",
+    "prefix": "gh-standard",
+    "className": "gh-standard-image-add-02",
+    "unicode": "&#60119;"
+  },
+  "inbox-download": {
+    "encodedCode": "\\ead8",
+    "prefix": "gh-standard",
+    "className": "gh-standard-inbox-download",
+    "unicode": "&#60120;"
+  },
+  "inbox-unread": {
+    "encodedCode": "\\ead9",
+    "prefix": "gh-standard",
+    "className": "gh-standard-inbox-unread",
+    "unicode": "&#60121;"
+  },
+  "inbox": {
+    "encodedCode": "\\eada",
+    "prefix": "gh-standard",
+    "className": "gh-standard-inbox",
+    "unicode": "&#60122;"
+  },
+  "information-circle": {
+    "encodedCode": "\\eadb",
+    "prefix": "gh-standard",
+    "className": "gh-standard-information-circle",
+    "unicode": "&#60123;"
+  },
+  "information-square": {
+    "encodedCode": "\\eadc",
+    "prefix": "gh-standard",
+    "className": "gh-standard-information-square",
+    "unicode": "&#60124;"
+  },
+  "internet-antenna-01": {
+    "encodedCode": "\\eadd",
+    "prefix": "gh-standard",
+    "className": "gh-standard-internet-antenna-01",
+    "unicode": "&#60125;"
+  },
+  "internet": {
+    "encodedCode": "\\eade",
+    "prefix": "gh-standard",
+    "className": "gh-standard-internet",
+    "unicode": "&#60126;"
+  },
+  "invoice-01": {
+    "encodedCode": "\\eadf",
+    "prefix": "gh-standard",
+    "className": "gh-standard-invoice-01",
+    "unicode": "&#60127;"
+  },
+  "key-02": {
+    "encodedCode": "\\eae0",
+    "prefix": "gh-standard",
+    "className": "gh-standard-key-02",
+    "unicode": "&#60128;"
+  },
+  "label-important": {
+    "encodedCode": "\\eae1",
+    "prefix": "gh-standard",
+    "className": "gh-standard-label-important",
+    "unicode": "&#60129;"
+  },
+  "label": {
+    "encodedCode": "\\eae2",
+    "prefix": "gh-standard",
+    "className": "gh-standard-label",
+    "unicode": "&#60130;"
+  },
+  "language-skill": {
+    "encodedCode": "\\eae3",
+    "prefix": "gh-standard",
+    "className": "gh-standard-language-skill",
+    "unicode": "&#60131;"
+  },
+  "laptop-cloud": {
+    "encodedCode": "\\eae4",
+    "prefix": "gh-standard",
+    "className": "gh-standard-laptop-cloud",
+    "unicode": "&#60132;"
+  },
+  "laptop-phone-sync": {
+    "encodedCode": "\\eae5",
+    "prefix": "gh-standard",
+    "className": "gh-standard-laptop-phone-sync",
+    "unicode": "&#60133;"
+  },
+  "layout-03": {
+    "encodedCode": "\\eae6",
+    "prefix": "gh-standard",
+    "className": "gh-standard-layout-03",
+    "unicode": "&#60134;"
+  },
+  "layout-3-column": {
+    "encodedCode": "\\eae7",
+    "prefix": "gh-standard",
+    "className": "gh-standard-layout-3-column",
+    "unicode": "&#60135;"
+  },
+  "layout-grid": {
+    "encodedCode": "\\eae8",
+    "prefix": "gh-standard",
+    "className": "gh-standard-layout-grid",
+    "unicode": "&#60136;"
+  },
+  "left-to-right-list-bullet": {
+    "encodedCode": "\\eae9",
+    "prefix": "gh-standard",
+    "className": "gh-standard-left-to-right-list-bullet",
+    "unicode": "&#60137;"
+  },
+  "left-to-right-list-number": {
+    "encodedCode": "\\eaea",
+    "prefix": "gh-standard",
+    "className": "gh-standard-left-to-right-list-number",
+    "unicode": "&#60138;"
+  },
+  "left-to-right-list-star": {
+    "encodedCode": "\\eaeb",
+    "prefix": "gh-standard",
+    "className": "gh-standard-left-to-right-list-star",
+    "unicode": "&#60139;"
+  },
+  "legal-02": {
+    "encodedCode": "\\eaec",
+    "prefix": "gh-standard",
+    "className": "gh-standard-legal-02",
+    "unicode": "&#60140;"
+  },
+  "license": {
+    "encodedCode": "\\eaed",
+    "prefix": "gh-standard",
+    "className": "gh-standard-license",
+    "unicode": "&#60141;"
+  },
+  "link-05": {
+    "encodedCode": "\\eaee",
+    "prefix": "gh-standard",
+    "className": "gh-standard-link-05",
+    "unicode": "&#60142;"
+  },
+  "link-square-01": {
+    "encodedCode": "\\eaef",
+    "prefix": "gh-standard",
+    "className": "gh-standard-link-square-01",
+    "unicode": "&#60143;"
+  },
+  "list-view": {
+    "encodedCode": "\\eaf0",
+    "prefix": "gh-standard",
+    "className": "gh-standard-list-view",
+    "unicode": "&#60144;"
+  },
+  "live-streaming-02": {
+    "encodedCode": "\\eaf1",
+    "prefix": "gh-standard",
+    "className": "gh-standard-live-streaming-02",
+    "unicode": "&#60145;"
+  },
+  "location-06": {
+    "encodedCode": "\\eaf2",
+    "prefix": "gh-standard",
+    "className": "gh-standard-location-06",
+    "unicode": "&#60146;"
+  },
+  "location-offline-01": {
+    "encodedCode": "\\eaf3",
+    "prefix": "gh-standard",
+    "className": "gh-standard-location-offline-01",
+    "unicode": "&#60147;"
+  },
+  "login-02": {
+    "encodedCode": "\\eaf4",
+    "prefix": "gh-standard",
+    "className": "gh-standard-login-02",
+    "unicode": "&#60148;"
+  },
+  "login-square-02": {
+    "encodedCode": "\\eaf5",
+    "prefix": "gh-standard",
+    "className": "gh-standard-login-square-02",
+    "unicode": "&#60149;"
+  },
+  "logout-01": {
+    "encodedCode": "\\eaf6",
+    "prefix": "gh-standard",
+    "className": "gh-standard-logout-01",
+    "unicode": "&#60150;"
+  },
+  "logout-02": {
+    "encodedCode": "\\eaf7",
+    "prefix": "gh-standard",
+    "className": "gh-standard-logout-02",
+    "unicode": "&#60151;"
+  },
+  "loyalty-card": {
+    "encodedCode": "\\eaf8",
+    "prefix": "gh-standard",
+    "className": "gh-standard-loyalty-card",
+    "unicode": "&#60152;"
+  },
+  "mail-01": {
+    "encodedCode": "\\eaf9",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mail-01",
+    "unicode": "&#60153;"
+  },
+  "mail-account-01": {
+    "encodedCode": "\\eafa",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mail-account-01",
+    "unicode": "&#60154;"
+  },
+  "mail-edit-02": {
+    "encodedCode": "\\eafb",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mail-edit-02",
+    "unicode": "&#60155;"
+  },
+  "mail-minus-02": {
+    "encodedCode": "\\eafc",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mail-minus-02",
+    "unicode": "&#60156;"
+  },
+  "mail-reply-all-01": {
+    "encodedCode": "\\eafd",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mail-reply-all-01",
+    "unicode": "&#60157;"
+  },
+  "mail-send-01": {
+    "encodedCode": "\\eafe",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mail-send-01",
+    "unicode": "&#60158;"
+  },
+  "mail-validation-01": {
+    "encodedCode": "\\eaff",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mail-validation-01",
+    "unicode": "&#60159;"
+  },
+  "mds_ic_dll_fill": {
+    "encodedCode": "\\eb00",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mds_ic_dll_fill",
+    "unicode": "&#60160;"
+  },
+  "mds_ic_huge_collapse": {
+    "encodedCode": "\\eb01",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mds_ic_huge_collapse",
+    "unicode": "&#60161;"
+  },
+  "mds_ic_huge_expand": {
+    "encodedCode": "\\eb02",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mds_ic_huge_expand",
+    "unicode": "&#60162;"
+  },
+  "mds_ic_huge_expanded_chevron_double_close": {
+    "encodedCode": "\\eb03",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mds_ic_huge_expanded_chevron_double_close",
+    "unicode": "&#60163;"
+  },
+  "mds_ic_huge_optionchain": {
+    "encodedCode": "\\eb04",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mds_ic_huge_optionchain",
+    "unicode": "&#60164;"
+  },
+  "mds_ic_huge_expanded_layout": {
+    "encodedCode": "\\eb05",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mds_ic_huge_expanded_layout",
+    "unicode": "&#60165;"
+  },
+  "mds_ic_huge_product__mf": {
+    "encodedCode": "\\eb06",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mds_ic_huge_product__mf",
+    "unicode": "&#60166;"
+  },
+  "mds_ic_huge_product_bonds": {
+    "encodedCode": "\\eb07",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mds_ic_huge_product_bonds",
+    "unicode": "&#60167;"
+  },
+  "mds_ic_huge_product_buy": {
+    "encodedCode": "\\eb08",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mds_ic_huge_product_buy",
+    "unicode": "&#60168;"
+  },
+  "mds_ic_huge_product_dll": {
+    "encodedCode": "\\eb09",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mds_ic_huge_product_dll",
+    "unicode": "&#60169;"
+  },
+  "mds_ic_huge_product_etf": {
+    "encodedCode": "\\eb0a",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mds_ic_huge_product_etf",
+    "unicode": "&#60170;"
+  },
+  "mds_ic_huge_product_fno": {
+    "encodedCode": "\\eb0b",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mds_ic_huge_product_fno",
+    "unicode": "&#60171;"
+  },
+  "mds_ic_huge_product_loans": {
+    "encodedCode": "\\eb0c",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mds_ic_huge_product_loans",
+    "unicode": "&#60172;"
+  },
+  "mds_ic_huge_product_marketdepth": {
+    "encodedCode": "\\eb0d",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mds_ic_huge_product_marketdepth",
+    "unicode": "&#60173;"
+  },
+  "mds_ic_huge_product_pay": {
+    "encodedCode": "\\eb0e",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mds_ic_huge_product_pay",
+    "unicode": "&#60174;"
+  },
+  "mds_ic_huge_product_search": {
+    "encodedCode": "\\eb0f",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mds_ic_huge_product_search",
+    "unicode": "&#60175;"
+  },
+  "mds_ic_huge_product_sell": {
+    "encodedCode": "\\eb10",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mds_ic_huge_product_sell",
+    "unicode": "&#60176;"
+  },
+  "mds_ic_huge_product_stocks": {
+    "encodedCode": "\\eb11",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mds_ic_huge_product_stocks",
+    "unicode": "&#60177;"
+  },
+  "mds_ic_huge_product_stocks_sip": {
+    "encodedCode": "\\eb12",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mds_ic_huge_product_stocks_sip",
+    "unicode": "&#60178;"
+  },
+  "mds_ic_huge_product_strategy": {
+    "encodedCode": "\\eb13",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mds_ic_huge_product_strategy",
+    "unicode": "&#60179;"
+  },
+  "mds_ic_huge_product_unfold_more": {
+    "encodedCode": "\\eb14",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mds_ic_huge_product_unfold_more",
+    "unicode": "&#60180;"
+  },
+  "mds_ic_huge_product_unlisted_icon": {
+    "encodedCode": "\\eb15",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mds_ic_huge_product_unlisted_icon",
+    "unicode": "&#60181;"
+  },
+  "mds_ic_huge_product_us_stocks": {
+    "encodedCode": "\\eb16",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mds_ic_huge_product_us_stocks",
+    "unicode": "&#60182;"
+  },
+  "mds_ic_huge_sort": {
+    "encodedCode": "\\eb17",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mds_ic_huge_sort",
+    "unicode": "&#60183;"
+  },
+  "mds_ic_huge_stocks": {
+    "encodedCode": "\\eb18",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mds_ic_huge_stocks",
+    "unicode": "&#60184;"
+  },
+  "mds_ic_rupee": {
+    "encodedCode": "\\eb19",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mds_ic_rupee",
+    "unicode": "&#60185;"
+  },
+  "mds_ic_stocks_sip_v3": {
+    "encodedCode": "\\eb1a",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mds_ic_stocks_sip_v3",
+    "unicode": "&#60186;"
+  },
+  "medal-02": {
+    "encodedCode": "\\eb1b",
+    "prefix": "gh-standard",
+    "className": "gh-standard-medal-02",
+    "unicode": "&#60187;"
+  },
+  "megaphone-03": {
+    "encodedCode": "\\eb1c",
+    "prefix": "gh-standard",
+    "className": "gh-standard-megaphone-03",
+    "unicode": "&#60188;"
+  },
+  "menu-01": {
+    "encodedCode": "\\eb1d",
+    "prefix": "gh-standard",
+    "className": "gh-standard-menu-01",
+    "unicode": "&#60189;"
+  },
+  "menu-03": {
+    "encodedCode": "\\eb1e",
+    "prefix": "gh-standard",
+    "className": "gh-standard-menu-03",
+    "unicode": "&#60190;"
+  },
+  "menu-07": {
+    "encodedCode": "\\eb1f",
+    "prefix": "gh-standard",
+    "className": "gh-standard-menu-07",
+    "unicode": "&#60191;"
+  },
+  "menu-08": {
+    "encodedCode": "\\eb20",
+    "prefix": "gh-standard",
+    "className": "gh-standard-menu-08",
+    "unicode": "&#60192;"
+  },
+  "menu-09": {
+    "encodedCode": "\\eb21",
+    "prefix": "gh-standard",
+    "className": "gh-standard-menu-09",
+    "unicode": "&#60193;"
+  },
+  "menu-square": {
+    "encodedCode": "\\eb22",
+    "prefix": "gh-standard",
+    "className": "gh-standard-menu-square",
+    "unicode": "&#60194;"
+  },
+  "message-02": {
+    "encodedCode": "\\eb23",
+    "prefix": "gh-standard",
+    "className": "gh-standard-message-02",
+    "unicode": "&#60195;"
+  },
+  "message-blocked": {
+    "encodedCode": "\\eb24",
+    "prefix": "gh-standard",
+    "className": "gh-standard-message-blocked",
+    "unicode": "&#60196;"
+  },
+  "message-done-02": {
+    "encodedCode": "\\eb25",
+    "prefix": "gh-standard",
+    "className": "gh-standard-message-done-02",
+    "unicode": "&#60197;"
+  },
+  "message-multiple-01": {
+    "encodedCode": "\\eb26",
+    "prefix": "gh-standard",
+    "className": "gh-standard-message-multiple-01",
+    "unicode": "&#60198;"
+  },
+  "message-notification-02": {
+    "encodedCode": "\\eb27",
+    "prefix": "gh-standard",
+    "className": "gh-standard-message-notification-02",
+    "unicode": "&#60199;"
+  },
+  "mic-01": {
+    "encodedCode": "\\eb28",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mic-01",
+    "unicode": "&#60200;"
+  },
+  "microscope": {
+    "encodedCode": "\\eb29",
+    "prefix": "gh-standard",
+    "className": "gh-standard-microscope",
+    "unicode": "&#60201;"
+  },
+  "microsoft": {
+    "encodedCode": "\\eb2a",
+    "prefix": "gh-standard",
+    "className": "gh-standard-microsoft",
+    "unicode": "&#60202;"
+  },
+  "minus-sign": {
+    "encodedCode": "\\eb2b",
+    "prefix": "gh-standard",
+    "className": "gh-standard-minus-sign",
+    "unicode": "&#60203;"
+  },
+  "mobile-programming-02": {
+    "encodedCode": "\\eb2c",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mobile-programming-02",
+    "unicode": "&#60204;"
+  },
+  "mobile-security": {
+    "encodedCode": "\\eb2d",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mobile-security",
+    "unicode": "&#60205;"
+  },
+  "money-02": {
+    "encodedCode": "\\eb2e",
+    "prefix": "gh-standard",
+    "className": "gh-standard-money-02",
+    "unicode": "&#60206;"
+  },
+  "money-lock": {
+    "encodedCode": "\\eb2f",
+    "prefix": "gh-standard",
+    "className": "gh-standard-money-lock",
+    "unicode": "&#60207;"
+  },
+  "money-not-found-02": {
+    "encodedCode": "\\eb30",
+    "prefix": "gh-standard",
+    "className": "gh-standard-money-not-found-02",
+    "unicode": "&#60208;"
+  },
+  "moon-02": {
+    "encodedCode": "\\eb31",
+    "prefix": "gh-standard",
+    "className": "gh-standard-moon-02",
+    "unicode": "&#60209;"
+  },
+  "more-02": {
+    "encodedCode": "\\eb32",
+    "prefix": "gh-standard",
+    "className": "gh-standard-more-02",
+    "unicode": "&#60210;"
+  },
+  "more-horizontal-circle-02": {
+    "encodedCode": "\\eb33",
+    "prefix": "gh-standard",
+    "className": "gh-standard-more-horizontal-circle-02",
+    "unicode": "&#60211;"
+  },
+  "more-horizontal": {
+    "encodedCode": "\\eb34",
+    "prefix": "gh-standard",
+    "className": "gh-standard-more-horizontal",
+    "unicode": "&#60212;"
+  },
+  "more-vertical": {
+    "encodedCode": "\\eb35",
+    "prefix": "gh-standard",
+    "className": "gh-standard-more-vertical",
+    "unicode": "&#60213;"
+  },
+  "more": {
+    "encodedCode": "\\eb36",
+    "prefix": "gh-standard",
+    "className": "gh-standard-more",
+    "unicode": "&#60214;"
+  },
+  "mute": {
+    "encodedCode": "\\eb37",
+    "prefix": "gh-standard",
+    "className": "gh-standard-mute",
+    "unicode": "&#60215;"
+  },
+  "next-week": {
+    "encodedCode": "\\eb38",
+    "prefix": "gh-standard",
+    "className": "gh-standard-next-week",
+    "unicode": "&#60216;"
+  },
+  "next": {
+    "encodedCode": "\\eb39",
+    "prefix": "gh-standard",
+    "className": "gh-standard-next",
+    "unicode": "&#60217;"
+  },
+  "note-add": {
+    "encodedCode": "\\eb3a",
+    "prefix": "gh-standard",
+    "className": "gh-standard-note-add",
+    "unicode": "&#60218;"
+  },
+  "notification-01": {
+    "encodedCode": "\\eb3b",
+    "prefix": "gh-standard",
+    "className": "gh-standard-notification-01",
+    "unicode": "&#60219;"
+  },
+  "notification-02": {
+    "encodedCode": "\\eb3c",
+    "prefix": "gh-standard",
+    "className": "gh-standard-notification-02",
+    "unicode": "&#60220;"
+  },
+  "options-call": {
+    "encodedCode": "\\eb3d",
+    "prefix": "gh-standard",
+    "className": "gh-standard-options-call",
+    "unicode": "&#60221;"
+  },
+  "paint-brush-02": {
+    "encodedCode": "\\eb3e",
+    "prefix": "gh-standard",
+    "className": "gh-standard-paint-brush-02",
+    "unicode": "&#60222;"
+  },
+  "paragraph-spacing": {
+    "encodedCode": "\\eb3f",
+    "prefix": "gh-standard",
+    "className": "gh-standard-paragraph-spacing",
+    "unicode": "&#60223;"
+  },
+  "parking-area-square": {
+    "encodedCode": "\\eb40",
+    "prefix": "gh-standard",
+    "className": "gh-standard-parking-area-square",
+    "unicode": "&#60224;"
+  },
+  "pathfinder-minus-back": {
+    "encodedCode": "\\eb41",
+    "prefix": "gh-standard",
+    "className": "gh-standard-pathfinder-minus-back",
+    "unicode": "&#60225;"
+  },
+  "pathfinder-minus-front": {
+    "encodedCode": "\\eb42",
+    "prefix": "gh-standard",
+    "className": "gh-standard-pathfinder-minus-front",
+    "unicode": "&#60226;"
+  },
+  "pause-circle": {
+    "encodedCode": "\\eb43",
+    "prefix": "gh-standard",
+    "className": "gh-standard-pause-circle",
+    "unicode": "&#60227;"
+  },
+  "payoneer": {
+    "encodedCode": "\\eb44",
+    "prefix": "gh-standard",
+    "className": "gh-standard-payoneer",
+    "unicode": "&#60228;"
+  },
+  "pdf-02": {
+    "encodedCode": "\\eb45",
+    "prefix": "gh-standard",
+    "className": "gh-standard-pdf-02",
+    "unicode": "&#60229;"
+  },
+  "pen-01": {
+    "encodedCode": "\\eb46",
+    "prefix": "gh-standard",
+    "className": "gh-standard-pen-01",
+    "unicode": "&#60230;"
+  },
+  "pencil-edit-01": {
+    "encodedCode": "\\eb47",
+    "prefix": "gh-standard",
+    "className": "gh-standard-pencil-edit-01",
+    "unicode": "&#60231;"
+  },
+  "percent-circle": {
+    "encodedCode": "\\eb48",
+    "prefix": "gh-standard",
+    "className": "gh-standard-percent-circle",
+    "unicode": "&#60232;"
+  },
+  "percent": {
+    "encodedCode": "\\eb49",
+    "prefix": "gh-standard",
+    "className": "gh-standard-percent",
+    "unicode": "&#60233;"
+  },
+  "phone-off-02": {
+    "encodedCode": "\\eb4a",
+    "prefix": "gh-standard",
+    "className": "gh-standard-phone-off-02",
+    "unicode": "&#60234;"
+  },
+  "picture-in-picture-on": {
+    "encodedCode": "\\eb4b",
+    "prefix": "gh-standard",
+    "className": "gh-standard-picture-in-picture-on",
+    "unicode": "&#60235;"
+  },
+  "pie-chart-01": {
+    "encodedCode": "\\eb4c",
+    "prefix": "gh-standard",
+    "className": "gh-standard-pie-chart-01",
+    "unicode": "&#60236;"
+  },
+  "pie-chart-03": {
+    "encodedCode": "\\eb4d",
+    "prefix": "gh-standard",
+    "className": "gh-standard-pie-chart-03",
+    "unicode": "&#60237;"
+  },
+  "pin-02": {
+    "encodedCode": "\\eb4e",
+    "prefix": "gh-standard",
+    "className": "gh-standard-pin-02",
+    "unicode": "&#60238;"
+  },
+  "play-circle": {
+    "encodedCode": "\\eb4f",
+    "prefix": "gh-standard",
+    "className": "gh-standard-play-circle",
+    "unicode": "&#60239;"
+  },
+  "play-store": {
+    "encodedCode": "\\eb50",
+    "prefix": "gh-standard",
+    "className": "gh-standard-play-store",
+    "unicode": "&#60240;"
+  },
+  "plus-sign-circle": {
+    "encodedCode": "\\eb51",
+    "prefix": "gh-standard",
+    "className": "gh-standard-plus-sign-circle",
+    "unicode": "&#60241;"
+  },
+  "power-socket-01": {
+    "encodedCode": "\\eb52",
+    "prefix": "gh-standard",
+    "className": "gh-standard-power-socket-01",
+    "unicode": "&#60242;"
+  },
+  "preference-horizontal": {
+    "encodedCode": "\\eb53",
+    "prefix": "gh-standard",
+    "className": "gh-standard-preference-horizontal",
+    "unicode": "&#60243;"
+  },
+  "printer-off": {
+    "encodedCode": "\\eb54",
+    "prefix": "gh-standard",
+    "className": "gh-standard-printer-off",
+    "unicode": "&#60244;"
+  },
+  "printer": {
+    "encodedCode": "\\eb55",
+    "prefix": "gh-standard",
+    "className": "gh-standard-printer",
+    "unicode": "&#60245;"
+  },
+  "puzzle": {
+    "encodedCode": "\\eb56",
+    "prefix": "gh-standard",
+    "className": "gh-standard-puzzle",
+    "unicode": "&#60246;"
+  },
+  "qr-code-01": {
+    "encodedCode": "\\eb57",
+    "prefix": "gh-standard",
+    "className": "gh-standard-qr-code-01",
+    "unicode": "&#60247;"
+  },
+  "qr-code": {
+    "encodedCode": "\\eb58",
+    "prefix": "gh-standard",
+    "className": "gh-standard-qr-code",
+    "unicode": "&#60248;"
+  },
+  "quote-down": {
+    "encodedCode": "\\eb59",
+    "prefix": "gh-standard",
+    "className": "gh-standard-quote-down",
+    "unicode": "&#60249;"
+  },
+  "radar-03": {
+    "encodedCode": "\\eb5a",
+    "prefix": "gh-standard",
+    "className": "gh-standard-radar-03",
+    "unicode": "&#60250;"
+  },
+  "radio-button": {
+    "encodedCode": "\\eb5b",
+    "prefix": "gh-standard",
+    "className": "gh-standard-radio-button",
+    "unicode": "&#60251;"
+  },
+  "rain-drop": {
+    "encodedCode": "\\eb5c",
+    "prefix": "gh-standard",
+    "className": "gh-standard-rain-drop",
+    "unicode": "&#60252;"
+  },
+  "record": {
+    "encodedCode": "\\eb5d",
+    "prefix": "gh-standard",
+    "className": "gh-standard-record",
+    "unicode": "&#60253;"
+  },
+  "redo-03": {
+    "encodedCode": "\\eb5e",
+    "prefix": "gh-standard",
+    "className": "gh-standard-redo-03",
+    "unicode": "&#60254;"
+  },
+  "redo": {
+    "encodedCode": "\\eb5f",
+    "prefix": "gh-standard",
+    "className": "gh-standard-redo",
+    "unicode": "&#60255;"
+  },
+  "reload": {
+    "encodedCode": "\\eb60",
+    "prefix": "gh-standard",
+    "className": "gh-standard-reload",
+    "unicode": "&#60256;"
+  },
+  "remote-control": {
+    "encodedCode": "\\eb61",
+    "prefix": "gh-standard",
+    "className": "gh-standard-remote-control",
+    "unicode": "&#60257;"
+  },
+  "remove-circle": {
+    "encodedCode": "\\eb62",
+    "prefix": "gh-standard",
+    "className": "gh-standard-remove-circle",
+    "unicode": "&#60258;"
+  },
+  "remove-square": {
+    "encodedCode": "\\eb63",
+    "prefix": "gh-standard",
+    "className": "gh-standard-remove-square",
+    "unicode": "&#60259;"
+  },
+  "restaurant-02": {
+    "encodedCode": "\\eb64",
+    "prefix": "gh-standard",
+    "className": "gh-standard-restaurant-02",
+    "unicode": "&#60260;"
+  },
+  "right-to-left-list-number": {
+    "encodedCode": "\\eb65",
+    "prefix": "gh-standard",
+    "className": "gh-standard-right-to-left-list-number",
+    "unicode": "&#60261;"
+  },
+  "rss": {
+    "encodedCode": "\\eb66",
+    "prefix": "gh-standard",
+    "className": "gh-standard-rss",
+    "unicode": "&#60262;"
+  },
+  "safe-box": {
+    "encodedCode": "\\eb67",
+    "prefix": "gh-standard",
+    "className": "gh-standard-safe-box",
+    "unicode": "&#60263;"
+  },
+  "scissor": {
+    "encodedCode": "\\eb68",
+    "prefix": "gh-standard",
+    "className": "gh-standard-scissor",
+    "unicode": "&#60264;"
+  },
+  "screen-add-to-home": {
+    "encodedCode": "\\eb69",
+    "prefix": "gh-standard",
+    "className": "gh-standard-screen-add-to-home",
+    "unicode": "&#60265;"
+  },
+  "screen-lock-rotation": {
+    "encodedCode": "\\eb6a",
+    "prefix": "gh-standard",
+    "className": "gh-standard-screen-lock-rotation",
+    "unicode": "&#60266;"
+  },
+  "screen-rotation": {
+    "encodedCode": "\\eb6b",
+    "prefix": "gh-standard",
+    "className": "gh-standard-screen-rotation",
+    "unicode": "&#60267;"
+  },
+  "sd-card": {
+    "encodedCode": "\\eb6c",
+    "prefix": "gh-standard",
+    "className": "gh-standard-sd-card",
+    "unicode": "&#60268;"
+  },
+  "search-add": {
+    "encodedCode": "\\eb6d",
+    "prefix": "gh-standard",
+    "className": "gh-standard-search-add",
+    "unicode": "&#60269;"
+  },
+  "search-minus": {
+    "encodedCode": "\\eb6e",
+    "prefix": "gh-standard",
+    "className": "gh-standard-search-minus",
+    "unicode": "&#60270;"
+  },
+  "search-remove": {
+    "encodedCode": "\\eb6f",
+    "prefix": "gh-standard",
+    "className": "gh-standard-search-remove",
+    "unicode": "&#60271;"
+  },
+  "search-replace": {
+    "encodedCode": "\\eb70",
+    "prefix": "gh-standard",
+    "className": "gh-standard-search-replace",
+    "unicode": "&#60272;"
+  },
+  "seat-selector": {
+    "encodedCode": "\\eb71",
+    "prefix": "gh-standard",
+    "className": "gh-standard-seat-selector",
+    "unicode": "&#60273;"
+  },
+  "security-warning": {
+    "encodedCode": "\\eb72",
+    "prefix": "gh-standard",
+    "className": "gh-standard-security-warning",
+    "unicode": "&#60274;"
+  },
+  "send-to-mobile": {
+    "encodedCode": "\\eb73",
+    "prefix": "gh-standard",
+    "className": "gh-standard-send-to-mobile",
+    "unicode": "&#60275;"
+  },
+  "sent": {
+    "encodedCode": "\\eb74",
+    "prefix": "gh-standard",
+    "className": "gh-standard-sent",
+    "unicode": "&#60276;"
+  },
+  "server-stack-02": {
+    "encodedCode": "\\eb75",
+    "prefix": "gh-standard",
+    "className": "gh-standard-server-stack-02",
+    "unicode": "&#60277;"
+  },
+  "settings-01": {
+    "encodedCode": "\\eb76",
+    "prefix": "gh-standard",
+    "className": "gh-standard-settings-01",
+    "unicode": "&#60278;"
+  },
+  "shapes-01": {
+    "encodedCode": "\\eb77",
+    "prefix": "gh-standard",
+    "className": "gh-standard-shapes-01",
+    "unicode": "&#60279;"
+  },
+  "share-08": {
+    "encodedCode": "\\eb78",
+    "prefix": "gh-standard",
+    "className": "gh-standard-share-08",
+    "unicode": "&#60280;"
+  },
+  "share-knowledge": {
+    "encodedCode": "\\eb79",
+    "prefix": "gh-standard",
+    "className": "gh-standard-share-knowledge",
+    "unicode": "&#60281;"
+  },
+  "shield-01": {
+    "encodedCode": "\\eb7a",
+    "prefix": "gh-standard",
+    "className": "gh-standard-shield-01",
+    "unicode": "&#60282;"
+  },
+  "shield-user": {
+    "encodedCode": "\\eb7b",
+    "prefix": "gh-standard",
+    "className": "gh-standard-shield-user",
+    "unicode": "&#60283;"
+  },
+  "shopping-basket-01": {
+    "encodedCode": "\\eb7c",
+    "prefix": "gh-standard",
+    "className": "gh-standard-shopping-basket-01",
+    "unicode": "&#60284;"
+  },
+  "shopping-basket-03": {
+    "encodedCode": "\\eb7d",
+    "prefix": "gh-standard",
+    "className": "gh-standard-shopping-basket-03",
+    "unicode": "&#60285;"
+  },
+  "shopping-cart-01": {
+    "encodedCode": "\\eb7e",
+    "prefix": "gh-standard",
+    "className": "gh-standard-shopping-cart-01",
+    "unicode": "&#60286;"
+  },
+  "shopping-cart-add-01": {
+    "encodedCode": "\\eb7f",
+    "prefix": "gh-standard",
+    "className": "gh-standard-shopping-cart-add-01",
+    "unicode": "&#60287;"
+  },
+  "shopping-cart-remove-02": {
+    "encodedCode": "\\eb80",
+    "prefix": "gh-standard",
+    "className": "gh-standard-shopping-cart-remove-02",
+    "unicode": "&#60288;"
+  },
+  "shrink-dot": {
+    "encodedCode": "\\eb81",
+    "prefix": "gh-standard",
+    "className": "gh-standard-shrink-dot",
+    "unicode": "&#60289;"
+  },
+  "shut-down": {
+    "encodedCode": "\\eb82",
+    "prefix": "gh-standard",
+    "className": "gh-standard-shut-down",
+    "unicode": "&#60290;"
+  },
+  "shutterstock": {
+    "encodedCode": "\\eb83",
+    "prefix": "gh-standard",
+    "className": "gh-standard-shutterstock",
+    "unicode": "&#60291;"
+  },
+  "sidebar-right": {
+    "encodedCode": "\\eb84",
+    "prefix": "gh-standard",
+    "className": "gh-standard-sidebar-right",
+    "unicode": "&#60292;"
+  },
+  "sidebar-top": {
+    "encodedCode": "\\eb85",
+    "prefix": "gh-standard",
+    "className": "gh-standard-sidebar-top",
+    "unicode": "&#60293;"
+  },
+  "signal-low-02": {
+    "encodedCode": "\\eb86",
+    "prefix": "gh-standard",
+    "className": "gh-standard-signal-low-02",
+    "unicode": "&#60294;"
+  },
+  "signal-no-01": {
+    "encodedCode": "\\eb87",
+    "prefix": "gh-standard",
+    "className": "gh-standard-signal-no-01",
+    "unicode": "&#60295;"
+  },
+  "signal-no-02": {
+    "encodedCode": "\\eb88",
+    "prefix": "gh-standard",
+    "className": "gh-standard-signal-no-02",
+    "unicode": "&#60296;"
+  },
+  "smart-phone-01": {
+    "encodedCode": "\\eb89",
+    "prefix": "gh-standard",
+    "className": "gh-standard-smart-phone-01",
+    "unicode": "&#60297;"
+  },
+  "smart-phone-04": {
+    "encodedCode": "\\eb8a",
+    "prefix": "gh-standard",
+    "className": "gh-standard-smart-phone-04",
+    "unicode": "&#60298;"
+  },
+  "smart-phone-landscape": {
+    "encodedCode": "\\eb8b",
+    "prefix": "gh-standard",
+    "className": "gh-standard-smart-phone-landscape",
+    "unicode": "&#60299;"
+  },
+  "smile": {
+    "encodedCode": "\\eb8c",
+    "prefix": "gh-standard",
+    "className": "gh-standard-smile",
+    "unicode": "&#60300;"
+  },
+  "sofa-01": {
+    "encodedCode": "\\eb8d",
+    "prefix": "gh-standard",
+    "className": "gh-standard-sofa-01",
+    "unicode": "&#60301;"
+  },
+  "solid-line-01": {
+    "encodedCode": "\\eb8e",
+    "prefix": "gh-standard",
+    "className": "gh-standard-solid-line-01",
+    "unicode": "&#60302;"
+  },
+  "source-code": {
+    "encodedCode": "\\eb8f",
+    "prefix": "gh-standard",
+    "className": "gh-standard-source-code",
+    "unicode": "&#60303;"
+  },
+  "spam": {
+    "encodedCode": "\\eb90",
+    "prefix": "gh-standard",
+    "className": "gh-standard-spam",
+    "unicode": "&#60304;"
+  },
+  "square-01": {
+    "encodedCode": "\\eb91",
+    "prefix": "gh-standard",
+    "className": "gh-standard-square-01",
+    "unicode": "&#60305;"
+  },
+  "square-arrow-move-down-left": {
+    "encodedCode": "\\eb92",
+    "prefix": "gh-standard",
+    "className": "gh-standard-square-arrow-move-down-left",
+    "unicode": "&#60306;"
+  },
+  "square-f": {
+    "encodedCode": "\\eb93",
+    "prefix": "gh-standard",
+    "className": "gh-standard-square-f",
+    "unicode": "&#60307;"
+  },
+  "square-lock-02": {
+    "encodedCode": "\\eb94",
+    "prefix": "gh-standard",
+    "className": "gh-standard-square-lock-02",
+    "unicode": "&#60308;"
+  },
+  "square": {
+    "encodedCode": "\\eb95",
+    "prefix": "gh-standard",
+    "className": "gh-standard-square",
+    "unicode": "&#60309;"
+  },
+  "stamp": {
+    "encodedCode": "\\eb96",
+    "prefix": "gh-standard",
+    "className": "gh-standard-stamp",
+    "unicode": "&#60310;"
+  },
+  "star-circle": {
+    "encodedCode": "\\eb97",
+    "prefix": "gh-standard",
+    "className": "gh-standard-star-circle",
+    "unicode": "&#60311;"
+  },
+  "star": {
+    "encodedCode": "\\eb98",
+    "prefix": "gh-standard",
+    "className": "gh-standard-star",
+    "unicode": "&#60312;"
+  },
+  "sticky-note-03": {
+    "encodedCode": "\\eb99",
+    "prefix": "gh-standard",
+    "className": "gh-standard-sticky-note-03",
+    "unicode": "&#60313;"
+  },
+  "stop-watch": {
+    "encodedCode": "\\eb9a",
+    "prefix": "gh-standard",
+    "className": "gh-standard-stop-watch",
+    "unicode": "&#60314;"
+  },
+  "store-04": {
+    "encodedCode": "\\eb9b",
+    "prefix": "gh-standard",
+    "className": "gh-standard-store-04",
+    "unicode": "&#60315;"
+  },
+  "summation-01": {
+    "encodedCode": "\\eb9c",
+    "prefix": "gh-standard",
+    "className": "gh-standard-summation-01",
+    "unicode": "&#60316;"
+  },
+  "sun-01": {
+    "encodedCode": "\\eb9d",
+    "prefix": "gh-standard",
+    "className": "gh-standard-sun-01",
+    "unicode": "&#60317;"
+  },
+  "swipe-up-07": {
+    "encodedCode": "\\eb9e",
+    "prefix": "gh-standard",
+    "className": "gh-standard-swipe-up-07",
+    "unicode": "&#60318;"
+  },
+  "tablet-connected-usb": {
+    "encodedCode": "\\eb9f",
+    "prefix": "gh-standard",
+    "className": "gh-standard-tablet-connected-usb",
+    "unicode": "&#60319;"
+  },
+  "tag-01": {
+    "encodedCode": "\\eba0",
+    "prefix": "gh-standard",
+    "className": "gh-standard-tag-01",
+    "unicode": "&#60320;"
+  },
+  "tap-04": {
+    "encodedCode": "\\eba1",
+    "prefix": "gh-standard",
+    "className": "gh-standard-tap-04",
+    "unicode": "&#60321;"
+  },
+  "target-01": {
+    "encodedCode": "\\eba2",
+    "prefix": "gh-standard",
+    "className": "gh-standard-target-01",
+    "unicode": "&#60322;"
+  },
+  "task-01": {
+    "encodedCode": "\\eba3",
+    "prefix": "gh-standard",
+    "className": "gh-standard-task-01",
+    "unicode": "&#60323;"
+  },
+  "task-done-01": {
+    "encodedCode": "\\eba4",
+    "prefix": "gh-standard",
+    "className": "gh-standard-task-done-01",
+    "unicode": "&#60324;"
+  },
+  "task-remove-01": {
+    "encodedCode": "\\eba5",
+    "prefix": "gh-standard",
+    "className": "gh-standard-task-remove-01",
+    "unicode": "&#60325;"
+  },
+  "temperature": {
+    "encodedCode": "\\eba6",
+    "prefix": "gh-standard",
+    "className": "gh-standard-temperature",
+    "unicode": "&#60326;"
+  },
+  "text-align-center": {
+    "encodedCode": "\\eba7",
+    "prefix": "gh-standard",
+    "className": "gh-standard-text-align-center",
+    "unicode": "&#60327;"
+  },
+  "text-align-justify-center": {
+    "encodedCode": "\\eba8",
+    "prefix": "gh-standard",
+    "className": "gh-standard-text-align-justify-center",
+    "unicode": "&#60328;"
+  },
+  "text-align-left": {
+    "encodedCode": "\\eba9",
+    "prefix": "gh-standard",
+    "className": "gh-standard-text-align-left",
+    "unicode": "&#60329;"
+  },
+  "text-align-right": {
+    "encodedCode": "\\ebaa",
+    "prefix": "gh-standard",
+    "className": "gh-standard-text-align-right",
+    "unicode": "&#60330;"
+  },
+  "text-bold": {
+    "encodedCode": "\\ebab",
+    "prefix": "gh-standard",
+    "className": "gh-standard-text-bold",
+    "unicode": "&#60331;"
+  },
+  "text-check": {
+    "encodedCode": "\\ebac",
+    "prefix": "gh-standard",
+    "className": "gh-standard-text-check",
+    "unicode": "&#60332;"
+  },
+  "text-clear": {
+    "encodedCode": "\\ebad",
+    "prefix": "gh-standard",
+    "className": "gh-standard-text-clear",
+    "unicode": "&#60333;"
+  },
+  "text-creation": {
+    "encodedCode": "\\ebae",
+    "prefix": "gh-standard",
+    "className": "gh-standard-text-creation",
+    "unicode": "&#60334;"
+  },
+  "text-font": {
+    "encodedCode": "\\ebaf",
+    "prefix": "gh-standard",
+    "className": "gh-standard-text-font",
+    "unicode": "&#60335;"
+  },
+  "text-indent": {
+    "encodedCode": "\\ebb0",
+    "prefix": "gh-standard",
+    "className": "gh-standard-text-indent",
+    "unicode": "&#60336;"
+  },
+  "text-italic": {
+    "encodedCode": "\\ebb1",
+    "prefix": "gh-standard",
+    "className": "gh-standard-text-italic",
+    "unicode": "&#60337;"
+  },
+  "text-smallcaps": {
+    "encodedCode": "\\ebb2",
+    "prefix": "gh-standard",
+    "className": "gh-standard-text-smallcaps",
+    "unicode": "&#60338;"
+  },
+  "text-strikethrough": {
+    "encodedCode": "\\ebb3",
+    "prefix": "gh-standard",
+    "className": "gh-standard-text-strikethrough",
+    "unicode": "&#60339;"
+  },
+  "text-underline": {
+    "encodedCode": "\\ebb4",
+    "prefix": "gh-standard",
+    "className": "gh-standard-text-underline",
+    "unicode": "&#60340;"
+  },
+  "text-wrap": {
+    "encodedCode": "\\ebb5",
+    "prefix": "gh-standard",
+    "className": "gh-standard-text-wrap",
+    "unicode": "&#60341;"
+  },
+  "text": {
+    "encodedCode": "\\ebb6",
+    "prefix": "gh-standard",
+    "className": "gh-standard-text",
+    "unicode": "&#60342;"
+  },
+  "thumbs-down": {
+    "encodedCode": "\\ebb7",
+    "prefix": "gh-standard",
+    "className": "gh-standard-thumbs-down",
+    "unicode": "&#60343;"
+  },
+  "thumbs-up-down": {
+    "encodedCode": "\\ebb8",
+    "prefix": "gh-standard",
+    "className": "gh-standard-thumbs-up-down",
+    "unicode": "&#60344;"
+  },
+  "thumbs-up": {
+    "encodedCode": "\\ebb9",
+    "prefix": "gh-standard",
+    "className": "gh-standard-thumbs-up",
+    "unicode": "&#60345;"
+  },
+  "tick-02": {
+    "encodedCode": "\\ebba",
+    "prefix": "gh-standard",
+    "className": "gh-standard-tick-02",
+    "unicode": "&#60346;"
+  },
+  "tick-double-02": {
+    "encodedCode": "\\ebbb",
+    "prefix": "gh-standard",
+    "className": "gh-standard-tick-double-02",
+    "unicode": "&#60347;"
+  },
+  "ticket-01": {
+    "encodedCode": "\\ebbc",
+    "prefix": "gh-standard",
+    "className": "gh-standard-ticket-01",
+    "unicode": "&#60348;"
+  },
+  "ticket-02": {
+    "encodedCode": "\\ebbd",
+    "prefix": "gh-standard",
+    "className": "gh-standard-ticket-02",
+    "unicode": "&#60349;"
+  },
+  "time-02": {
+    "encodedCode": "\\ebbe",
+    "prefix": "gh-standard",
+    "className": "gh-standard-time-02",
+    "unicode": "&#60350;"
+  },
+  "time-quarter-02": {
+    "encodedCode": "\\ebbf",
+    "prefix": "gh-standard",
+    "className": "gh-standard-time-quarter-02",
+    "unicode": "&#60351;"
+  },
+  "time-quarter-pass": {
+    "encodedCode": "\\ebc0",
+    "prefix": "gh-standard",
+    "className": "gh-standard-time-quarter-pass",
+    "unicode": "&#60352;"
+  },
+  "trade-down": {
+    "encodedCode": "\\ebc1",
+    "prefix": "gh-standard",
+    "className": "gh-standard-trade-down",
+    "unicode": "&#60353;"
+  },
+  "trade-up": {
+    "encodedCode": "\\ebc2",
+    "prefix": "gh-standard",
+    "className": "gh-standard-trade-up",
+    "unicode": "&#60354;"
+  },
+  "traffic-jam-01": {
+    "encodedCode": "\\ebc3",
+    "prefix": "gh-standard",
+    "className": "gh-standard-traffic-jam-01",
+    "unicode": "&#60355;"
+  },
+  "translation": {
+    "encodedCode": "\\ebc4",
+    "prefix": "gh-standard",
+    "className": "gh-standard-translation",
+    "unicode": "&#60356;"
+  },
+  "triangle": {
+    "encodedCode": "\\ebc5",
+    "prefix": "gh-standard",
+    "className": "gh-standard-triangle",
+    "unicode": "&#60357;"
+  },
+  "unavailable": {
+    "encodedCode": "\\ebc6",
+    "prefix": "gh-standard",
+    "className": "gh-standard-unavailable",
+    "unicode": "&#60358;"
+  },
+  "undo-03": {
+    "encodedCode": "\\ebc7",
+    "prefix": "gh-standard",
+    "className": "gh-standard-undo-03",
+    "unicode": "&#60359;"
+  },
+  "undo": {
+    "encodedCode": "\\ebc8",
+    "prefix": "gh-standard",
+    "className": "gh-standard-undo",
+    "unicode": "&#60360;"
+  },
+  "unfold-less": {
+    "encodedCode": "\\ebc9",
+    "prefix": "gh-standard",
+    "className": "gh-standard-unfold-less",
+    "unicode": "&#60361;"
+  },
+  "unfold-more-down": {
+    "encodedCode": "\\ebca",
+    "prefix": "gh-standard",
+    "className": "gh-standard-unfold-more-down",
+    "unicode": "&#60362;"
+  },
+  "unfold-more-up": {
+    "encodedCode": "\\ebcb",
+    "prefix": "gh-standard",
+    "className": "gh-standard-unfold-more-up",
+    "unicode": "&#60363;"
+  },
+  "unfold-more": {
+    "encodedCode": "\\ebcc",
+    "prefix": "gh-standard",
+    "className": "gh-standard-unfold-more",
+    "unicode": "&#60364;"
+  },
+  "upload-02": {
+    "encodedCode": "\\ebcd",
+    "prefix": "gh-standard",
+    "className": "gh-standard-upload-02",
+    "unicode": "&#60365;"
+  },
+  "upload-04": {
+    "encodedCode": "\\ebce",
+    "prefix": "gh-standard",
+    "className": "gh-standard-upload-04",
+    "unicode": "&#60366;"
+  },
+  "usb": {
+    "encodedCode": "\\ebcf",
+    "prefix": "gh-standard",
+    "className": "gh-standard-usb",
+    "unicode": "&#60367;"
+  },
+  "user-check-01": {
+    "encodedCode": "\\ebd0",
+    "prefix": "gh-standard",
+    "className": "gh-standard-user-check-01",
+    "unicode": "&#60368;"
+  },
+  "user-circle": {
+    "encodedCode": "\\ebd1",
+    "prefix": "gh-standard",
+    "className": "gh-standard-user-circle",
+    "unicode": "&#60369;"
+  },
+  "user-full-view": {
+    "encodedCode": "\\ebd2",
+    "prefix": "gh-standard",
+    "className": "gh-standard-user-full-view",
+    "unicode": "&#60370;"
+  },
+  "user-multiple": {
+    "encodedCode": "\\ebd3",
+    "prefix": "gh-standard",
+    "className": "gh-standard-user-multiple",
+    "unicode": "&#60371;"
+  },
+  "user-search-01": {
+    "encodedCode": "\\ebd4",
+    "prefix": "gh-standard",
+    "className": "gh-standard-user-search-01",
+    "unicode": "&#60372;"
+  },
+  "user": {
+    "encodedCode": "\\ebd5",
+    "prefix": "gh-standard",
+    "className": "gh-standard-user",
+    "unicode": "&#60373;"
+  },
+  "video-01": {
+    "encodedCode": "\\ebd6",
+    "prefix": "gh-standard",
+    "className": "gh-standard-video-01",
+    "unicode": "&#60374;"
+  },
+  "view-agenda": {
+    "encodedCode": "\\ebd7",
+    "prefix": "gh-standard",
+    "className": "gh-standard-view-agenda",
+    "unicode": "&#60375;"
+  },
+  "view-off-slash": {
+    "encodedCode": "\\ebd8",
+    "prefix": "gh-standard",
+    "className": "gh-standard-view-off-slash",
+    "unicode": "&#60376;"
+  },
+  "view-off": {
+    "encodedCode": "\\ebd9",
+    "prefix": "gh-standard",
+    "className": "gh-standard-view-off",
+    "unicode": "&#60377;"
+  },
+  "view": {
+    "encodedCode": "\\ebda",
+    "prefix": "gh-standard",
+    "className": "gh-standard-view",
+    "unicode": "&#60378;"
+  },
+  "volume-high": {
+    "encodedCode": "\\ebdb",
+    "prefix": "gh-standard",
+    "className": "gh-standard-volume-high",
+    "unicode": "&#60379;"
+  },
+  "volume-low": {
+    "encodedCode": "\\ebdc",
+    "prefix": "gh-standard",
+    "className": "gh-standard-volume-low",
+    "unicode": "&#60380;"
+  },
+  "volume-mute-01": {
+    "encodedCode": "\\ebdd",
+    "prefix": "gh-standard",
+    "className": "gh-standard-volume-mute-01",
+    "unicode": "&#60381;"
+  },
+  "volume-off": {
+    "encodedCode": "\\ebde",
+    "prefix": "gh-standard",
+    "className": "gh-standard-volume-off",
+    "unicode": "&#60382;"
+  },
+  "wallet-04": {
+    "encodedCode": "\\ebdf",
+    "prefix": "gh-standard",
+    "className": "gh-standard-wallet-04",
+    "unicode": "&#60383;"
+  },
+  "web-design-01": {
+    "encodedCode": "\\ebe0",
+    "prefix": "gh-standard",
+    "className": "gh-standard-web-design-01",
+    "unicode": "&#60384;"
+  },
+  "whatsapp": {
+    "encodedCode": "\\ebe1",
+    "prefix": "gh-standard",
+    "className": "gh-standard-whatsapp",
+    "unicode": "&#60385;"
+  },
+  "wifi-circle": {
+    "encodedCode": "\\ebe2",
+    "prefix": "gh-standard",
+    "className": "gh-standard-wifi-circle",
+    "unicode": "&#60386;"
+  },
+  "wifi-error-02": {
+    "encodedCode": "\\ebe3",
+    "prefix": "gh-standard",
+    "className": "gh-standard-wifi-error-02",
+    "unicode": "&#60387;"
+  },
+  "wifi-lock": {
+    "encodedCode": "\\ebe4",
+    "prefix": "gh-standard",
+    "className": "gh-standard-wifi-lock",
+    "unicode": "&#60388;"
+  },
+  "wifi-no-signal": {
+    "encodedCode": "\\ebe5",
+    "prefix": "gh-standard",
+    "className": "gh-standard-wifi-no-signal",
+    "unicode": "&#60389;"
+  },
+  "wifi-off-02": {
+    "encodedCode": "\\ebe6",
+    "prefix": "gh-standard",
+    "className": "gh-standard-wifi-off-02",
+    "unicode": "&#60390;"
+  },
+  "work": {
+    "encodedCode": "\\ebe7",
+    "prefix": "gh-standard",
+    "className": "gh-standard-work",
+    "unicode": "&#60391;"
+  },
+  "wrench-01": {
+    "encodedCode": "\\ebe8",
+    "prefix": "gh-standard",
+    "className": "gh-standard-wrench-01",
+    "unicode": "&#60392;"
+  },
+  "zap": {
+    "encodedCode": "\\ebe9",
+    "prefix": "gh-standard",
+    "className": "gh-standard-zap",
+    "unicode": "&#60393;"
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+.tmp/
+.claude/
+scripts/
+data/
+*.mjs
+package.json
+package-lock.json
+README.md
+rules.md
+CLAUDE.md

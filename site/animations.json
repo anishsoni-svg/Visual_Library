@@ -1,0 +1,4 @@
+{
+  "_doc": "Drop entries into items[] to populate the Animation section. Each item: { name, src, tags? }. src can be a .json (Lottie), .lottie (dotLottie), or .riv (Rive) file. Type is auto-detected from the extension — live preview plays right in the card.",
+  "items": []
+}

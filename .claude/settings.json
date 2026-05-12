@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__figma__get_screenshot",
+      "mcp__figma__get_design_context",
+      "mcp__figma__get_metadata",
+      "mcp__Claude_Preview__preview_screenshot",
+      "mcp__Claude_Preview__preview_console_logs",
+      "mcp__Claude_Preview__preview_list",
+      "mcp__Claude_Preview__preview_network",
+      "mcp__Claude_Preview__preview_inspect",
+      "mcp__lottiefiles-creator__get_api_doc",
+      "mcp__lottiefiles-creator__get_rules",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "mcp__mcp-registry__search_mcp_registry",
+      "Bash(curl -s *)"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "_doc": "Spots — 64×64 illustrated-icons from Mint Library file RconsMlkjX3frOjBDfvFKQ → 'images-1:1/illustrated-icons' section (node 9503:14812). Figma slashes ('mf/nfo') become underscores ('mf_nfo') for filesystem safety. Skipping all ❌❌❌-prefixed deprecated frames, the duplicated 'NFO' example-state frames, and the text-label group frames.",
+  "fileKey": "RconsMlkjX3frOjBDfvFKQ",
+  "category": "spot",
+  "items": [
+    { "name": "mf_high_return",                 "light": "9503:14882", "dark": "9503:14885" },
+    { "name": "mf_tax_saving",                  "light": "9503:14889", "dark": "9503:14892" },
+    { "name": "mf_technology",                  "light": "9503:14896", "dark": "9503:14899" },
+    { "name": "mf_nfo",                         "light": "9503:14903", "dark": "9503:14906" },
+    { "name": "mf_sip_with_500",                "light": "9503:14910", "dark": "9503:14913" },
+    { "name": "mf_top_companies",               "light": "9503:14917", "dark": "9503:14920" },
+    { "name": "mf_large_cap",                   "light": "9503:14924", "dark": "9503:14927" },
+    { "name": "mf_mid_cap",                     "light": "9503:14931", "dark": "9503:14934" },
+    { "name": "mf_small_cap",                   "light": "9503:14938", "dark": "9503:14941" },
+    { "name": "mf_infra",                       "light": "9503:14945", "dark": "9503:14948" },
+    { "name": "mf_pharma",                      "light": "9503:14952", "dark": "9503:14955" },
+    { "name": "mf_better_than_fd",              "light": "9503:14959", "dark": "9503:14962" },
+    { "name": "mf_global_funds",                "light": "9503:14966", "dark": "9503:14969" },
+    { "name": "mf_gold_funds",                  "light": "9503:14973", "dark": "9503:14976" },
+    { "name": "mf_liquid_funds",                "light": "9503:14980", "dark": "9503:14983" },
+    { "name": "mf_index_funds",                 "light": "9503:14987", "dark": "9503:14990" },
+    { "name": "mf_sif",                         "light": "14563:220",  "dark": "14563:221"  },
+
+    { "name": "stocks_ipo",                     "light": "9503:14994", "dark": "9503:14997" },
+    { "name": "stocks_etf",                     "light": "9503:15001", "dark": "9503:15004" },
+    { "name": "stocks_sovereign_gold_bonds",    "light": "9503:15008", "dark": "9503:15011" },
+    { "name": "stocks_intraday",                "light": "9503:15015", "dark": "9503:15018" },
+    { "name": "stocks_fno",                     "light": "9503:15022", "dark": "9503:15025" },
+    { "name": "stocks_screener",                "light": "9503:15029", "dark": "9503:15032" },
+    { "name": "stocks_transaction",             "light": "9503:15365", "dark": "9503:15367" },
+    { "name": "stocks_holdings",                "light": "9503:15370", "dark": "9503:15372" },
+    { "name": "stocks_cashless_mtf",            "light": "12037:258",  "dark": "12037:257"  },
+
+    { "name": "banking_savings_account",        "light": "9503:15036", "dark": "9503:15039" },
+    { "name": "banking_fixed_deposits",         "light": "9503:15043", "dark": "9503:15046" },
+    { "name": "banking_digital_gold_locker",    "light": "9503:15050", "dark": "9503:15053" },
+
+    { "name": "fno_candles",                    "light": "10093:37",   "dark": "10093:38"   },
+
+    { "name": "pay_cable_bill",                 "light": "13839:2505", "dark": "13839:2508" },
+
+    { "name": "loans_buy_on_emi_refrigerator",  "light": "13839:2780", "dark": "13839:2783" },
+    { "name": "loans_buy_on_emi_washing_machine","light": "13839:2787", "dark": "13839:2790" },
+    { "name": "loans_buy_on_emi_television",    "light": "13839:2794", "dark": "13839:2797" },
+    { "name": "loans_buy_on_emi_ac",            "light": "13839:2801", "dark": "13839:2804" },
+    { "name": "loans_buy_on_emi_microwave",     "light": "13839:2808", "dark": "13839:2811" },
+    { "name": "loans_buy_on_emi_laptop",        "light": "13839:2815", "dark": "13839:2818" },
+    { "name": "loans_buy_on_emi_box_carton",    "light": "13839:2822", "dark": "13839:2825" },
+    { "name": "loans_buy_on_emi_phone",         "light": "13839:2829", "dark": "13839:2832" }
+  ]
+}

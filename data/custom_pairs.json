@@ -1,0 +1,106 @@
+[
+  {
+    "name": "mds_ic_huge_product_unfold_more",
+    "standard": {
+      "nodeId": "7592:31282",
+      "url": "https://www.figma.com/api/mcp/asset/33f7c9c9-5ea7-4584-9e47-db882a9d2874",
+      "place": { "type": "inset", "top": 26.04, "right": 13.54, "bottom": 26.04, "left": 13.54 }
+    },
+    "rounded": {
+      "nodeId": "7592:31283",
+      "url": "https://www.figma.com/api/mcp/asset/1a9f30d7-42f3-408a-a7ee-c4a76cee2918",
+      "place": { "type": "inset", "top": 26.04, "right": 13.54, "bottom": 26.04, "left": 13.54 }
+    }
+  },
+  {
+    "name": "mds_ic_huge_product_unlisted_icon",
+    "standard": {
+      "nodeId": "7592:31390",
+      "url": "https://www.figma.com/api/mcp/asset/c4c95da4-1a90-4898-8274-6c6b95bf04c0",
+      "place": { "type": "inset", "top": 7.29, "right": 7.29, "bottom": 7.29, "left": 7.29 }
+    },
+    "rounded": {
+      "nodeId": "7592:31391",
+      "url": "https://www.figma.com/api/mcp/asset/9822a9a1-10e5-445d-a90a-284cfa9cc16d",
+      "place": { "type": "inset", "top": 7.29, "right": 7.29, "bottom": 7.29, "left": 7.29 }
+    }
+  },
+  {
+    "name": "mds_ic_huge_expand",
+    "standard": {
+      "nodeId": "8166:29751",
+      "url": "https://www.figma.com/api/mcp/asset/fc9a2f4b-c47a-4d02-be89-197ff9cd0af2",
+      "place": { "type": "inset", "top": 17.42, "right": 17.42, "bottom": 17.4, "left": 17.42 }
+    },
+    "rounded": {
+      "nodeId": "8166:29755",
+      "url": "https://www.figma.com/api/mcp/asset/def4ad9c-5381-4c90-ac87-bd691c4fad3b",
+      "place": { "type": "inset", "top": 17.11, "right": 17.11, "bottom": 17.11, "left": 17.12 }
+    }
+  },
+  {
+    "name": "mds_ic_huge_product_stocks_sip",
+    "standard": {
+      "nodeId": "7592:33274",
+      "url": "https://www.figma.com/api/mcp/asset/68ce53cc-7df6-4851-9a2c-8deb468a42c8",
+      "place": { "type": "full" }
+    },
+    "rounded": {
+      "nodeId": "7592:33275",
+      "url": "https://www.figma.com/api/mcp/asset/d7f9ada5-cce6-4ea2-b898-150b40978ef5",
+      "place": { "type": "full" }
+    }
+  },
+  {
+    "name": "mds_ic_huge_product_dll",
+    "standard": {
+      "nodeId": "7592:33276",
+      "url": "https://www.figma.com/api/mcp/asset/85ba29fa-122d-4ec9-a121-1da550a83ff9",
+      "place": { "type": "inset", "top": 5.21, "right": 7.39, "bottom": 5.21, "left": 7.39 }
+    },
+    "rounded": {
+      "nodeId": "7592:33277",
+      "url": "https://www.figma.com/api/mcp/asset/cfc9e9fe-c0e9-45d0-906a-69f62b7540ef",
+      "place": { "type": "inset", "top": 5.45, "right": 7.39, "bottom": 5.45, "left": 7.39 }
+    }
+  },
+  {
+    "name": "mds_ic_huge_product_bonds",
+    "standard": {
+      "nodeId": "7592:33304",
+      "url": "https://www.figma.com/api/mcp/asset/b630d0f4-5a25-437e-bf46-e219a9efbdda",
+      "place": { "type": "aspect-centered", "leftRight": 5.21, "aspectW": 21.5, "aspectH": 18.59 }
+    },
+    "rounded": {
+      "nodeId": "7592:33305",
+      "url": "https://www.figma.com/api/mcp/asset/9a77cfe2-3e8f-47d9-800e-ff1a83e3aca4",
+      "place": { "type": "aspect-centered", "leftRight": 5.205, "aspectW": 21.500205993652344, "aspectH": 18.590131759643555 }
+    }
+  },
+  {
+    "name": "mds_ic_huge_product_sell",
+    "standard": {
+      "nodeId": "7592:33314",
+      "url": "https://www.figma.com/api/mcp/asset/e99c8632-83d6-49f5-a454-d9ec2b8071f2",
+      "place": { "type": "aspect-centered", "leftRight": 5.21, "aspectW": 21.5, "aspectH": 20.4967 }
+    },
+    "rounded": {
+      "nodeId": "7592:33315",
+      "url": "https://www.figma.com/api/mcp/asset/3f46d036-1027-4e46-88c7-8ae99e3f1947",
+      "place": { "type": "aspect-centered", "leftRight": 5.21, "aspectW": 21.5, "aspectH": 20.496665954589844 }
+    }
+  },
+  {
+    "name": "mds_ic_huge_product_buy",
+    "standard": {
+      "nodeId": "7592:33316",
+      "url": "https://www.figma.com/api/mcp/asset/6e0b2c6d-8acd-4014-8112-141ee2fa3b98",
+      "place": { "type": "inset", "top": 5.21, "right": 3.02, "bottom": 5.21, "left": 3.02 }
+    },
+    "rounded": {
+      "nodeId": "7592:33317",
+      "url": "https://www.figma.com/api/mcp/asset/00b6b9f8-a758-4a37-a638-2bfaf2a17e4f",
+      "place": { "type": "inset", "top": 5.21, "right": 3.02, "bottom": 5.21, "left": 3.02 }
+    }
+  }
+]

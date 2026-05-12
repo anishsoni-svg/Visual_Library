@@ -1,0 +1,487 @@
+{
+  "summary": {
+    "total_processed": 449,
+    "with_mint": 445,
+    "missing_mint_count": 4,
+    "pair_section_mismatch_count": 0,
+    "pair_y_mismatch_count": 0,
+    "pair_x_order_mismatch_count": 0,
+    "low_keyword_count": 110
+  },
+  "missing_mint": [
+    {
+      "name": "eraser-01",
+      "section": "icon-mapping-2",
+      "y": 1432.0,
+      "suggested_mint": "mds_ic_backspace",
+      "suggested_delta_y": -24.0
+    },
+    {
+      "name": "scissor",
+      "section": "icon-mapping-2",
+      "y": 1688.0,
+      "suggested_mint": "mds_ic_content_cut",
+      "suggested_delta_y": -24.0
+    },
+    {
+      "name": "unfold-more",
+      "section": "icon-mapping-7",
+      "y": 3352.0,
+      "suggested_mint": "mds_ic_chevron_double_close",
+      "suggested_delta_y": -24.0
+    },
+    {
+      "name": "hourglass",
+      "section": "icon-mapping-8",
+      "y": 3544.0,
+      "suggested_mint": "mds_ic_hourglass_outline",
+      "suggested_delta_y": -24.0
+    }
+  ],
+  "pair_section_mismatch": [],
+  "pair_y_mismatch": [],
+  "pair_x_order_mismatch": [],
+  "low_keyword_count": [
+    {
+      "name": "more-02",
+      "count": 2
+    },
+    {
+      "name": "link-05",
+      "count": 4
+    },
+    {
+      "name": "license",
+      "count": 4
+    },
+    {
+      "name": "upload-02",
+      "count": 3
+    },
+    {
+      "name": "folder-shared-01",
+      "count": 4
+    },
+    {
+      "name": "more",
+      "count": 2
+    },
+    {
+      "name": "battery-charging-01",
+      "count": 4
+    },
+    {
+      "name": "battery-full",
+      "count": 4
+    },
+    {
+      "name": "bluetooth",
+      "count": 4
+    },
+    {
+      "name": "activity-05",
+      "count": 2
+    },
+    {
+      "name": "microscope",
+      "count": 2
+    },
+    {
+      "name": "energy",
+      "count": 4
+    },
+    {
+      "name": "task-01",
+      "count": 3
+    },
+    {
+      "name": "inbox",
+      "count": 1
+    },
+    {
+      "name": "next-week",
+      "count": 2
+    },
+    {
+      "name": "redo-03",
+      "count": 1
+    },
+    {
+      "name": "floppy-disk",
+      "count": 3
+    },
+    {
+      "name": "live-streaming-02",
+      "count": 3
+    },
+    {
+      "name": "calculate",
+      "count": 1
+    },
+    {
+      "name": "grid-02",
+      "count": 4
+    },
+    {
+      "name": "undo-03",
+      "count": 1
+    },
+    {
+      "name": "approximately-equal",
+      "count": 3
+    },
+    {
+      "name": "sofa-01",
+      "count": 2
+    },
+    {
+      "name": "text",
+      "count": 4
+    },
+    {
+      "name": "border-horizontal",
+      "count": 2
+    },
+    {
+      "name": "border-none-01",
+      "count": 3
+    },
+    {
+      "name": "border-left-02",
+      "count": 4
+    },
+    {
+      "name": "border-right-02",
+      "count": 4
+    },
+    {
+      "name": "logout-01",
+      "count": 4
+    },
+    {
+      "name": "border-vertical",
+      "count": 2
+    },
+    {
+      "name": "summation-01",
+      "count": 2
+    },
+    {
+      "name": "flashlight",
+      "count": 2
+    },
+    {
+      "name": "solid-line-01",
+      "count": 3
+    },
+    {
+      "name": "text-wrap",
+      "count": 4
+    },
+    {
+      "name": "disability-01",
+      "count": 2
+    },
+    {
+      "name": "anchor",
+      "count": 1
+    },
+    {
+      "name": "api",
+      "count": 1
+    },
+    {
+      "name": "shutterstock",
+      "count": 3
+    },
+    {
+      "name": "id",
+      "count": 3
+    },
+    {
+      "name": "reload",
+      "count": 2
+    },
+    {
+      "name": "layout-03",
+      "count": 3
+    },
+    {
+      "name": "bug-02",
+      "count": 4
+    },
+    {
+      "name": "traffic-jam-01",
+      "count": 3
+    },
+    {
+      "name": "contact-book",
+      "count": 3
+    },
+    {
+      "name": "copyright",
+      "count": 1
+    },
+    {
+      "name": "delete-01",
+      "count": 4
+    },
+    {
+      "name": "server-stack-02",
+      "count": 3
+    },
+    {
+      "name": "eco-power",
+      "count": 2
+    },
+    {
+      "name": "seat-selector",
+      "count": 3
+    },
+    {
+      "name": "filter",
+      "count": 4
+    },
+    {
+      "name": "legal-02",
+      "count": 2
+    },
+    {
+      "name": "download-04",
+      "count": 3
+    },
+    {
+      "name": "gif-01",
+      "count": 1
+    },
+    {
+      "name": "internet",
+      "count": 2
+    },
+    {
+      "name": "label",
+      "count": 4
+    },
+    {
+      "name": "bulb",
+      "count": 2
+    },
+    {
+      "name": "edge-style",
+      "count": 3
+    },
+    {
+      "name": "login-02",
+      "count": 1
+    },
+    {
+      "name": "logout-02",
+      "count": 1
+    },
+    {
+      "name": "inbox-unread",
+      "count": 4
+    },
+    {
+      "name": "power-socket-01",
+      "count": 3
+    },
+    {
+      "name": "estimate-02",
+      "count": 3
+    },
+    {
+      "name": "album-02",
+      "count": 3
+    },
+    {
+      "name": "picture-in-picture-on",
+      "count": 4
+    },
+    {
+      "name": "printer",
+      "count": 2
+    },
+    {
+      "name": "ai-generative",
+      "count": 4
+    },
+    {
+      "name": "sticky-note-03",
+      "count": 2
+    },
+    {
+      "name": "store-04",
+      "count": 1
+    },
+    {
+      "name": "sidebar-top",
+      "count": 3
+    },
+    {
+      "name": "calculator-01",
+      "count": 3
+    },
+    {
+      "name": "film-02",
+      "count": 2
+    },
+    {
+      "name": "coins-02",
+      "count": 2
+    },
+    {
+      "name": "radar-03",
+      "count": 3
+    },
+    {
+      "name": "translation",
+      "count": 4
+    },
+    {
+      "name": "carousel-horizontal-02",
+      "count": 3
+    },
+    {
+      "name": "layout-3-column",
+      "count": 3
+    },
+    {
+      "name": "3-d-view",
+      "count": 4
+    },
+    {
+      "name": "view-agenda",
+      "count": 2
+    },
+    {
+      "name": "work",
+      "count": 4
+    },
+    {
+      "name": "camera-01",
+      "count": 3
+    },
+    {
+      "name": "pdf-02",
+      "count": 4
+    },
+    {
+      "name": "next",
+      "count": 2
+    },
+    {
+      "name": "call-end-02",
+      "count": 4
+    },
+    {
+      "name": "call-missed-04",
+      "count": 4
+    },
+    {
+      "name": "comment-01",
+      "count": 4
+    },
+    {
+      "name": "conference",
+      "count": 2
+    },
+    {
+      "name": "printer-off",
+      "count": 4
+    },
+    {
+      "name": "rss",
+      "count": 2
+    },
+    {
+      "name": "mail-01",
+      "count": 4
+    },
+    {
+      "name": "star",
+      "count": 4
+    },
+    {
+      "name": "notification-01",
+      "count": 2
+    },
+    {
+      "name": "share-08",
+      "count": 4
+    },
+    {
+      "name": "whatsapp",
+      "count": 1
+    },
+    {
+      "name": "more-horizontal",
+      "count": 2
+    },
+    {
+      "name": "more-vertical",
+      "count": 2
+    },
+    {
+      "name": "home-11",
+      "count": 4
+    },
+    {
+      "name": "menu-01",
+      "count": 4
+    },
+    {
+      "name": "bank",
+      "count": 4
+    },
+    {
+      "name": "key-02",
+      "count": 4
+    },
+    {
+      "name": "megaphone-03",
+      "count": 2
+    },
+    {
+      "name": "copy-02",
+      "count": 1
+    },
+    {
+      "name": "percent",
+      "count": 3
+    },
+    {
+      "name": "wallet-04",
+      "count": 4
+    },
+    {
+      "name": "adjust-position",
+      "count": 2
+    },
+    {
+      "name": "electricity-stack",
+      "count": 3
+    },
+    {
+      "name": "mds_ic_huge_expand",
+      "count": 4
+    },
+    {
+      "name": "mds_ic_huge_product_dll",
+      "count": 1
+    },
+    {
+      "name": "mds_ic_huge_product_bonds",
+      "count": 4
+    },
+    {
+      "name": "mds_ic_huge_product_sell",
+      "count": 3
+    },
+    {
+      "name": "mds_ic_huge_product_buy",
+      "count": 3
+    }
+  ],
+  "per_icon_issues": {}
+}

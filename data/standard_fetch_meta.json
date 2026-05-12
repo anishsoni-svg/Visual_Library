@@ -1,0 +1,5766 @@
+[
+  {
+    "name": "3-d-view",
+    "id": "7592:32732",
+    "url": "https://www.figma.com/api/mcp/asset/1896c9cd-d2e4-47b1-98b0-cf900d8b69a8",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "activity-05",
+    "id": "7592:31388",
+    "url": "https://www.figma.com/api/mcp/asset/f4ce311b-c04e-40df-990a-66afd43f5e45",
+    "place": {
+      "type": "inset",
+      "top": 21.36,
+      "right": 12.08,
+      "bottom": 21.36,
+      "left": 12.08
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "activity-circle",
+    "id": "7592:31262",
+    "url": "https://www.figma.com/api/mcp/asset/b7945578-6c9c-425d-a004-1678137e09c5",
+    "place": {
+      "type": "inset",
+      "top": 4.58,
+      "right": 4.58,
+      "bottom": 4.58,
+      "left": 4.58
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "activity-spark",
+    "id": "7592:33286",
+    "url": "https://www.figma.com/api/mcp/asset/ce69a0c8-f5f8-4930-ab75-1083884e82cc",
+    "place": {
+      "type": "inset",
+      "top": 8.55,
+      "right": 4.38,
+      "bottom": 4.38,
+      "left": 8.55
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "add-01",
+    "id": "7592:33238",
+    "url": "https://www.figma.com/api/mcp/asset/56f16bcb-6cb7-4b55-af53-d57f08856bc1",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 13.54,
+      "bottom": 13.54,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "add-circle",
+    "id": "7592:32229",
+    "url": "https://www.figma.com/api/mcp/asset/8a9eb9b0-2f54-46a2-9914-2c4b78a65f2f",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "add-square",
+    "id": "7592:31988",
+    "url": "https://www.figma.com/api/mcp/asset/cee352f2-4bee-45a3-b7a2-7c1814f4f839",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "adjust-position",
+    "id": "7592:33290",
+    "url": "https://www.figma.com/api/mcp/asset/943fb30e-f67f-4599-bdb1-369b5575da23",
+    "place": {
+      "type": "inset",
+      "top": 11.98,
+      "right": 4.58,
+      "bottom": 11.98,
+      "left": 4.58
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "ai-beautify",
+    "id": "7592:33145",
+    "url": "https://www.figma.com/api/mcp/asset/202c48b4-de89-4549-b601-9d8950620d2d",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.38,
+      "left": 9.37
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "ai-generative",
+    "id": "7592:32628",
+    "url": "https://www.figma.com/api/mcp/asset/236e2ad4-ad76-45eb-b455-99f01ed2d522",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "alarm-clock",
+    "id": "7592:31298",
+    "url": "https://www.figma.com/api/mcp/asset/0eea2d08-af1e-452b-98f7-5bb62b16be8e",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.81,
+      "bottom": 5.21,
+      "left": 5.81
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "album-02",
+    "id": "7592:32576",
+    "url": "https://www.figma.com/api/mcp/asset/43a19caa-1193-4dd4-a535-c427c6f0cb65",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "alert-02",
+    "id": "7592:32929",
+    "url": "https://www.figma.com/api/mcp/asset/2b366347-41f9-40bc-880c-bce6d22d0aa5",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.38,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "alert-circle",
+    "id": "7592:32931",
+    "url": "https://www.figma.com/api/mcp/asset/5ab95080-1470-4b02-9bb8-3f5c972afa72",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "all-bookmark",
+    "id": "7592:32343",
+    "url": "https://www.figma.com/api/mcp/asset/3023c6c5-a712-4bc0-a236-9cd8df81250b",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 13.54,
+      "bottom": 5.21,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "analytics-01",
+    "id": "7592:32187",
+    "url": "https://www.figma.com/api/mcp/asset/12c5d390-e48b-4504-91e8-ab33940b4a17",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "anchor",
+    "id": "7592:32237",
+    "url": "https://www.figma.com/api/mcp/asset/3b31f360-3625-4a31-a28b-1d55ebeb8f7d",
+    "place": {
+      "type": "inset",
+      "top": 9.4,
+      "right": 9.38,
+      "bottom": 9.4,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "api",
+    "id": "7592:32239",
+    "url": "https://www.figma.com/api/mcp/asset/99c05d0b-dfa7-488d-8076-d071243c8e7a",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "apple-reminder",
+    "id": "7592:31996",
+    "url": "https://www.figma.com/api/mcp/asset/8137f1ad-8bf7-440c-b2c8-3c1d9913273d",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "approximately-equal",
+    "id": "7592:32042",
+    "url": "https://www.figma.com/api/mcp/asset/57bedb3d-08d8-4e95-a5f8-3beda6f7f1a8",
+    "place": {
+      "type": "inset",
+      "top": 21.88,
+      "right": 13.54,
+      "bottom": 21.87,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "arrow-all-direction",
+    "id": "7592:33310",
+    "url": "https://www.figma.com/api/mcp/asset/f6e15792-a62b-4cf7-8417-cf2b56032fce",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.37,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "arrow-down-01",
+    "id": "7592:32965",
+    "url": "https://www.figma.com/api/mcp/asset/14f33850-2596-43e7-99fb-0164fc23edb8",
+    "place": {
+      "type": "inset",
+      "top": 34.38,
+      "right": 21.88,
+      "bottom": 34.38,
+      "left": 21.87
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "arrow-down-02",
+    "id": "7592:33085",
+    "url": "https://www.figma.com/api/mcp/asset/733362d0-ea5f-4b70-9964-eaedff805453",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 26.04,
+      "bottom": 13.54,
+      "left": 26.04
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "arrow-down-left-01",
+    "id": "7592:33093",
+    "url": "https://www.figma.com/api/mcp/asset/2a007926-fea6-410f-98a4-e98433a35712",
+    "place": {
+      "type": "inset",
+      "top": 21.87,
+      "right": 21.87,
+      "bottom": 21.87,
+      "left": 21.79
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "arrow-down-right-01",
+    "id": "7592:33089",
+    "url": "https://www.figma.com/api/mcp/asset/8a95bf6d-80f4-46e2-b6ae-f61b87750e67",
+    "place": {
+      "type": "inset",
+      "top": 21.87,
+      "right": 21.87,
+      "bottom": 21.87,
+      "left": 21.88
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "arrow-left-01",
+    "id": "7592:32975",
+    "url": "https://www.figma.com/api/mcp/asset/e0b6942c-99d3-4cf7-bc9e-9d7b0a27ebab",
+    "place": {
+      "type": "inset",
+      "top": 21.88,
+      "right": 34.37,
+      "bottom": 21.88,
+      "left": 34.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "arrow-left-right",
+    "id": "7592:32640",
+    "url": "https://www.figma.com/api/mcp/asset/a95d04ca-b2fe-469c-aa79-ed7bf4dea809",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 12.98,
+      "bottom": 13.54,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "arrow-right-01",
+    "id": "7592:32977",
+    "url": "https://www.figma.com/api/mcp/asset/83565849-6978-4b54-bd4d-6a859c412963",
+    "place": {
+      "type": "inset",
+      "top": 21.88,
+      "right": 34.38,
+      "bottom": 21.88,
+      "left": 34.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "arrow-right-02",
+    "id": "7592:33083",
+    "url": "https://www.figma.com/api/mcp/asset/26759688-1c4a-4a61-bc0b-9712ed46b3fd",
+    "place": {
+      "type": "inset",
+      "top": 26.04,
+      "right": 13.54,
+      "bottom": 26.04,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "arrow-shrink",
+    "id": "7592:32377",
+    "url": "https://www.figma.com/api/mcp/asset/4746fffc-7204-4a67-99d7-3051489e9b7a",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.38,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "arrow-shrink-02",
+    "id": "7592:32754",
+    "url": "https://www.figma.com/api/mcp/asset/75150a82-b49b-4783-9360-3b8786162b13",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.37,
+      "left": 9.37
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "arrow-up-01",
+    "id": "7592:32967",
+    "url": "https://www.figma.com/api/mcp/asset/ce981369-7d6b-450b-af29-f13cdbbfae98",
+    "place": {
+      "type": "inset",
+      "top": 34.38,
+      "right": 21.88,
+      "bottom": 34.37,
+      "left": 21.87
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "arrow-up-02",
+    "id": "7592:33079",
+    "url": "https://www.figma.com/api/mcp/asset/aebb6c1b-90d1-4780-957b-95ade310a7b4",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 26.04,
+      "bottom": 13.54,
+      "left": 26.04
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "arrow-up-down",
+    "id": "7592:32869",
+    "url": "https://www.figma.com/api/mcp/asset/918219e4-e8de-47e1-89a7-7172f5ba760f",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 13.54,
+      "bottom": 13.54,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "arrow-up-left-01",
+    "id": "7592:33091",
+    "url": "https://www.figma.com/api/mcp/asset/319326d9-5ddd-4893-9552-e30ed6336f26",
+    "place": {
+      "type": "inset",
+      "top": 21.88,
+      "right": 21.87,
+      "bottom": 21.87,
+      "left": 21.88
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "arrow-up-right-01",
+    "id": "7592:33087",
+    "url": "https://www.figma.com/api/mcp/asset/4acd4a30-b9d5-4122-81fb-adcef867a110",
+    "place": {
+      "type": "inset",
+      "top": 21.88,
+      "right": 21.87,
+      "bottom": 21.88,
+      "left": 21.88
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "arrow-up-right-stack",
+    "id": "7592:31290",
+    "url": "https://www.figma.com/api/mcp/asset/b711b7e3-7d31-4a58-b1ba-f93314781527",
+    "place": {
+      "type": "inset",
+      "top": 15.47,
+      "right": 15.47,
+      "bottom": 15.47,
+      "left": 15.47
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "arrow-vertical",
+    "id": "7592:32181",
+    "url": "https://www.figma.com/api/mcp/asset/0e4e2125-4d8e-442b-ba82-bbcbd1e72943",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 34.38,
+      "bottom": 5.21,
+      "left": 34.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "at",
+    "id": "7592:32782",
+    "url": "https://www.figma.com/api/mcp/asset/45f4832c-c958-46f0-863e-8f75fc9ecc55",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.38,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "atm-02",
+    "id": "7592:33161",
+    "url": "https://www.figma.com/api/mcp/asset/c4ff5917-03d3-4072-b760-25be55aecc4b",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.38,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "attachment",
+    "id": "7592:31314",
+    "url": "https://www.figma.com/api/mcp/asset/ade0667e-368b-4223-903c-32d47bf8e80f",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 15.63,
+      "bottom": 9.37,
+      "left": 15.63
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "attachment-01",
+    "id": "7592:32054",
+    "url": "https://www.figma.com/api/mcp/asset/afd07aec-3df6-410f-9c25-bb90bd528620",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.38,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "audio-wave-01",
+    "id": "7592:31374",
+    "url": "https://www.figma.com/api/mcp/asset/f7965b8f-5ace-490c-a649-f10c9d8e0817",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.38,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "bank",
+    "id": "7592:33105",
+    "url": "https://www.figma.com/api/mcp/asset/9dd370f1-bc2f-45b3-a496-93ba0cfb5608",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 9.38,
+      "bottom": 5.21,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "battery-charging-01",
+    "id": "7592:31352",
+    "url": "https://www.figma.com/api/mcp/asset/eeba09bf-8e92-4da9-ac68-6e8b3093ecf8",
+    "place": {
+      "type": "inset",
+      "top": 21.88,
+      "right": 5.21,
+      "bottom": 21.88,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "battery-empty",
+    "id": "7592:31354",
+    "url": "https://www.figma.com/api/mcp/asset/56661b42-66eb-4f26-bce9-b770ac10ff6d",
+    "place": {
+      "type": "inset",
+      "top": 21.88,
+      "right": 5.21,
+      "bottom": 21.88,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "battery-full",
+    "id": "7592:31356",
+    "url": "https://www.figma.com/api/mcp/asset/a4347d00-f224-4413-85d6-81c53e20c5f8",
+    "place": {
+      "type": "inset",
+      "top": 21.88,
+      "right": 5.21,
+      "bottom": 21.88,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "battery-low",
+    "id": "7592:31350",
+    "url": "https://www.figma.com/api/mcp/asset/5dea2f26-62c0-4903-9ec3-898de029db24",
+    "place": {
+      "type": "inset",
+      "top": 21.88,
+      "right": 5.21,
+      "bottom": 21.88,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "bluetooth",
+    "id": "7592:31360",
+    "url": "https://www.figma.com/api/mcp/asset/6d57e698-5746-4648-8c9e-68d033e60e7e",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 16.66,
+      "bottom": 9.37,
+      "left": 16.67
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "bluetooth-not-connected",
+    "id": "7592:31362",
+    "url": "https://www.figma.com/api/mcp/asset/81e46449-7cfb-472d-95d3-047d16ee06fe",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.37,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "bluetooth-square",
+    "id": "7592:31358",
+    "url": "https://www.figma.com/api/mcp/asset/ea76e815-1539-4a84-a09f-ed7a87fc37a5",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "book-open-01",
+    "id": "7592:32867",
+    "url": "https://www.figma.com/api/mcp/asset/942fdee4-9893-402c-a4dc-3e6f144448b3",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 13.54,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "book-open-02",
+    "id": "7592:32363",
+    "url": "https://www.figma.com/api/mcp/asset/d32a93cc-fbe8-40bb-ab85-e38d1e3b682a",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 5.21,
+      "bottom": 7.29,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "bookmark-02",
+    "id": "7592:33107",
+    "url": "https://www.figma.com/api/mcp/asset/53aded20-3cfc-4311-b2e6-68e2974d1d43",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 15.63,
+      "bottom": 7.29,
+      "left": 15.63
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "bookmark-03",
+    "id": "7592:32341",
+    "url": "https://www.figma.com/api/mcp/asset/511b1b39-27eb-409b-a0b1-20912d444653",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 9.38,
+      "bottom": 7.29,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "border-horizontal",
+    "id": "7592:32058",
+    "url": "https://www.figma.com/api/mcp/asset/761526ac-430e-4474-8849-d7199b132cd4",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "border-left-02",
+    "id": "7592:32062",
+    "url": "https://www.figma.com/api/mcp/asset/6028d3a0-5930-4ca4-b8a7-7288a22780ef",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "border-none-01",
+    "id": "7592:32060",
+    "url": "https://www.figma.com/api/mcp/asset/b99b78b5-9a24-49ed-a8bd-367562f595b5",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "border-right-02",
+    "id": "7592:32064",
+    "url": "https://www.figma.com/api/mcp/asset/20af47fa-fbb7-42d8-a55a-4ae37f88695f",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "border-vertical",
+    "id": "7592:32139",
+    "url": "https://www.figma.com/api/mcp/asset/9082ea7e-0425-4866-b8a7-5ea1b845cef9",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "bubble-chat",
+    "id": "7592:32630",
+    "url": "https://www.figma.com/api/mcp/asset/d2c4ae15-f22c-4720-9f81-7b752f3abf63",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "bubble-chat-question",
+    "id": "7592:32383",
+    "url": "https://www.figma.com/api/mcp/asset/9f6b4be3-6670-44ad-b9c7-56892968b672",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "bug-02",
+    "id": "7592:32347",
+    "url": "https://www.figma.com/api/mcp/asset/796a71f5-583f-414c-8518-012fade31775",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.37,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "bulb",
+    "id": "7592:32471",
+    "url": "https://www.figma.com/api/mcp/asset/f26fb24d-1974-4327-91d1-8f6da544a45f",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 13.54,
+      "bottom": 5.21,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "calculate",
+    "id": "7592:32036",
+    "url": "https://www.figma.com/api/mcp/asset/aff27af0-c327-4155-851d-d4e75b2ddcf0",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "calculator-01",
+    "id": "7592:32708",
+    "url": "https://www.figma.com/api/mcp/asset/568e91af-da64-407c-bda4-8563832ac855",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 11.46,
+      "bottom": 7.29,
+      "left": 11.46
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "calendar-03",
+    "id": "7592:33103",
+    "url": "https://www.figma.com/api/mcp/asset/2866c793-868d-454c-95fd-a25cb97167d4",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 7.29,
+      "bottom": 5.21,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "calendar-04",
+    "id": "7592:32353",
+    "url": "https://www.figma.com/api/mcp/asset/ea712580-0733-40f8-8a2a-f38bbdb33e19",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 7.29,
+      "bottom": 5.21,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "calendar-05",
+    "id": "7592:32413",
+    "url": "https://www.figma.com/api/mcp/asset/438ccc65-a54f-421a-a7f5-4ab9c36dda0d",
+    "place": {
+      "type": "inset",
+      "top": 4.58,
+      "right": 8.33,
+      "bottom": 4.58,
+      "left": 8.33
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "calendar-add-01",
+    "id": "7592:32594",
+    "url": "https://www.figma.com/api/mcp/asset/3ec47d65-b716-4431-b9ef-6bab3206a5b0",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 7.29,
+      "bottom": 5.21,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "calendar-check-out-01",
+    "id": "7592:33302",
+    "url": "https://www.figma.com/api/mcp/asset/13e4a104-907d-4c7f-99d0-6c5546d1d065",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 7.29,
+      "bottom": 5.21,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "calendar-sync",
+    "id": "7592:33300",
+    "url": "https://www.figma.com/api/mcp/asset/2bc6c58b-9c4e-43b6-bc3c-89679a07a59c",
+    "place": {
+      "type": "inset",
+      "top": 4.58,
+      "right": 4.38,
+      "bottom": 4.58,
+      "left": 8.55
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "call",
+    "id": "7592:32889",
+    "url": "https://www.figma.com/api/mcp/asset/1c7c5f63-3525-4925-9cc5-8bfb975086e6",
+    "place": {
+      "type": "inset",
+      "top": 8.07,
+      "right": 8.08,
+      "bottom": 5.28,
+      "left": 5.28
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "call-add",
+    "id": "7592:32897",
+    "url": "https://www.figma.com/api/mcp/asset/4b6505b8-125d-4421-9bf6-93370f1848ec",
+    "place": {
+      "type": "inset",
+      "top": 8.07,
+      "right": 8.08,
+      "bottom": 5.28,
+      "left": 5.28
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "call-disabled",
+    "id": "7592:32891",
+    "url": "https://www.figma.com/api/mcp/asset/ca5afeba-069b-4089-a29b-a2f69cacac32",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "call-end-02",
+    "id": "7592:32784",
+    "url": "https://www.figma.com/api/mcp/asset/b1d3607e-d779-43f5-9436-3e9096dc1597",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 5.21,
+      "bottom": 13.54,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "call-incoming-02",
+    "id": "7592:32909",
+    "url": "https://www.figma.com/api/mcp/asset/1e3ed01d-96f6-4530-8c73-010a9d49b03f",
+    "place": {
+      "type": "inset",
+      "top": 8.07,
+      "right": 8.08,
+      "bottom": 5.28,
+      "left": 5.28
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "call-missed-04",
+    "id": "7592:32786",
+    "url": "https://www.figma.com/api/mcp/asset/dbe67adb-ecf6-45f5-abd3-b2a836888f75",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 5.21,
+      "bottom": 13.54,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "call-outgoing-02",
+    "id": "7592:32959",
+    "url": "https://www.figma.com/api/mcp/asset/2a3d8b8b-a4f2-470a-8d1d-0e08bb5e3cd0",
+    "place": {
+      "type": "inset",
+      "top": 8.07,
+      "right": 8.08,
+      "bottom": 5.28,
+      "left": 5.28
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "call-ringing-01",
+    "id": "7592:32899",
+    "url": "https://www.figma.com/api/mcp/asset/501acc48-d8e6-4f8d-9f29-f3d2f5f6ae8b",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 5.21,
+      "bottom": 9.37,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "camera-01",
+    "id": "7592:32756",
+    "url": "https://www.figma.com/api/mcp/asset/fbe9400b-1996-4208-aa96-1ffd456084a5",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.38,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "camera-microphone-02",
+    "id": "7592:32570",
+    "url": "https://www.figma.com/api/mcp/asset/ce98fbab-5299-4e04-be56-4ee3b5f59859",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.38,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "cancel-01",
+    "id": "7592:33244",
+    "url": "https://www.figma.com/api/mcp/asset/e15e4a57-8bdd-47f5-9f2c-6a00b19db2f9",
+    "place": {
+      "type": "inset",
+      "top": 17.71,
+      "right": 17.71,
+      "bottom": 17.71,
+      "left": 17.71
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "cancel-circle",
+    "id": "7592:33234",
+    "url": "https://www.figma.com/api/mcp/asset/79f00a5a-0806-442a-beda-d0c300bd6f07",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "cancel-square",
+    "id": "7592:32788",
+    "url": "https://www.figma.com/api/mcp/asset/6a44e6bc-a69e-45fa-b300-1650887557cd",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "carousel-horizontal-02",
+    "id": "7592:32726",
+    "url": "https://www.figma.com/api/mcp/asset/d56b00e5-c8b3-4fda-8706-3ab21e68ddb8",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 5.21,
+      "bottom": 13.54,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "carousel-vertical",
+    "id": "7592:32355",
+    "url": "https://www.figma.com/api/mcp/asset/39923bd3-b5e9-480f-a617-8add356bb72b",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 13.55,
+      "bottom": 5.21,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "chart-01",
+    "id": "7592:32247",
+    "url": "https://www.figma.com/api/mcp/asset/8b305e4b-074c-4577-bb61-ec51e399df07",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 11.46,
+      "bottom": 13.54,
+      "left": 11.46
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "chart-02",
+    "id": "7592:31288",
+    "url": "https://www.figma.com/api/mcp/asset/682bcfae-0156-4b8c-8a76-992ac393c945",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 11.46,
+      "bottom": 9.38,
+      "left": 11.46
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "chart-03",
+    "id": "7592:32207",
+    "url": "https://www.figma.com/api/mcp/asset/d9e0a59a-e568-4fed-9c8a-d57714b91a35",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 9.38,
+      "bottom": 13.54,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "chart-analysis",
+    "id": "7592:33292",
+    "url": "https://www.figma.com/api/mcp/asset/2fc429f4-68a0-462e-8475-8cc3b7d61cfd",
+    "place": {
+      "type": "inset",
+      "top": 8.33,
+      "right": 8.33,
+      "bottom": 8.33,
+      "left": 8.33
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "chart-bubble-02",
+    "id": "7592:32141",
+    "url": "https://www.figma.com/api/mcp/asset/0722b676-7d00-4f45-965b-8b8c8860072e",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.38,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "chart-candle",
+    "id": "7592:31386",
+    "url": "https://www.figma.com/api/mcp/asset/5928c8db-0f0a-4ad7-b37e-623742d95b53",
+    "place": {
+      "type": "inset",
+      "top": 8.33,
+      "right": 11.98,
+      "bottom": 8.33,
+      "left": 11.98
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "chart-line-data-02",
+    "id": "7592:33113",
+    "url": "https://www.figma.com/api/mcp/asset/9d8ecd48-6a87-445b-b9e3-c5c67972bfec",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.38,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "check-list",
+    "id": "7592:32447",
+    "url": "https://www.figma.com/api/mcp/asset/6c0b27e4-357d-4030-afec-bdcc9b55de5a",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 9.37,
+      "bottom": 13.54,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "check-unread-04",
+    "id": "7592:32399",
+    "url": "https://www.figma.com/api/mcp/asset/4aa7cad0-b897-4f21-bd0e-11126cae2343",
+    "place": {
+      "type": "inset",
+      "top": 17.71,
+      "right": 7.29,
+      "bottom": 17.71,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "checkmark-badge-02",
+    "id": "7592:32937",
+    "url": "https://www.figma.com/api/mcp/asset/12510fb3-dcf0-45c1-98b2-cf567a03a90f",
+    "place": {
+      "type": "inset",
+      "top": 6.48,
+      "right": 6.47,
+      "bottom": 6.45,
+      "left": 6.46
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "checkmark-circle-02",
+    "id": "7592:33230",
+    "url": "https://www.figma.com/api/mcp/asset/6ac313dd-1137-4f39-a1c3-a0a5af7b646a",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "checkmark-square-02",
+    "id": "7592:33224",
+    "url": "https://www.figma.com/api/mcp/asset/5b117700-129b-4949-8022-87d8b12f4e57",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "chevron-double-close",
+    "id": "7592:32612",
+    "url": "https://www.figma.com/api/mcp/asset/e20ea460-d792-410e-b723-4355dff74d1a",
+    "place": {
+      "type": "inset",
+      "top": 21.67,
+      "right": 11.98,
+      "bottom": 21.67,
+      "left": 11.98
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "circle-arrow-down-02",
+    "id": "7592:32243",
+    "url": "https://www.figma.com/api/mcp/asset/d21c4840-33f6-4e21-ae65-aac8b4301e72",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "circle-arrow-left-right",
+    "id": "7592:32642",
+    "url": "https://www.figma.com/api/mcp/asset/8e5e6342-4970-4795-95e0-3b726667b318",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "circle-arrow-move-up-right",
+    "id": "7592:32552",
+    "url": "https://www.figma.com/api/mcp/asset/7ed5f75e-262a-4ef6-95fc-1ac7def4e3e4",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "circle-arrow-up-02",
+    "id": "7592:32241",
+    "url": "https://www.figma.com/api/mcp/asset/dee6bef0-dbaa-4319-a814-76ee263089fa",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "circle-arrow-up-down",
+    "id": "7592:32644",
+    "url": "https://www.figma.com/api/mcp/asset/62ac96c1-051b-49ef-9c15-c2b7dd7f58e6",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "circle-arrow-up-right",
+    "id": "7592:33097",
+    "url": "https://www.figma.com/api/mcp/asset/9bf4fe18-5b52-467d-8ae4-be55407fff9f",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "circle-lock-check-02",
+    "id": "7592:32538",
+    "url": "https://www.figma.com/api/mcp/asset/d8c7c700-583d-4fbe-b5c0-62e71008f193",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 11.46,
+      "bottom": 5.21,
+      "left": 11.46
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "circle-unlock-01",
+    "id": "7592:32540",
+    "url": "https://www.figma.com/api/mcp/asset/a6a694f2-fd30-4cfd-ab3f-335c23669a7e",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 17.71,
+      "bottom": 5.21,
+      "left": 17.71
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "clock-01",
+    "id": "7592:33057",
+    "url": "https://www.figma.com/api/mcp/asset/1942480a-5709-4f4e-83fc-bc2ce030576e",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "clock-02",
+    "id": "7592:33059",
+    "url": "https://www.figma.com/api/mcp/asset/df103e8a-8390-4295-8e0b-eaae8e8a1914",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.22,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "clock-add",
+    "id": "7592:32883",
+    "url": "https://www.figma.com/api/mcp/asset/2ae277b9-336d-423f-b06b-8e7c41f7e3d6",
+    "place": {
+      "type": "inset",
+      "top": 4.58,
+      "right": 4.58,
+      "bottom": 4.58,
+      "left": 4.58
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "cloud",
+    "id": "7592:31316",
+    "url": "https://www.figma.com/api/mcp/asset/07d745b5-dd7e-4404-bb82-415f4a0cee8a",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 5.21,
+      "bottom": 17.71,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "cloud-download",
+    "id": "7592:31320",
+    "url": "https://www.figma.com/api/mcp/asset/86cfc6a8-4aef-459e-a057-5cd6629f2846",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.38,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "cloud-saving-done-01",
+    "id": "7592:31318",
+    "url": "https://www.figma.com/api/mcp/asset/b837dc99-0626-4e45-90bd-994af0cd6834",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.37,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "cloud-upload",
+    "id": "7592:32337",
+    "url": "https://www.figma.com/api/mcp/asset/4a882517-15c9-4459-ba0a-c3195e9aa330",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.38,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "coins-02",
+    "id": "7592:32714",
+    "url": "https://www.figma.com/api/mcp/asset/322122b3-e28e-4ff7-8c8b-424b4b479f48",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.2,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "comment-01",
+    "id": "7592:32792",
+    "url": "https://www.figma.com/api/mcp/asset/ddc7bcf3-0a19-4c43-b739-537df9a13ec6",
+    "place": {
+      "type": "inset",
+      "top": 5.22,
+      "right": 5.22,
+      "bottom": 9.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "comment-add-02",
+    "id": "7592:32052",
+    "url": "https://www.figma.com/api/mcp/asset/e5566cb8-7f14-4d53-8e1f-a4f1c00f7a3e",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 9.22,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "computer-remove",
+    "id": "7592:32798",
+    "url": "https://www.figma.com/api/mcp/asset/85c8c28c-42fa-4ca4-adb7-57b005ee2c3c",
+    "place": {
+      "type": "aspect-centered",
+      "leftRight": 5.21,
+      "aspectW": 21.5,
+      "aspectH": 21.5
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "conference",
+    "id": "7592:32794",
+    "url": "https://www.figma.com/api/mcp/asset/9f143ac8-feb2-40cf-b28b-45ea7a74897f",
+    "place": {
+      "type": "aspect-centered",
+      "leftRight": 5.21,
+      "aspectW": 21.5,
+      "aspectH": 19.5
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "configuration-01",
+    "id": "7592:32351",
+    "url": "https://www.figma.com/api/mcp/asset/5e00dd0f-9231-4626-948c-a5c9610cab22",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 6.29,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "contact",
+    "id": "7592:32572",
+    "url": "https://www.figma.com/api/mcp/asset/10e0be5e-1bf9-4fde-9da4-6eb67549a098",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 11.46,
+      "bottom": 5.21,
+      "left": 11.46
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "contact-book",
+    "id": "7592:32381",
+    "url": "https://www.figma.com/api/mcp/asset/0757027f-0d5b-4b03-843c-e4cda9bc99b4",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 7.29,
+      "bottom": 5.21,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "copy-02",
+    "id": "7592:33250",
+    "url": "https://www.figma.com/api/mcp/asset/40a8bd8f-f31e-4fec-b68c-98d1b1b0e709",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "copyright",
+    "id": "7592:32385",
+    "url": "https://www.figma.com/api/mcp/asset/976dcdae-24d9-4417-8588-da4ab33354cb",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "credit-card",
+    "id": "7592:33149",
+    "url": "https://www.figma.com/api/mcp/asset/acf156dd-1071-4178-85ba-6523b319f23c",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 5.21,
+      "bottom": 13.54,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "cursor-rectangle-selection-01",
+    "id": "7592:32453",
+    "url": "https://www.figma.com/api/mcp/asset/6aa83fb1-a6bf-4974-84f2-44e1c723053c",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 6.07,
+      "bottom": 6.06,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "dashboard-square-02",
+    "id": "7592:32389",
+    "url": "https://www.figma.com/api/mcp/asset/484b764e-a5cf-4f42-98a3-282b1caa2def",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "dashboard-square-add",
+    "id": "7592:31272",
+    "url": "https://www.figma.com/api/mcp/asset/71d390c3-a26b-485d-9430-625150a1d5e2",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "dashed-line-circle",
+    "id": "7592:33296",
+    "url": "https://www.figma.com/api/mcp/asset/70b7d7f8-028c-4e21-bb3c-e766ccf4875d",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.25,
+      "bottom": 5.21,
+      "left": 5.25
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "delete-01",
+    "id": "7592:32393",
+    "url": "https://www.figma.com/api/mcp/asset/fcdb83c8-618e-4bdf-b54e-4b1f57436377",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 9.38,
+      "bottom": 5.21,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "delete-02",
+    "id": "7592:32006",
+    "url": "https://www.figma.com/api/mcp/asset/45fb4e1f-e93a-4459-bf7f-29982335fabb",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 9.38,
+      "bottom": 5.21,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "delete-04",
+    "id": "7592:32391",
+    "url": "https://www.figma.com/api/mcp/asset/485a2d6f-3efa-4c76-b0fe-ca9dc75ec8c7",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 9.38,
+      "bottom": 5.21,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "delete-throw",
+    "id": "7592:32600",
+    "url": "https://www.figma.com/api/mcp/asset/870cf3af-fe77-4c25-85ad-6c0bc19face5",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 9.38,
+      "bottom": 5.21,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "delivery-box-02",
+    "id": "7592:31992",
+    "url": "https://www.figma.com/api/mcp/asset/11d17d8f-30d5-4f42-bbe3-1cc72fab5f4f",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.38,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "device-access",
+    "id": "7592:31950",
+    "url": "https://www.figma.com/api/mcp/asset/2739367d-db26-46ad-bbf4-3594245ffbfd",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 9.38,
+      "bottom": 5.21,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "dialpad-square-02",
+    "id": "7592:32800",
+    "url": "https://www.figma.com/api/mcp/asset/d44b60af-d89f-4802-9d4d-23bcb63093de",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.38,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "disability-01",
+    "id": "7592:32221",
+    "url": "https://www.figma.com/api/mcp/asset/801e77de-7f28-4c49-821c-77dbbb92c5f0",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 15.63,
+      "bottom": 5.21,
+      "left": 15.63
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "disability-02",
+    "id": "7592:32223",
+    "url": "https://www.figma.com/api/mcp/asset/f0e311d5-45e1-45a5-8bf5-5dfabd38afc1",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 15.63,
+      "bottom": 5.21,
+      "left": 15.63
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "discover-circle",
+    "id": "7592:33073",
+    "url": "https://www.figma.com/api/mcp/asset/e92f3eb9-c939-4a4b-9a8b-7f963606d8f9",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "document-code",
+    "id": "7592:32463",
+    "url": "https://www.figma.com/api/mcp/asset/aa5b40a5-07c1-49f3-853d-6a9ee5fbd1a7",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 9.38,
+      "bottom": 5.2,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "dollar-01",
+    "id": "7592:32056",
+    "url": "https://www.figma.com/api/mcp/asset/3ba461d6-c67a-4571-b4fc-e7fd2a6ab54b",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 21.88,
+      "bottom": 9.38,
+      "left": 21.88
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "dollar-circle",
+    "id": "7592:32197",
+    "url": "https://www.figma.com/api/mcp/asset/2076e7f4-d6b3-4302-8360-c56d5d8d6e50",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "dollar-square",
+    "id": "7592:33278",
+    "url": "https://www.figma.com/api/mcp/asset/0eb757ac-1f5e-4ba1-ad54-25d1b5133a53",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "download-03",
+    "id": "7592:32704",
+    "url": "https://www.figma.com/api/mcp/asset/368dc9ef-2878-475f-a2f3-25ff6b29c0f8",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.61,
+      "bottom": 9.38,
+      "left": 9.62
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "download-04",
+    "id": "7592:33270",
+    "url": "https://www.figma.com/api/mcp/asset/ff1ffd43-7d09-4f2e-b38f-d0341565fa28",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 13.54,
+      "bottom": 15.62,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "drag-drop-vertical",
+    "id": "7592:32405",
+    "url": "https://www.figma.com/api/mcp/asset/764e6476-19ae-4b8e-bd75-252fee8f1f37",
+    "place": {
+      "type": "inset",
+      "top": 19.79,
+      "right": 28.13,
+      "bottom": 19.79,
+      "left": 28.13
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "eco-power",
+    "id": "7592:32407",
+    "url": "https://www.figma.com/api/mcp/asset/7eb900db-0158-45a6-8d43-3078bed8a06e",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 9.37,
+      "bottom": 5.21,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "edge-style",
+    "id": "7592:32473",
+    "url": "https://www.figma.com/api/mcp/asset/1815fba3-6cb0-4062-b515-2ae212e04af6",
+    "place": {
+      "type": "inset",
+      "top": 21.88,
+      "right": 9.38,
+      "bottom": 21.88,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "edit-off",
+    "id": "7592:32409",
+    "url": "https://www.figma.com/api/mcp/asset/124388fa-ee52-4ab9-98fb-1b12d93d3ff3",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "electricity-stack",
+    "id": "7592:33308",
+    "url": "https://www.figma.com/api/mcp/asset/87ff72e2-8981-4692-b498-c0b08454a9aa",
+    "place": {
+      "type": "inset",
+      "top": 8.33,
+      "right": 8.33,
+      "bottom": 8.33,
+      "left": 8.33
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "energy",
+    "id": "7592:32000",
+    "url": "https://www.figma.com/api/mcp/asset/21f8af8b-ba9a-4dcf-8af6-3dd38f6c34b8",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 21.88,
+      "bottom": 9.38,
+      "left": 21.88
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "energy-ellipse",
+    "id": "7592:32558",
+    "url": "https://www.figma.com/api/mcp/asset/849c132e-54dd-4ae5-baa4-190b8d510ae1",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "eraser-01",
+    "id": "7592:31994",
+    "url": "https://www.figma.com/api/mcp/asset/ecf9a3e6-c613-40ac-8814-210533e5843b",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 6.7,
+      "bottom": 13.54,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "estimate-02",
+    "id": "7592:32568",
+    "url": "https://www.figma.com/api/mcp/asset/9c2cb2f9-fc02-41cf-851d-2c8cecf84a22",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "euro",
+    "id": "7592:32411",
+    "url": "https://www.figma.com/api/mcp/asset/3e9c5253-46de-4ef0-b25d-c06a613167aa",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 17.71,
+      "bottom": 9.38,
+      "left": 17.71
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "favourite",
+    "id": "7592:31280",
+    "url": "https://www.figma.com/api/mcp/asset/adbeeaa8-41ce-4075-83e8-07fda4d817d5",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.38,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "file-02",
+    "id": "7592:31342",
+    "url": "https://www.figma.com/api/mcp/asset/e0011f3f-c486-48b5-92cf-109f7dab3d81",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 13.54,
+      "bottom": 5.21,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "file-attachment",
+    "id": "7592:32427",
+    "url": "https://www.figma.com/api/mcp/asset/b9ad9ffc-10e6-4ba1-b652-0191f3921e99",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 13.54,
+      "bottom": 5.2,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "file-download",
+    "id": "7592:32584",
+    "url": "https://www.figma.com/api/mcp/asset/9acf0730-111d-4e07-a979-9c568d89ce93",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 13.54,
+      "bottom": 5.2,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "file-empty-01",
+    "id": "7592:32189",
+    "url": "https://www.figma.com/api/mcp/asset/0efa2625-a348-4a26-a111-3f546068b416",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 13.56,
+      "bottom": 5.21,
+      "left": 13.57
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "file-search",
+    "id": "7592:32582",
+    "url": "https://www.figma.com/api/mcp/asset/e838cacf-3030-4602-8980-bd424414e8b9",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 13.54,
+      "bottom": 5.21,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "file-upload",
+    "id": "7592:31338",
+    "url": "https://www.figma.com/api/mcp/asset/4096057e-ca1e-41a4-a567-5ad02fb536ba",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 13.54,
+      "bottom": 5.2,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "file-validation",
+    "id": "7592:32939",
+    "url": "https://www.figma.com/api/mcp/asset/800b16a6-20a8-42cb-8a1c-e5324ed90fef",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.2,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "file-view",
+    "id": "7592:32562",
+    "url": "https://www.figma.com/api/mcp/asset/0d7bb95c-d982-4a93-b04e-331fcfc1a85e",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 9.38,
+      "bottom": 5.21,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "film-02",
+    "id": "7592:32710",
+    "url": "https://www.figma.com/api/mcp/asset/1dcc9ba0-21c0-490d-926a-690138a5caa0",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "filter",
+    "id": "7592:32429",
+    "url": "https://www.figma.com/api/mcp/asset/4e82f279-958e-4438-82b5-f8c0dab3a698",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 11.6,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "filter-mail-circle",
+    "id": "7592:32068",
+    "url": "https://www.figma.com/api/mcp/asset/80413c41-24f3-4fac-84de-15e3d1df4433",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "finger-access",
+    "id": "7592:33125",
+    "url": "https://www.figma.com/api/mcp/asset/1817daed-e768-472c-9afe-66c7e1773dba",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.37,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "first-aid-kit",
+    "id": "7592:33135",
+    "url": "https://www.figma.com/api/mcp/asset/3259df91-f409-4bd1-a7c3-4b485bafe86b",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.38,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "flag-02",
+    "id": "7592:32718",
+    "url": "https://www.figma.com/api/mcp/asset/ab30f468-fb71-44c6-bbd7-37ccee46f652",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 13.54,
+      "bottom": 9.38,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "flashlight",
+    "id": "7592:32183",
+    "url": "https://www.figma.com/api/mcp/asset/d4a676ad-cf63-4240-9b46-b8a28e630eee",
+    "place": {
+      "type": "inset",
+      "top": 8.33,
+      "right": 21.67,
+      "bottom": 8.33,
+      "left": 21.67
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "floppy-disk",
+    "id": "7592:32030",
+    "url": "https://www.figma.com/api/mcp/asset/a7e5816d-3124-45f4-8ba7-7d64e8ac6475",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 9.38,
+      "bottom": 5.21,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "folder-add",
+    "id": "7592:31324",
+    "url": "https://www.figma.com/api/mcp/asset/3feb5c1f-0a90-49a9-9df2-7d0e0441ef08",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.38,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "folder-details",
+    "id": "7592:31344",
+    "url": "https://www.figma.com/api/mcp/asset/b611cc20-559b-401e-8694-07d4f8aaa836",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.38,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "folder-export",
+    "id": "7592:31326",
+    "url": "https://www.figma.com/api/mcp/asset/ad310502-0e00-47b0-89fe-ccaf0a7295a0",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.38,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "folder-file-storage",
+    "id": "7592:31340",
+    "url": "https://www.figma.com/api/mcp/asset/3996af17-598d-45a2-bbae-1c8af955ee1c",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.37,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "folder-shared-01",
+    "id": "7592:31332",
+    "url": "https://www.figma.com/api/mcp/asset/d2ac0bcc-c716-4711-a807-f9041ddcb4ac",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.38,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "folder-upload",
+    "id": "7592:31328",
+    "url": "https://www.figma.com/api/mcp/asset/2c29a3d7-375b-4bf1-8e05-3d7998355a8b",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.38,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "forward-01",
+    "id": "7592:32556",
+    "url": "https://www.figma.com/api/mcp/asset/df644a5e-f71c-4946-81a5-21dec542783d",
+    "place": {
+      "type": "inset",
+      "top": 15.63,
+      "right": 13.16,
+      "bottom": 15.63,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "full-screen",
+    "id": "7592:32435",
+    "url": "https://www.figma.com/api/mcp/asset/80d568af-7667-4ffd-84da-3d4924f92b17",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.38,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "gif-01",
+    "id": "7592:32445",
+    "url": "https://www.figma.com/api/mcp/asset/183deddf-a89f-4485-ad8f-96cb0e66e8f6",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 13.54,
+      "bottom": 5.21,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "gift-card",
+    "id": "7592:33129",
+    "url": "https://www.figma.com/api/mcp/asset/eddf0725-1530-4e09-8331-170d0551b42b",
+    "place": {
+      "type": "aspect-centered",
+      "leftRight": 5.21,
+      "aspectW": 21.5,
+      "aspectH": 17.5
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "gift-card-02",
+    "id": "7592:32359",
+    "url": "https://www.figma.com/api/mcp/asset/a6bfdc87-e445-439d-952f-830b322d79b0",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 5.21,
+      "bottom": 13.54,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "global-search",
+    "id": "7592:31956",
+    "url": "https://www.figma.com/api/mcp/asset/afbb3dce-dc40-42c7-956f-590ee5408bfe",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "gold-buy",
+    "id": "7592:33284",
+    "url": "https://www.figma.com/api/mcp/asset/c228647d-f9aa-4287-b318-eba5259681c8",
+    "place": {
+      "type": "inset",
+      "top": 8.55,
+      "right": 8.33,
+      "bottom": 4.38,
+      "left": 8.33
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "gold-sell",
+    "id": "7592:33282",
+    "url": "https://www.figma.com/api/mcp/asset/ee14ced1-354d-494b-b571-615053dc9cf5",
+    "place": {
+      "type": "inset",
+      "top": 4.38,
+      "right": 8.33,
+      "bottom": 8.55,
+      "left": 8.33
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "google-doc",
+    "id": "7592:32770",
+    "url": "https://www.figma.com/api/mcp/asset/2416b426-fe22-49dc-8883-3260f81d5afc",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 13.54,
+      "bottom": 5.21,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "gps-01",
+    "id": "7592:31372",
+    "url": "https://www.figma.com/api/mcp/asset/2913b4b8-ece3-453a-b9b1-8437e02c0fda",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "gps-02",
+    "id": "7592:31378",
+    "url": "https://www.figma.com/api/mcp/asset/fa612b57-4210-4f60-8530-bce807390832",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "gps-off-01",
+    "id": "7592:31376",
+    "url": "https://www.figma.com/api/mcp/asset/e51387b0-79ad-4048-af6d-aeeebfbc2b4e",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "grid-02",
+    "id": "7592:32038",
+    "url": "https://www.figma.com/api/mcp/asset/30423c9f-a494-4c59-814d-38ee9be8214e",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.38,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "headset",
+    "id": "7592:31292",
+    "url": "https://www.figma.com/api/mcp/asset/d7ba348e-0654-40c2-8d09-5b0934591f46",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 9.38,
+      "bottom": 5.21,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "help-circle",
+    "id": "7592:32451",
+    "url": "https://www.figma.com/api/mcp/asset/f429af96-054c-42e0-b2c1-d14c92936045",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "help-square",
+    "id": "7592:32871",
+    "url": "https://www.figma.com/api/mcp/asset/4f703c16-5d82-48ec-af74-8ec80720be5a",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "hierarchy-square-05",
+    "id": "7592:32550",
+    "url": "https://www.figma.com/api/mcp/asset/c82a0a37-7423-4267-94eb-c5a4b31b2235",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "hold-03",
+    "id": "7592:32564",
+    "url": "https://www.figma.com/api/mcp/asset/b3fb4e45-21bf-449e-8f16-5f757fe4e433",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 11.47,
+      "bottom": 7.29,
+      "left": 11.44
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "home-11",
+    "id": "7592:33075",
+    "url": "https://www.figma.com/api/mcp/asset/53a755f8-412a-40fd-a7c9-ded19bfa78da",
+    "place": {
+      "type": "inset",
+      "top": 7.49,
+      "right": 9.38,
+      "bottom": 5.21,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "hotspot",
+    "id": "7592:31972",
+    "url": "https://www.figma.com/api/mcp/asset/e67a1d60-0d3d-4cb8-955b-64e3aaa671e6",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 5.21,
+      "bottom": 13.54,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "hotspot-offline",
+    "id": "7592:32893",
+    "url": "https://www.figma.com/api/mcp/asset/842ed958-c7ec-4b71-9503-52830f9b776b",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "hourglass",
+    "id": "7592:33155",
+    "url": "https://www.figma.com/api/mcp/asset/814ae700-365f-47bb-b30d-901443a62cf9",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 13.54,
+      "bottom": 5.21,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "hourglass-off",
+    "id": "7592:33147",
+    "url": "https://www.figma.com/api/mcp/asset/5557ddc1-4b37-4a55-a018-2dab42d44d04",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "id",
+    "id": "7592:32251",
+    "url": "https://www.figma.com/api/mcp/asset/b53a6ed5-f2a7-4684-a789-9ab13bb463f8",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 11.46,
+      "bottom": 5.21,
+      "left": 11.46
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "identity-card",
+    "id": "7592:33272",
+    "url": "https://www.figma.com/api/mcp/asset/8d578de3-f453-45ef-8168-583e34b262ac",
+    "place": {
+      "type": "inset",
+      "top": 11.46,
+      "right": 5.21,
+      "bottom": 11.46,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "image-02",
+    "id": "7592:31982",
+    "url": "https://www.figma.com/api/mcp/asset/e9d097cb-8ee9-46c7-8300-63fa712e6b8a",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "image-03",
+    "id": "7592:32193",
+    "url": "https://www.figma.com/api/mcp/asset/377a28ee-a5c5-4c5f-989c-31b0f2dc0a52",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.38,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "image-add-02",
+    "id": "7592:32357",
+    "url": "https://www.figma.com/api/mcp/asset/b9d2028c-8c01-4969-a433-ee96fb54713c",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "inbox",
+    "id": "7592:32014",
+    "url": "https://www.figma.com/api/mcp/asset/29105ede-850f-4fdc-a4d8-35be6d5808c0",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "inbox-download",
+    "id": "7592:32018",
+    "url": "https://www.figma.com/api/mcp/asset/87226bbd-0931-43e4-ad43-f7c26b0cb3e6",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "inbox-unread",
+    "id": "7592:32548",
+    "url": "https://www.figma.com/api/mcp/asset/88191ad1-6f2b-4dfa-9822-d5650f7ac489",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "information-circle",
+    "id": "7592:32574",
+    "url": "https://www.figma.com/api/mcp/asset/32f722d2-2293-4041-970d-a306947d858d",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "information-square",
+    "id": "7592:32955",
+    "url": "https://www.figma.com/api/mcp/asset/a5a70db4-3572-439f-828e-1850869250c4",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "internet",
+    "id": "7592:32457",
+    "url": "https://www.figma.com/api/mcp/asset/4e430b6c-4b4e-4575-9e29-e399772715b0",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "internet-antenna-01",
+    "id": "7592:32614",
+    "url": "https://www.figma.com/api/mcp/asset/94bd7215-a79b-4bbd-9c04-73615a65e75a",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "invoice-01",
+    "id": "7592:31278",
+    "url": "https://www.figma.com/api/mcp/asset/5272fa69-dc73-41a4-98ed-13fa106640d3",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 13.54,
+      "bottom": 5.21,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "key-02",
+    "id": "7592:33151",
+    "url": "https://www.figma.com/api/mcp/asset/fb129779-6197-427e-8da3-935162ffab55",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.28,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "label",
+    "id": "7592:32465",
+    "url": "https://www.figma.com/api/mcp/asset/fb81e95e-6722-40a5-bcfb-5f346d5f99b8",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 6.7,
+      "bottom": 13.54,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "label-important",
+    "id": "7592:32467",
+    "url": "https://www.figma.com/api/mcp/asset/185b27dc-2ea7-43b0-92e9-d3c26ddde993",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 6.7,
+      "bottom": 13.54,
+      "left": 8.15
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "language-skill",
+    "id": "7592:32469",
+    "url": "https://www.figma.com/api/mcp/asset/9f95e857-c833-4bc5-9954-66affd3ec643",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.2,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "laptop-cloud",
+    "id": "7592:31962",
+    "url": "https://www.figma.com/api/mcp/asset/1180056b-2d17-40f8-a632-57b031a11c46",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "laptop-phone-sync",
+    "id": "7592:31368",
+    "url": "https://www.figma.com/api/mcp/asset/1423f6de-d8f1-40d8-80d7-e1a06b40cb75",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "layout-03",
+    "id": "7592:32339",
+    "url": "https://www.figma.com/api/mcp/asset/5a738fd0-221d-43a8-a30c-669ad46041e9",
+    "place": {
+      "type": "aspect-centered",
+      "leftRight": 7.29,
+      "aspectW": 20.5,
+      "aspectH": 20.5
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "layout-3-column",
+    "id": "7592:32728",
+    "url": "https://www.figma.com/api/mcp/asset/21a524b2-0846-4c81-aa92-be87bd0d2191",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "layout-grid",
+    "id": "7592:32137",
+    "url": "https://www.figma.com/api/mcp/asset/d1ffc48d-f2c0-435b-b307-3911a618f83a",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "left-to-right-list-bullet",
+    "id": "7592:32161",
+    "url": "https://www.figma.com/api/mcp/asset/d2fdd18d-c385-407f-908c-b1b72975987b",
+    "place": {
+      "type": "inset",
+      "top": 16.67,
+      "right": 13.54,
+      "bottom": 16.67,
+      "left": 12.5
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "left-to-right-list-number",
+    "id": "7592:32165",
+    "url": "https://www.figma.com/api/mcp/asset/e32a399c-6500-433d-8caa-aef69c350c05",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.38,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "left-to-right-list-star",
+    "id": "7592:32606",
+    "url": "https://www.figma.com/api/mcp/asset/9c1f7aba-38a9-4ed9-b2ff-1668afe319fd",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.37,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "legal-02",
+    "id": "7592:32441",
+    "url": "https://www.figma.com/api/mcp/asset/b6efe2a5-ef66-4918-91b3-29d1b8d6cce9",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.37,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "license",
+    "id": "7592:31276",
+    "url": "https://www.figma.com/api/mcp/asset/21cd489b-2d7a-4a04-981d-be0a52e34f1a",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 11.46,
+      "bottom": 5.21,
+      "left": 11.46
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "link-05",
+    "id": "7592:31990",
+    "url": "https://www.figma.com/api/mcp/asset/fe455f54-7355-4386-b272-da10ad1bc694",
+    "place": {
+      "type": "inset",
+      "top": 26.04,
+      "right": 5.21,
+      "bottom": 26.04,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "link-square-01",
+    "id": "7592:33053",
+    "url": "https://www.figma.com/api/mcp/asset/e8c77679-6a07-45ac-82b2-f80642cab34f",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.38,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "list-view",
+    "id": "7592:32536",
+    "url": "https://www.figma.com/api/mcp/asset/1ce6598e-4706-4ed0-b4d1-bb9934b34313",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Rounded"
+  },
+  {
+    "name": "live-streaming-02",
+    "id": "7592:32034",
+    "url": "https://www.figma.com/api/mcp/asset/18f75798-ff7a-4f54-ae6b-59d5e35e3371",
+    "place": {
+      "type": "inset",
+      "top": 21.87,
+      "right": 5.22,
+      "bottom": 21.88,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "location-06",
+    "id": "7592:32604",
+    "url": "https://www.figma.com/api/mcp/asset/61de43a0-3550-47e2-8f4e-987cdb9e6c2f",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 11.46,
+      "bottom": 8.45,
+      "left": 11.46
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "location-offline-01",
+    "id": "7592:32873",
+    "url": "https://www.figma.com/api/mcp/asset/e9badb5d-f7c3-4d02-b80c-abd6b00afb8f",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "login-02",
+    "id": "7592:32542",
+    "url": "https://www.figma.com/api/mcp/asset/a9507d29-f57f-497c-a34d-b1e608cbfd85",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 13.54,
+      "bottom": 9.37,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "login-square-02",
+    "id": "7592:32461",
+    "url": "https://www.figma.com/api/mcp/asset/2ff6a682-e30b-4661-a975-13b2c7ba6d20",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "logout-01",
+    "id": "7592:32066",
+    "url": "https://www.figma.com/api/mcp/asset/a8cece53-fc72-4a76-bd0a-4f1537d4c395",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.38,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "logout-02",
+    "id": "7592:32544",
+    "url": "https://www.figma.com/api/mcp/asset/50f70c39-bc7f-4dab-ac2d-c44625c046e1",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 13.54,
+      "bottom": 9.37,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "loyalty-card",
+    "id": "7592:32546",
+    "url": "https://www.figma.com/api/mcp/asset/6e20e83a-76e4-4195-96f4-7ec471dc6f47",
+    "place": {
+      "type": "inset",
+      "top": 11.46,
+      "right": 5.21,
+      "bottom": 11.46,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "mail-01",
+    "id": "7592:32915",
+    "url": "https://www.figma.com/api/mcp/asset/956c76ff-93b2-4987-a92a-bcf1255b63c1",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 5.21,
+      "bottom": 13.54,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "mail-account-01",
+    "id": "7592:32796",
+    "url": "https://www.figma.com/api/mcp/asset/caa04cbb-aecd-4a01-a591-f371e594c40d",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 5.22,
+      "bottom": 7.29,
+      "left": 5.21
+    },
+    "typeProp": "Rounded"
+  },
+  {
+    "name": "mail-edit-02",
+    "id": "7592:32008",
+    "url": "https://www.figma.com/api/mcp/asset/91aa00ff-10c5-4e52-83a1-e8e58aaaf223",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.38,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "mail-minus-02",
+    "id": "7592:32907",
+    "url": "https://www.figma.com/api/mcp/asset/0eabe145-21b4-48af-8925-674c14ff38d6",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 5.21,
+      "bottom": 13.54,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "mail-reply-all-01",
+    "id": "7592:32028",
+    "url": "https://www.figma.com/api/mcp/asset/d7ef0574-729e-4907-8b7b-129837b889fd",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.38,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "mail-send-01",
+    "id": "7592:32865",
+    "url": "https://www.figma.com/api/mcp/asset/057f2e03-eff7-438a-bd79-ceaa6c2ab548",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 5.21,
+      "bottom": 13.54,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "mail-validation-01",
+    "id": "7592:32879",
+    "url": "https://www.figma.com/api/mcp/asset/92f37033-b25e-46d9-95a0-b540f1196555",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 5.21,
+      "bottom": 7.29,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "medal-02",
+    "id": "7592:33298",
+    "url": "https://www.figma.com/api/mcp/asset/0e4e2ffc-bc47-435a-a3bc-ab77443b08c8",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.37,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "megaphone-03",
+    "id": "7592:33159",
+    "url": "https://www.figma.com/api/mcp/asset/2107208e-97ea-4f3a-9bdc-0d987e3fb245",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 9.39,
+      "bottom": 13.54,
+      "left": 9.4
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "menu-01",
+    "id": "7592:33095",
+    "url": "https://www.figma.com/api/mcp/asset/41a2010a-f865-4dad-b1c3-16aecca6a852",
+    "place": {
+      "type": "inset",
+      "top": 17.71,
+      "right": 13.54,
+      "bottom": 17.71,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "menu-03",
+    "id": "7592:32046",
+    "url": "https://www.figma.com/api/mcp/asset/6fab91f6-99a9-4ae7-8ded-b6a743e18194",
+    "place": {
+      "type": "inset",
+      "top": 17.71,
+      "right": 13.54,
+      "bottom": 17.71,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "menu-07",
+    "id": "7592:32730",
+    "url": "https://www.figma.com/api/mcp/asset/ca00b261-6ea8-41d2-bc19-d2010ee9950a",
+    "place": {
+      "type": "inset",
+      "top": 15.63,
+      "right": 13.54,
+      "bottom": 15.62,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "menu-08",
+    "id": "7592:33254",
+    "url": "https://www.figma.com/api/mcp/asset/e52ffa3c-39fa-496a-bb27-c976e340aabe",
+    "place": {
+      "type": "inset",
+      "top": 17.71,
+      "right": 13.54,
+      "bottom": 17.71,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "menu-09",
+    "id": "7592:31270",
+    "url": "https://www.figma.com/api/mcp/asset/8d6304d0-4f32-44ea-a5f2-35d178c13699",
+    "place": {
+      "type": "inset",
+      "top": 32.29,
+      "right": 13.54,
+      "bottom": 32.29,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "menu-square",
+    "id": "7592:31970",
+    "url": "https://www.figma.com/api/mcp/asset/1a3d0f11-7ae5-4591-9670-837c2c6830d2",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "message-02",
+    "id": "7592:32917",
+    "url": "https://www.figma.com/api/mcp/asset/0e284f0a-9092-42a3-bb9d-ab1ccb4483a3",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 5.21,
+      "bottom": 7.29,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "message-blocked",
+    "id": "7592:32632",
+    "url": "https://www.figma.com/api/mcp/asset/f9ed9dff-c25a-47cd-bfa1-e43d01399d00",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "message-done-02",
+    "id": "7592:32875",
+    "url": "https://www.figma.com/api/mcp/asset/c0ba9ef7-d764-40ae-8ccf-7e319943f0b2",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 5.21,
+      "bottom": 7.31,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "message-multiple-01",
+    "id": "7592:32371",
+    "url": "https://www.figma.com/api/mcp/asset/0044cc80-0756-4673-9078-67d124e7d497",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "message-notification-02",
+    "id": "7592:32877",
+    "url": "https://www.figma.com/api/mcp/asset/ccee4b58-cc9d-4056-a0cd-9ab3b7bfe3a5",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.2,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "mic-01",
+    "id": "7592:32622",
+    "url": "https://www.figma.com/api/mcp/asset/4615b2fa-8a3b-44f9-8dc8-2f414f34ca45",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 13.54,
+      "bottom": 5.21,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "microscope",
+    "id": "7592:31998",
+    "url": "https://www.figma.com/api/mcp/asset/a0f60421-a4c7-403c-b0c7-e87f33fa9037",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 13.54,
+      "bottom": 7.29,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "microsoft",
+    "id": "7592:31334",
+    "url": "https://www.figma.com/api/mcp/asset/ba5a73bd-1cff-496e-8b03-8b7ec37546f9",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.38,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "minus-sign",
+    "id": "7592:33246",
+    "url": "https://www.figma.com/api/mcp/asset/7a6d6c2c-0035-41d2-9c41-e4720d67ae72",
+    "place": {
+      "type": "inset",
+      "top": 46.88,
+      "right": 13.54,
+      "bottom": 46.88,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "mobile-programming-02",
+    "id": "7592:31366",
+    "url": "https://www.figma.com/api/mcp/asset/91bda56b-3c1b-412a-b8da-f62004b79e08",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 13.54,
+      "bottom": 5.21,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "mobile-security",
+    "id": "7592:31382",
+    "url": "https://www.figma.com/api/mcp/asset/fe9747a5-2fe2-425e-baf8-63db7cab2068",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 15.63,
+      "bottom": 5.21,
+      "left": 15.63
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "money-02",
+    "id": "7592:33163",
+    "url": "https://www.figma.com/api/mcp/asset/d5f43bf7-4511-45aa-9ed0-11f0a9b2a27f",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 5.21,
+      "bottom": 13.54,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "money-lock",
+    "id": "7592:31310",
+    "url": "https://www.figma.com/api/mcp/asset/3db43a9d-5db5-474f-a395-267c9cb6acc6",
+    "place": {
+      "type": "inset",
+      "top": 12.26,
+      "right": 4.58,
+      "bottom": 8.09,
+      "left": 4.58
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "money-not-found-02",
+    "id": "7592:32199",
+    "url": "https://www.figma.com/api/mcp/asset/dcc8356d-4d82-4c91-bb3f-b7527a43e09e",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "moon-02",
+    "id": "7592:33137",
+    "url": "https://www.figma.com/api/mcp/asset/e47bf91f-01aa-48f2-9699-323ed7a2e6c4",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "more",
+    "id": "7592:31346",
+    "url": "https://www.figma.com/api/mcp/asset/db1c6572-744a-421a-905e-f22fc3b4c5cf",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.38,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "more-02",
+    "id": "7592:31268",
+    "url": "https://www.figma.com/api/mcp/asset/9f88a8df-abc0-4ae3-9de2-d1c798ec1db2",
+    "place": {
+      "type": "inset",
+      "top": 8.33,
+      "right": 8.33,
+      "bottom": 8.33,
+      "left": 8.33
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "more-horizontal",
+    "id": "7592:33065",
+    "url": "https://www.figma.com/api/mcp/asset/f200dbac-82b4-4775-b732-8b53cf11f414",
+    "place": {
+      "type": "inset",
+      "top": 44.79,
+      "right": 19.79,
+      "bottom": 44.79,
+      "left": 19.79
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "more-horizontal-circle-02",
+    "id": "7592:32566",
+    "url": "https://www.figma.com/api/mcp/asset/c7896c7b-ead6-4105-a230-bc5d785fb562",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "more-vertical",
+    "id": "7592:33067",
+    "url": "https://www.figma.com/api/mcp/asset/290e93c0-4ad4-49ed-9afe-aa2b516a039a",
+    "place": {
+      "type": "inset",
+      "top": 19.79,
+      "right": 44.79,
+      "bottom": 19.79,
+      "left": 44.79
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "mute",
+    "id": "7592:32421",
+    "url": "https://www.figma.com/api/mcp/asset/07e32e83-89eb-4c32-b4b9-3bdf092cc706",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "next",
+    "id": "7592:32780",
+    "url": "https://www.figma.com/api/mcp/asset/b6a31a7a-a63f-4e51-a773-2aec49610379",
+    "place": {
+      "type": "inset",
+      "top": 15.63,
+      "right": 13.54,
+      "bottom": 15.63,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "next-week",
+    "id": "7592:32020",
+    "url": "https://www.figma.com/api/mcp/asset/a012233c-6cad-4eb3-b2e4-30e731e8b1b8",
+    "place": {
+      "type": "inset",
+      "top": 8.33,
+      "right": 4.58,
+      "bottom": 8.33,
+      "left": 4.58
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "note-add",
+    "id": "7592:32203",
+    "url": "https://www.figma.com/api/mcp/asset/0080db0d-410b-416e-9c66-26f195e1d41b",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 7.29,
+      "bottom": 5.21,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "notification-01",
+    "id": "7592:32941",
+    "url": "https://www.figma.com/api/mcp/asset/f8c3ff2d-c090-478a-b87a-723cf4bfe266",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 9.38,
+      "bottom": 5.21,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "notification-02",
+    "id": "7592:32748",
+    "url": "https://www.figma.com/api/mcp/asset/585dd8a1-9bc6-4270-9fd3-cb96d43a550f",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 7.29,
+      "bottom": 5.21,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "options-call",
+    "id": "7592:31306",
+    "url": "https://www.figma.com/api/mcp/asset/4a889a32-72c1-4046-ae9a-47eef89ce915",
+    "place": {
+      "type": "inset",
+      "top": 8.33,
+      "right": 8.33,
+      "bottom": 8.33,
+      "left": 8.33
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "paint-brush-02",
+    "id": "7592:32167",
+    "url": "https://www.figma.com/api/mcp/asset/d804a760-07b9-4629-bc67-fe74544867f8",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 13.54,
+      "bottom": 5.21,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "paragraph-spacing",
+    "id": "7592:32417",
+    "url": "https://www.figma.com/api/mcp/asset/3c772423-5490-42c4-94db-eef6d7dd5cc1",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 9.38,
+      "bottom": 5.21,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "parking-area-square",
+    "id": "7592:31304",
+    "url": "https://www.figma.com/api/mcp/asset/20dd9eb8-6fc3-4e03-8310-dff44b5267db",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "pathfinder-minus-back",
+    "id": "7592:32439",
+    "url": "https://www.figma.com/api/mcp/asset/350bdbfa-e855-4f5d-9bf4-8fb62c66a3ea",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "pathfinder-minus-front",
+    "id": "7592:32437",
+    "url": "https://www.figma.com/api/mcp/asset/32ad445f-6ea0-4e58-b9b6-ab9cd27ee1e9",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "pause-circle",
+    "id": "7592:32762",
+    "url": "https://www.figma.com/api/mcp/asset/445207ea-8348-4023-806e-47d150e88442",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "payoneer",
+    "id": "7592:33226",
+    "url": "https://www.figma.com/api/mcp/asset/d1aa0f71-8512-4277-95fa-970d2eda0e7f",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.38,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "pdf-02",
+    "id": "7592:32768",
+    "url": "https://www.figma.com/api/mcp/asset/5ddbec44-1f02-4722-a24a-582ee6f2ba13",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 9.38,
+      "bottom": 5.21,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "pen-01",
+    "id": "7592:32195",
+    "url": "https://www.figma.com/api/mcp/asset/16bd446a-9a0d-4456-888c-54e6448164a6",
+    "place": {
+      "type": "inset",
+      "top": 11.51,
+      "right": 11.46,
+      "bottom": 11.51,
+      "left": 11.46
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "percent",
+    "id": "7592:33266",
+    "url": "https://www.figma.com/api/mcp/asset/00d76863-b105-4cb8-aa6e-bc77e7aeede8",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 13.54,
+      "bottom": 13.54,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "phone-off-02",
+    "id": "7592:31380",
+    "url": "https://www.figma.com/api/mcp/asset/8e2429cc-fbbe-4a35-b153-39663ce98875",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "picture-in-picture-on",
+    "id": "7592:32580",
+    "url": "https://www.figma.com/api/mcp/asset/c3283bc7-1a4a-46cc-ad10-ade129fb367f",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 5.21,
+      "bottom": 13.54,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "pie-chart-01",
+    "id": "7592:33119",
+    "url": "https://www.figma.com/api/mcp/asset/f44f9bf8-06a2-4f29-a82b-62f1ae07578e",
+    "place": {
+      "type": "inset",
+      "top": 5.17,
+      "right": 5.2,
+      "bottom": 5.18,
+      "left": 5.19
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "pie-chart-03",
+    "id": "7592:32201",
+    "url": "https://www.figma.com/api/mcp/asset/e6323039-79f4-46a9-9b35-8a953eee9084",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "pin-02",
+    "id": "7592:32022",
+    "url": "https://www.figma.com/api/mcp/asset/27ccf445-1305-49e7-9c20-b81bbd25684f",
+    "place": {
+      "type": "inset",
+      "top": 8.33,
+      "right": 18.75,
+      "bottom": 8.33,
+      "left": 18.75
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "play-circle",
+    "id": "7592:32764",
+    "url": "https://www.figma.com/api/mcp/asset/a365e1a1-4bdf-4e67-92d0-e1082a2f0b5a",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "plus-sign-circle",
+    "id": "7592:33232",
+    "url": "https://www.figma.com/api/mcp/asset/761d779f-3d64-47cd-8b45-fbf605082f53",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "power-socket-01",
+    "id": "7592:32560",
+    "url": "https://www.figma.com/api/mcp/asset/bfcde630-5d47-42ce-82c7-3229eeb33780",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "preference-horizontal",
+    "id": "7592:33252",
+    "url": "https://www.figma.com/api/mcp/asset/159a9b91-c8dd-4e15-8b47-bc81a6f92d4d",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 11.46,
+      "bottom": 9.38,
+      "left": 11.46
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "printer",
+    "id": "7592:32590",
+    "url": "https://www.figma.com/api/mcp/asset/b925615c-d158-4604-8efb-0a588cb49d2d",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "printer-off",
+    "id": "7592:32895",
+    "url": "https://www.figma.com/api/mcp/asset/b1e41e48-0c0c-4825-a621-63c75c2dfce9",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "puzzle",
+    "id": "7592:32419",
+    "url": "https://www.figma.com/api/mcp/asset/e7039d0b-4072-46bc-a939-f22c3575c611",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "qr-code",
+    "id": "7592:31264",
+    "url": "https://www.figma.com/api/mcp/asset/1f6418e4-2869-4066-aa38-27292587a651",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.38,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "qr-code-01",
+    "id": "7592:31266",
+    "url": "https://www.figma.com/api/mcp/asset/1260ed1f-1129-435c-82e4-5ec1bfadc501",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "quote-down",
+    "id": "7592:32169",
+    "url": "https://www.figma.com/api/mcp/asset/4befd230-8f01-4bb3-bcb5-a79f2c6b12ef",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 5.21,
+      "bottom": 13.54,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "radar-03",
+    "id": "7592:32720",
+    "url": "https://www.figma.com/api/mcp/asset/fb290af1-c2f4-4528-8cad-a2060295d29f",
+    "place": {
+      "type": "inset",
+      "top": 4.58,
+      "right": 4.58,
+      "bottom": 4.58,
+      "left": 4.58
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "radio-button",
+    "id": "7592:33228",
+    "url": "https://www.figma.com/api/mcp/asset/e3dde2b1-f2c7-40ed-b29a-ed6c4d46ed97",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.38,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "redo",
+    "id": "7592:33063",
+    "url": "https://www.figma.com/api/mcp/asset/9aa24daa-b953-4093-a6d9-e08591d999a1",
+    "place": {
+      "type": "inset",
+      "top": 9.37,
+      "right": 9.39,
+      "bottom": 9.37,
+      "left": 9.4
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "redo-03",
+    "id": "7592:32024",
+    "url": "https://www.figma.com/api/mcp/asset/e771b42c-52c0-4422-b24d-bea872214bf1",
+    "place": {
+      "type": "inset",
+      "top": 13.55,
+      "right": 9.37,
+      "bottom": 13.55,
+      "left": 9.37
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "reload",
+    "id": "7592:32602",
+    "url": "https://www.figma.com/api/mcp/asset/553cb0f0-3271-4c5c-9304-f40cca4a7bce",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 11.46,
+      "bottom": 5.21,
+      "left": 11.46
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "remote-control",
+    "id": "7592:32620",
+    "url": "https://www.figma.com/api/mcp/asset/f25163f5-dd99-4939-b8fb-9ae726b4a9d6",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 15.63,
+      "bottom": 5.21,
+      "left": 15.63
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "remove-circle",
+    "id": "7592:33236",
+    "url": "https://www.figma.com/api/mcp/asset/f575c4da-6884-46c0-9145-c49322202a30",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "remove-square",
+    "id": "7592:33222",
+    "url": "https://www.figma.com/api/mcp/asset/54642629-e5b3-43b4-a480-d64c2479198c",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "restaurant-02",
+    "id": "7592:31296",
+    "url": "https://www.figma.com/api/mcp/asset/e5c1f863-544d-4c6e-8e75-2cba83a08387",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.2,
+      "bottom": 9.37,
+      "left": 5.22
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "right-to-left-list-number",
+    "id": "7592:32163",
+    "url": "https://www.figma.com/api/mcp/asset/4f08f142-a064-4fde-b9a4-6fca8fb87198",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.38,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "rss",
+    "id": "7592:32901",
+    "url": "https://www.figma.com/api/mcp/asset/1e830b42-cfa6-4c2e-9979-a31f1d4333fb",
+    "place": {
+      "type": "inset",
+      "top": 11.46,
+      "right": 5.21,
+      "bottom": 11.46,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "safe-box",
+    "id": "7592:31384",
+    "url": "https://www.figma.com/api/mcp/asset/48dc3432-1213-4ff8-8177-2463a07ec89a",
+    "place": {
+      "type": "inset",
+      "top": 8.33,
+      "right": 8.33,
+      "bottom": 8.33,
+      "left": 8.33
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "scissor",
+    "id": "7592:32002",
+    "url": "https://www.figma.com/api/mcp/asset/79d18c6a-12de-4d6e-a14a-8ed6f33e7c7c",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.38,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "screen-add-to-home",
+    "id": "7592:31348",
+    "url": "https://www.figma.com/api/mcp/asset/df9f47fb-cc18-4ef8-be85-20b67b919f20",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 9.39,
+      "bottom": 5.21,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "screen-lock-rotation",
+    "id": "7592:31952",
+    "url": "https://www.figma.com/api/mcp/asset/20ec36af-c389-42d5-ac8d-51e1eac60e9e",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 9.37,
+      "bottom": 7.32,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "screen-rotation",
+    "id": "7592:31954",
+    "url": "https://www.figma.com/api/mcp/asset/2af098ea-c876-4d48-a7a9-8845c0ec43cc",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "sd-card",
+    "id": "7592:31958",
+    "url": "https://www.figma.com/api/mcp/asset/0cdc040d-d514-4134-af30-a7701e7515ca",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 11.46,
+      "bottom": 5.21,
+      "left": 11.46
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "search-add",
+    "id": "7592:32744",
+    "url": "https://www.figma.com/api/mcp/asset/d6edef91-08db-4e15-b4cb-4e10d1345c3e",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "search-minus",
+    "id": "7592:32742",
+    "url": "https://www.figma.com/api/mcp/asset/eab57075-2aec-453f-9116-e8061c246921",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "search-remove",
+    "id": "7592:32746",
+    "url": "https://www.figma.com/api/mcp/asset/5f25c178-9f3b-47f9-83f7-855b8aecc987",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "search-replace",
+    "id": "7592:32433",
+    "url": "https://www.figma.com/api/mcp/asset/84d88e89-d0bf-4f94-a9b0-eb54c1bae326",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "seat-selector",
+    "id": "7592:32415",
+    "url": "https://www.figma.com/api/mcp/asset/e9519806-2526-476c-bffa-5b18c86e7d04",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 13.54,
+      "bottom": 5.21,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "security-warning",
+    "id": "7592:32592",
+    "url": "https://www.figma.com/api/mcp/asset/84386382-589f-4d85-8c83-cfd6f0f4601b",
+    "place": {
+      "type": "inset",
+      "top": 4.58,
+      "right": 8.33,
+      "bottom": 4.58,
+      "left": 8.33
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "send-to-mobile",
+    "id": "7592:31960",
+    "url": "https://www.figma.com/api/mcp/asset/9147b79b-43d2-4b9b-a986-e2d1bf2cc582",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 9.38,
+      "bottom": 5.21,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "sent",
+    "id": "7592:32947",
+    "url": "https://www.figma.com/api/mcp/asset/5146690f-c4f6-4ef6-b628-875491a5aad8",
+    "place": {
+      "type": "inset",
+      "top": 5.2,
+      "right": 5.2,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "server-stack-02",
+    "id": "7592:32397",
+    "url": "https://www.figma.com/api/mcp/asset/ac51ef49-e5fa-4911-8bb6-4fe45f04807c",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.38,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "settings-01",
+    "id": "7592:33264",
+    "url": "https://www.figma.com/api/mcp/asset/6b19de91-54ee-4720-9500-19f3e38967ea",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 6.28,
+      "bottom": 5.21,
+      "left": 6.4
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "shapes-01",
+    "id": "7592:33121",
+    "url": "https://www.figma.com/api/mcp/asset/b7df5db6-4b49-4316-838f-069fe383244d",
+    "place": {
+      "type": "inset",
+      "top": 8.33,
+      "right": 8.33,
+      "bottom": 8.33,
+      "left": 8.33
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "share-08",
+    "id": "7592:32943",
+    "url": "https://www.figma.com/api/mcp/asset/35b2bb7c-a73e-4090-b0e8-82d34650c99c",
+    "place": {
+      "type": "inset",
+      "top": 11.46,
+      "right": 9.38,
+      "bottom": 11.46,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "share-knowledge",
+    "id": "7592:32596",
+    "url": "https://www.figma.com/api/mcp/asset/aadba22a-0d7f-4d10-b757-3b54d06cb1b2",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.37,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "shield-01",
+    "id": "7592:32032",
+    "url": "https://www.figma.com/api/mcp/asset/b2253909-1d15-4a4a-98c5-29408b80e138",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 9.37,
+      "bottom": 5.21,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "shield-user",
+    "id": "7592:32231",
+    "url": "https://www.figma.com/api/mcp/asset/1bce8e60-76ed-483e-8b74-5e34346bccca",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 9.38,
+      "bottom": 5.21,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "shopping-basket-01",
+    "id": "7592:32624",
+    "url": "https://www.figma.com/api/mcp/asset/dcde153f-1ec2-4d38-b8ed-5010fb9a79ac",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 11.46,
+      "bottom": 5.21,
+      "left": 11.46
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "shopping-basket-03",
+    "id": "7592:32626",
+    "url": "https://www.figma.com/api/mcp/asset/83162bc1-1dd1-4799-8052-239b9573c175",
+    "place": {
+      "type": "inset",
+      "top": 9.37,
+      "right": 5.21,
+      "bottom": 9.38,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "shopping-cart-01",
+    "id": "7592:33099",
+    "url": "https://www.figma.com/api/mcp/asset/bf045bcf-cd9c-4475-bb65-df9a2e915865",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.23,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "shopping-cart-add-01",
+    "id": "7592:32227",
+    "url": "https://www.figma.com/api/mcp/asset/3b987de5-71c4-4842-bb2f-42afc6320657",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "shopping-cart-remove-02",
+    "id": "7592:32598",
+    "url": "https://www.figma.com/api/mcp/asset/e48f053e-498c-4d78-b4a1-11a62f73d13e",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.37,
+      "bottom": 5.21,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "shrink-dot",
+    "id": "7592:33294",
+    "url": "https://www.figma.com/api/mcp/asset/4a9cd2d1-ac61-4463-86c5-857e0e4eb87b",
+    "place": {
+      "type": "inset",
+      "top": 8.33,
+      "right": 8.33,
+      "bottom": 8.33,
+      "left": 8.33
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "shut-down",
+    "id": "7592:32586",
+    "url": "https://www.figma.com/api/mcp/asset/c53c2ee5-0fb8-447e-a31a-8c1032b540d8",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.42,
+      "bottom": 9.38,
+      "left": 9.42
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "shutterstock",
+    "id": "7592:32245",
+    "url": "https://www.figma.com/api/mcp/asset/70bb0622-f1d9-4e48-8fb0-08367b2b9528",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "sidebar-right",
+    "id": "7592:32736",
+    "url": "https://www.figma.com/api/mcp/asset/cb9d601f-0667-451b-8015-328e11226dc2",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.38,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "sidebar-top",
+    "id": "7592:32706",
+    "url": "https://www.figma.com/api/mcp/asset/c7454c3b-4f84-4ad5-b166-859c3af39671",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.38,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "signal-low-02",
+    "id": "7592:31964",
+    "url": "https://www.figma.com/api/mcp/asset/b84ada30-33f1-42f0-9b23-1c59c103eaf8",
+    "place": {
+      "type": "inset",
+      "top": 55.21,
+      "right": 9.38,
+      "bottom": 17.71,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "signal-no-01",
+    "id": "7592:31968",
+    "url": "https://www.figma.com/api/mcp/asset/99cd2e95-f662-4c2c-aa1e-617cc1f63c4b",
+    "place": {
+      "type": "inset",
+      "top": 17.71,
+      "right": 9.38,
+      "bottom": 17.71,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "signal-no-02",
+    "id": "7592:31966",
+    "url": "https://www.figma.com/api/mcp/asset/0934c8ac-545c-4329-9a71-b3245fedfbff",
+    "place": {
+      "type": "inset",
+      "top": 17.71,
+      "right": 9.38,
+      "bottom": 17.71,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "signal_cellular_connected_no_internet_0_bar",
+    "id": "7592:31897",
+    "url": "https://www.figma.com/api/mcp/asset/3c3ef9b2-dea5-4d5b-aad9-2594804b8f31",
+    "place": {
+      "type": "full"
+    },
+    "typeProp": null
+  },
+  {
+    "name": "smart-phone-01",
+    "id": "7592:31984",
+    "url": "https://www.figma.com/api/mcp/asset/86e636b8-bfbb-46ea-a383-6facc6e0dcef",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 17.71,
+      "bottom": 5.21,
+      "left": 17.71
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "smart-phone-04",
+    "id": "7592:32887",
+    "url": "https://www.figma.com/api/mcp/asset/acbfd1f9-d117-4a76-9495-beb9fbb900bb",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "smart-phone-landscape",
+    "id": "7592:31986",
+    "url": "https://www.figma.com/api/mcp/asset/71ab155c-8b8e-40ec-bd1c-0c1f5b9d8c1e",
+    "place": {
+      "type": "inset",
+      "top": 17.71,
+      "right": 5.21,
+      "bottom": 17.71,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "smile",
+    "id": "7592:32191",
+    "url": "https://www.figma.com/api/mcp/asset/c54617c7-4478-4de0-ac99-211d186406a0",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "sofa-01",
+    "id": "7592:32044",
+    "url": "https://www.figma.com/api/mcp/asset/14c4fa57-58f3-4e1a-87c8-2363ea0c6277",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 5.21,
+      "bottom": 13.54,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "solid-line-01",
+    "id": "7592:32185",
+    "url": "https://www.figma.com/api/mcp/asset/17b68c65-bdaf-44c7-ac97-9f583d291543",
+    "place": {
+      "type": "inset",
+      "top": 46.88,
+      "right": 11.46,
+      "bottom": 46.88,
+      "left": 11.46
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "source-code",
+    "id": "7592:32369",
+    "url": "https://www.figma.com/api/mcp/asset/0121abe6-3d90-438b-8c1d-c9ec4c974143",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 9.38,
+      "bottom": 13.54,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "square",
+    "id": "7592:33220",
+    "url": "https://www.figma.com/api/mcp/asset/779fca4b-959c-474d-b254-c98fc18ec23d",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.38,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "square-01",
+    "id": "7592:32211",
+    "url": "https://www.figma.com/api/mcp/asset/d4845cb0-1be6-4954-b1a7-f66a42067f52",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.38,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "square-f",
+    "id": "7592:31308",
+    "url": "https://www.figma.com/api/mcp/asset/f3d45840-d242-4e22-87fa-551c4671d51a",
+    "place": {
+      "type": "inset",
+      "top": 8.33,
+      "right": 8.33,
+      "bottom": 8.33,
+      "left": 8.33
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "square-lock-02",
+    "id": "7592:33109",
+    "url": "https://www.figma.com/api/mcp/asset/9a5fe1df-e170-4342-95d8-93c62ef976b1",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 13.54,
+      "bottom": 5.21,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "stamp",
+    "id": "7592:31312",
+    "url": "https://www.figma.com/api/mcp/asset/b217df7f-bc4a-405f-9c46-9753a080de68",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 17.71,
+      "bottom": 7.29,
+      "left": 17.71
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "star",
+    "id": "7592:32925",
+    "url": "https://www.figma.com/api/mcp/asset/50a2adf1-be90-4adc-a161-6de44e7b9a63",
+    "place": {
+      "type": "inset",
+      "top": 10.22,
+      "right": 7.66,
+      "bottom": 8.45,
+      "left": 7.66
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "star-circle",
+    "id": "7592:32634",
+    "url": "https://www.figma.com/api/mcp/asset/27417871-d083-4dd3-97ef-d66930a2c1ec",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "sticky-note-03",
+    "id": "7592:32636",
+    "url": "https://www.figma.com/api/mcp/asset/7a769bd0-8eb0-4e35-84bb-16979a5e86bd",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.38,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "stop-watch",
+    "id": "7592:33157",
+    "url": "https://www.figma.com/api/mcp/asset/f8374959-eb91-468d-8398-31b2dfecce9e",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 9.38,
+      "bottom": 5.21,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "store-04",
+    "id": "7592:32638",
+    "url": "https://www.figma.com/api/mcp/asset/bbec1edc-ab05-4abd-a7bf-53e196b1ab5f",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 5.21,
+      "bottom": 7.29,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "summation-01",
+    "id": "7592:32179",
+    "url": "https://www.figma.com/api/mcp/asset/7a221230-ba02-4b7a-ae35-ace5078b3f16",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 17.71,
+      "bottom": 9.38,
+      "left": 17.71
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "sun-01",
+    "id": "7592:31364",
+    "url": "https://www.figma.com/api/mcp/asset/67fc711c-39ef-424b-9735-d5d7d1b2a601",
+    "place": {
+      "type": "inset",
+      "top": 8.33,
+      "right": 8.33,
+      "bottom": 8.33,
+      "left": 8.33
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "swipe-up-07",
+    "id": "7592:32702",
+    "url": "https://www.figma.com/api/mcp/asset/2039923a-19d9-47e8-9aee-20695fe8e9b1",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 9.38,
+      "bottom": 5.21,
+      "left": 9.38
+    },
+    "typeProp": null
+  },
+  {
+    "name": "tablet-connected-usb",
+    "id": "7592:31980",
+    "url": "https://www.figma.com/api/mcp/asset/2030fa9b-0d85-4399-9e0c-d7161055f27a",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.38,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "tag-01",
+    "id": "7592:33127",
+    "url": "https://www.figma.com/api/mcp/asset/a89e53e9-4ec4-4365-9d21-8ef070aab12d",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 8.66,
+      "left": 8.66
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "tap-04",
+    "id": "7592:32716",
+    "url": "https://www.figma.com/api/mcp/asset/c3ac650a-6f46-4402-bd5d-f1ab0b61b4d3",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 19.79,
+      "bottom": 5.21,
+      "left": 19.79
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "task-01",
+    "id": "7592:32004",
+    "url": "https://www.figma.com/api/mcp/asset/aec6fd7f-b99b-46d3-a701-f25bdea64bed",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 11.46,
+      "bottom": 5.21,
+      "left": 11.46
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "task-done-01",
+    "id": "7592:32333",
+    "url": "https://www.figma.com/api/mcp/asset/28fde45c-efa0-42fe-a213-21b52600d216",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 9.37,
+      "bottom": 5.21,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "task-remove-01",
+    "id": "7592:32331",
+    "url": "https://www.figma.com/api/mcp/asset/87fe617e-1c5d-4e4c-8c52-7d262682fc4e",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 7.29,
+      "bottom": 5.21,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "temperature",
+    "id": "7592:31370",
+    "url": "https://www.figma.com/api/mcp/asset/f9d18add-8bbb-4048-99c8-d28551c55adb",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 26.04,
+      "bottom": 5.21,
+      "left": 26.04
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "text",
+    "id": "7592:32050",
+    "url": "https://www.figma.com/api/mcp/asset/841f2c65-64f2-43ab-89ee-9fae16648bc9",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 17.71,
+      "bottom": 9.38,
+      "left": 17.71
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "text-align-center",
+    "id": "7592:32143",
+    "url": "https://www.figma.com/api/mcp/asset/e3d9b642-edac-466d-b1bf-8ef200271427",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.38,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "text-align-justify-center",
+    "id": "7592:32145",
+    "url": "https://www.figma.com/api/mcp/asset/5096a35c-cf05-4151-ba23-8f9400d9c9c1",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.38,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "text-align-left",
+    "id": "7592:32147",
+    "url": "https://www.figma.com/api/mcp/asset/23ee2808-a441-4498-a08c-e8d6d4c44c2e",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.38,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "text-align-right",
+    "id": "7592:32149",
+    "url": "https://www.figma.com/api/mcp/asset/1838b882-4151-45e8-b60c-5837a08ebaba",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.38,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "text-bold",
+    "id": "7592:32151",
+    "url": "https://www.figma.com/api/mcp/asset/aca2e6ec-658b-47d6-a93b-5b7f1c49c94a",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 21.88,
+      "bottom": 9.38,
+      "left": 17.71
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "text-check",
+    "id": "7592:32423",
+    "url": "https://www.figma.com/api/mcp/asset/8af2aa4c-6431-4b44-8e12-0589b292c3b9",
+    "place": {
+      "type": "inset",
+      "top": 17.71,
+      "right": 13.54,
+      "bottom": 17.71,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "text-clear",
+    "id": "7592:32153",
+    "url": "https://www.figma.com/api/mcp/asset/5a81f78b-455e-41d4-9ab6-593988198205",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 17.71,
+      "bottom": 13.54,
+      "left": 17.71
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "text-creation",
+    "id": "7592:32171",
+    "url": "https://www.figma.com/api/mcp/asset/c741f7b4-9936-4975-a5b7-a893f7f7e6ad",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "text-font",
+    "id": "7592:32010",
+    "url": "https://www.figma.com/api/mcp/asset/42dedf76-9e98-4466-86bf-d4ba5cf55b0b",
+    "place": {
+      "type": "inset",
+      "top": 17.71,
+      "right": 5.21,
+      "bottom": 17.71,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "text-indent",
+    "id": "7592:32048",
+    "url": "https://www.figma.com/api/mcp/asset/5506fbe8-4666-4904-bf9c-0ded0d9cb8bb",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.38,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "text-italic",
+    "id": "7592:32159",
+    "url": "https://www.figma.com/api/mcp/asset/0efdc168-9874-4cdb-b6fa-d7512aba69fc",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 21.88,
+      "bottom": 13.54,
+      "left": 21.88
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "text-smallcaps",
+    "id": "7592:32173",
+    "url": "https://www.figma.com/api/mcp/asset/9d763c63-bde1-43c7-9bbd-d92fb0ea56df",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.38,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "text-strikethrough",
+    "id": "7592:32175",
+    "url": "https://www.figma.com/api/mcp/asset/8c3347f5-ae1d-426b-820e-48fcd0ffd402",
+    "place": {
+      "type": "inset",
+      "top": 9.375,
+      "right": 13.54,
+      "bottom": 9.375,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "text-underline",
+    "id": "7592:32177",
+    "url": "https://www.figma.com/api/mcp/asset/75cb1884-c8c9-4056-bbdd-a6c3eeb1d2e6",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.38,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "text-wrap",
+    "id": "7592:32217",
+    "url": "https://www.figma.com/api/mcp/asset/99bcb080-9227-418e-96b1-febea974c309",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 9.38,
+      "bottom": 9.38,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "thumbs-down",
+    "id": "7592:32923",
+    "url": "https://www.figma.com/api/mcp/asset/ed015caf-7deb-48cf-82dc-438e98f64664",
+    "place": {
+      "type": "inset",
+      "top": 11.46,
+      "right": 5.21,
+      "bottom": 11.46,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "thumbs-up",
+    "id": "7592:32921",
+    "url": "https://www.figma.com/api/mcp/asset/31fdf846-ef91-4d58-a357-1ece9c244123",
+    "place": {
+      "type": "inset",
+      "top": 11.46,
+      "right": 5.21,
+      "bottom": 11.46,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "thumbs-up-down",
+    "id": "7592:32712",
+    "url": "https://www.figma.com/api/mcp/asset/81cd5fce-a581-4174-9136-9c6db52820e0",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "tick-02",
+    "id": "7592:33240",
+    "url": "https://www.figma.com/api/mcp/asset/42455db5-f0f6-454d-9ec6-834b09ab0e93",
+    "place": {
+      "type": "inset",
+      "top": 21.88,
+      "right": 13.54,
+      "bottom": 21.87,
+      "left": 15.63
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "tick-double-02",
+    "id": "7592:32401",
+    "url": "https://www.figma.com/api/mcp/asset/5d8dffae-8a45-41ab-9ea0-d230853b6300",
+    "place": {
+      "type": "inset",
+      "top": 26.04,
+      "right": 5.21,
+      "bottom": 21.87,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "ticket-01",
+    "id": "7592:32345",
+    "url": "https://www.figma.com/api/mcp/asset/c20961a2-ebcc-4586-be71-106cad293988",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 5.21,
+      "bottom": 13.54,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "ticket-02",
+    "id": "7592:33115",
+    "url": "https://www.figma.com/api/mcp/asset/e03d65b9-e289-49d7-b241-05873fcacdd1",
+    "place": {
+      "type": "inset",
+      "top": 8.66,
+      "right": 8.66,
+      "bottom": 8.66,
+      "left": 8.66
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "time-quarter-pass",
+    "id": "7592:32455",
+    "url": "https://www.figma.com/api/mcp/asset/8b371edc-bd3f-471c-969f-4067033ffd30",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "trade-down",
+    "id": "7592:32724",
+    "url": "https://www.figma.com/api/mcp/asset/59b1b7ec-9a59-4450-bfc1-acfc373fcc60",
+    "place": {
+      "type": "inset",
+      "top": 30.21,
+      "right": 13.54,
+      "bottom": 30.21,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "traffic-jam-01",
+    "id": "7592:32373",
+    "url": "https://www.figma.com/api/mcp/asset/f36b1824-1f54-4888-b598-4bd9735a49f2",
+    "place": {
+      "type": "inset",
+      "top": 13.56,
+      "right": 5.21,
+      "bottom": 13.56,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "translation",
+    "id": "7592:32722",
+    "url": "https://www.figma.com/api/mcp/asset/12f9bc5b-64ae-4757-b79b-abcb8d0709bc",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "triangle",
+    "id": "7592:32361",
+    "url": "https://www.figma.com/api/mcp/asset/d04fd0c1-77e3-4a56-9918-9c8616609aff",
+    "place": {
+      "type": "inset",
+      "top": 18.2,
+      "right": 11.02,
+      "bottom": 9.37,
+      "left": 11.02
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "unavailable",
+    "id": "7592:32935",
+    "url": "https://www.figma.com/api/mcp/asset/d20787d9-0a8e-4524-963d-5a01e5f0d95a",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "undo",
+    "id": "7592:32608",
+    "url": "https://www.figma.com/api/mcp/asset/5d6ea962-dd48-4b65-b759-8cf103ed4a46",
+    "place": {
+      "type": "inset",
+      "top": 9.37,
+      "right": 9.39,
+      "bottom": 9.37,
+      "left": 9.4
+    },
+    "typeProp": null
+  },
+  {
+    "name": "undo-03",
+    "id": "7592:32040",
+    "url": "https://www.figma.com/api/mcp/asset/552d203b-29f2-443e-a551-9766d929d288",
+    "place": {
+      "type": "inset",
+      "top": 13.57,
+      "right": 9.37,
+      "bottom": 13.57,
+      "left": 9.37
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "unfold-less",
+    "id": "7592:32963",
+    "url": "https://www.figma.com/api/mcp/asset/27cd94f2-62d9-4820-96bf-5566d6282764",
+    "place": {
+      "type": "inset",
+      "top": 15.63,
+      "right": 21.87,
+      "bottom": 15.62,
+      "left": 21.88
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "unfold-more",
+    "id": "7592:32969",
+    "url": "https://www.figma.com/api/mcp/asset/b0ec26be-363f-4f9b-97e8-20db7996845e",
+    "place": {
+      "type": "inset",
+      "top": 15.63,
+      "right": 21.88,
+      "bottom": 15.63,
+      "left": 21.88
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "unfold-more-down",
+    "id": "7592:33049",
+    "url": "https://www.figma.com/api/mcp/asset/69cc48f7-910a-482a-ace4-0c296dd1cc9a",
+    "place": {
+      "type": "inset",
+      "top": 11.98,
+      "right": 21.67,
+      "bottom": 11.98,
+      "left": 21.67
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "unfold-more-up",
+    "id": "7592:33047",
+    "url": "https://www.figma.com/api/mcp/asset/0fb0a4a2-7e5f-4479-bc01-babf1e4b8bba",
+    "place": {
+      "type": "inset",
+      "top": 11.98,
+      "right": 21.67,
+      "bottom": 11.98,
+      "left": 21.67
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "upload-02",
+    "id": "7592:31330",
+    "url": "https://www.figma.com/api/mcp/asset/44303e06-cd6f-4105-b4ec-0d964c18b164",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 9.37,
+      "bottom": 13.54,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "upload-04",
+    "id": "7592:33268",
+    "url": "https://www.figma.com/api/mcp/asset/3fdcb47a-5d14-4bd4-8441-c6709ae9d9ba",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 13.54,
+      "bottom": 15.62,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "usb",
+    "id": "7592:32616",
+    "url": "https://www.figma.com/api/mcp/asset/322efdc6-5427-43ca-a98d-c433790b1f1f",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 21.875,
+      "bottom": 5.21,
+      "left": 21.875
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "user",
+    "id": "7592:33260",
+    "url": "https://www.figma.com/api/mcp/asset/d1458d7b-5c1d-4522-9edb-7a10992d122f",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 13.54,
+      "bottom": 9.38,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "user-check-01",
+    "id": "7592:32012",
+    "url": "https://www.figma.com/api/mcp/asset/3a5cb937-4a44-479a-ab5c-f8326f8bd693",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 13.54,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "user-circle",
+    "id": "7592:32225",
+    "url": "https://www.figma.com/api/mcp/asset/9167563d-2eda-4e7b-a4b4-a0ae3d08d30c",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "user-full-view",
+    "id": "7592:32219",
+    "url": "https://www.figma.com/api/mcp/asset/08c51dbc-2b36-4d02-9b47-db6ff99a0f33",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 21.86,
+      "bottom": 5.21,
+      "left": 21.88
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "user-multiple",
+    "id": "7592:31294",
+    "url": "https://www.figma.com/api/mcp/asset/4e212e54-d453-44f7-98da-1b96d574100a",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 5.21,
+      "bottom": 9.37,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "user-search-01",
+    "id": "7592:32885",
+    "url": "https://www.figma.com/api/mcp/asset/200e859d-13bd-467d-8b3e-b08deb47dd52",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "video-01",
+    "id": "7592:32758",
+    "url": "https://www.figma.com/api/mcp/asset/c9b752c9-cda2-4b40-8c3c-b2715f2676a1",
+    "place": {
+      "type": "inset",
+      "top": 15.63,
+      "right": 5.21,
+      "bottom": 15.63,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "view",
+    "id": "7592:33256",
+    "url": "https://www.figma.com/api/mcp/asset/38bb7a23-13e5-4357-8435-b1090d5c7f87",
+    "place": {
+      "type": "inset",
+      "top": 17.71,
+      "right": 6.82,
+      "bottom": 17.71,
+      "left": 6.82
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "view-agenda",
+    "id": "7592:32738",
+    "url": "https://www.figma.com/api/mcp/asset/765484da-334a-4fd1-86e0-8768d18b1b87",
+    "place": {
+      "type": "inset",
+      "top": 11.98,
+      "right": 11.98,
+      "bottom": 11.98,
+      "left": 11.98
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "view-off",
+    "id": "7592:32961",
+    "url": "https://www.figma.com/api/mcp/asset/7836fc53-d15c-4298-9407-c64524f5faa4",
+    "place": {
+      "type": "inset",
+      "top": 30.21,
+      "right": 5.21,
+      "bottom": 30.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "view-off-slash",
+    "id": "7592:33258",
+    "url": "https://www.figma.com/api/mcp/asset/f659e529-7c49-4925-bf9b-2068bebc863c",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.38,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "volume-high",
+    "id": "7592:32774",
+    "url": "https://www.figma.com/api/mcp/asset/dfad602f-ddb6-4d2d-91c8-30458c7a6479",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 5.21,
+      "bottom": 13.54,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "volume-low",
+    "id": "7592:32776",
+    "url": "https://www.figma.com/api/mcp/asset/5a63c594-716a-4ca2-b146-dc9bbfa434dc",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 13.54,
+      "bottom": 13.54,
+      "left": 13.54
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "volume-mute-01",
+    "id": "7592:32778",
+    "url": "https://www.figma.com/api/mcp/asset/171ee59b-65ef-4021-a7e0-f88b5c500bb3",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 21.88,
+      "bottom": 13.54,
+      "left": 21.88
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "volume-off",
+    "id": "7592:32772",
+    "url": "https://www.figma.com/api/mcp/asset/466f1a37-c93b-4c4d-9782-89bd215f2424",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "wallet-04",
+    "id": "7592:33280",
+    "url": "https://www.figma.com/api/mcp/asset/2b0c4437-b3d9-44df-a829-e420b8d88e24",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 9.38,
+      "bottom": 7.29,
+      "left": 9.38
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "web-design-01",
+    "id": "7592:33139",
+    "url": "https://www.figma.com/api/mcp/asset/70f41810-6113-46f5-9862-2b3b8141ae8c",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": null
+  },
+  {
+    "name": "whatsapp",
+    "id": "7592:32949",
+    "url": "https://www.figma.com/api/mcp/asset/77bac5e1-cc9b-4ed3-b5ed-42c35df4d358",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.19,
+      "bottom": 5.19,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "wifi-circle",
+    "id": "7592:32379",
+    "url": "https://www.figma.com/api/mcp/asset/41d3e704-f706-4bc3-b3bc-06759dfa302a",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "wifi-error-02",
+    "id": "7592:32578",
+    "url": "https://www.figma.com/api/mcp/asset/47d11242-e075-4a49-bae6-356af369e423",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 5.21,
+      "bottom": 12.5,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "wifi-lock",
+    "id": "7592:31976",
+    "url": "https://www.figma.com/api/mcp/asset/ab9aa5d8-9b7a-4206-9d94-26acd0270099",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 5.21,
+      "bottom": 9.38,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "wifi-no-signal",
+    "id": "7592:31974",
+    "url": "https://www.figma.com/api/mcp/asset/d8e8a4a9-bbaf-4181-9c43-82c35e1140fa",
+    "place": {
+      "type": "inset",
+      "top": 13.54,
+      "right": 7.77,
+      "bottom": 8.14,
+      "left": 7.76
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "wifi-off-02",
+    "id": "7592:31978",
+    "url": "https://www.figma.com/api/mcp/asset/db3de865-b8d3-4f25-bd54-2523d5dc0678",
+    "place": {
+      "type": "inset",
+      "top": 5.21,
+      "right": 5.21,
+      "bottom": 5.21,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "work",
+    "id": "7592:32740",
+    "url": "https://www.figma.com/api/mcp/asset/f7883d7a-bce1-4934-a612-38290d0e5c8b",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 5.21,
+      "bottom": 9.38,
+      "left": 5.21
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "wrench-01",
+    "id": "7592:32349",
+    "url": "https://www.figma.com/api/mcp/asset/9f4d5d97-85fa-49b1-ab9c-4d8b4d6467ad",
+    "place": {
+      "type": "inset",
+      "top": 7.29,
+      "right": 7.29,
+      "bottom": 7.29,
+      "left": 7.29
+    },
+    "typeProp": "Standard"
+  },
+  {
+    "name": "zap",
+    "id": "7592:33123",
+    "url": "https://www.figma.com/api/mcp/asset/8fc0ce62-9541-4047-8a10-337ee386d065",
+    "place": {
+      "type": "inset",
+      "top": 9.38,
+      "right": 17.71,
+      "bottom": 9.38,
+      "left": 17.71
+    },
+    "typeProp": "Standard"
+  }
+]

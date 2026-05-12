@@ -1,0 +1,1781 @@
+{
+  "found": [
+    {
+      "name": "3-d-view",
+      "pascal": "ThreeDViewIcon"
+    },
+    {
+      "name": "activity-05",
+      "pascal": "Activity05Icon"
+    },
+    {
+      "name": "activity-circle",
+      "pascal": "ActivityCircleIcon"
+    },
+    {
+      "name": "activity-spark",
+      "pascal": "ActivitySparkIcon"
+    },
+    {
+      "name": "add-01",
+      "pascal": "Add01Icon"
+    },
+    {
+      "name": "add-circle",
+      "pascal": "AddCircleIcon"
+    },
+    {
+      "name": "add-square",
+      "pascal": "AddSquareIcon"
+    },
+    {
+      "name": "adjust-position",
+      "pascal": "AdjustPositionIcon"
+    },
+    {
+      "name": "ai-beautify",
+      "pascal": "AiBeautifyIcon"
+    },
+    {
+      "name": "ai-generative",
+      "pascal": "AiGenerativeIcon"
+    },
+    {
+      "name": "alarm-clock",
+      "pascal": "AlarmClockIcon"
+    },
+    {
+      "name": "album-02",
+      "pascal": "Album02Icon"
+    },
+    {
+      "name": "alert-02",
+      "pascal": "Alert02Icon"
+    },
+    {
+      "name": "alert-circle",
+      "pascal": "AlertCircleIcon"
+    },
+    {
+      "name": "all-bookmark",
+      "pascal": "AllBookmarkIcon"
+    },
+    {
+      "name": "analytics-01",
+      "pascal": "Analytics01Icon"
+    },
+    {
+      "name": "anchor",
+      "pascal": "AnchorIcon"
+    },
+    {
+      "name": "api",
+      "pascal": "ApiIcon"
+    },
+    {
+      "name": "apple-reminder",
+      "pascal": "AppleReminderIcon"
+    },
+    {
+      "name": "approximately-equal",
+      "pascal": "ApproximatelyEqualIcon"
+    },
+    {
+      "name": "arrow-all-direction",
+      "pascal": "ArrowAllDirectionIcon"
+    },
+    {
+      "name": "arrow-down-01",
+      "pascal": "ArrowDown01Icon"
+    },
+    {
+      "name": "arrow-down-02",
+      "pascal": "ArrowDown02Icon"
+    },
+    {
+      "name": "arrow-down-left-01",
+      "pascal": "ArrowDownLeft01Icon"
+    },
+    {
+      "name": "arrow-down-right-01",
+      "pascal": "ArrowDownRight01Icon"
+    },
+    {
+      "name": "arrow-left-01",
+      "pascal": "ArrowLeft01Icon"
+    },
+    {
+      "name": "arrow-left-right",
+      "pascal": "ArrowLeftRightIcon"
+    },
+    {
+      "name": "arrow-right-01",
+      "pascal": "ArrowRight01Icon"
+    },
+    {
+      "name": "arrow-right-02",
+      "pascal": "ArrowRight02Icon"
+    },
+    {
+      "name": "arrow-shrink",
+      "pascal": "ArrowShrinkIcon"
+    },
+    {
+      "name": "arrow-shrink-02",
+      "pascal": "ArrowShrink02Icon"
+    },
+    {
+      "name": "arrow-up-01",
+      "pascal": "ArrowUp01Icon"
+    },
+    {
+      "name": "arrow-up-02",
+      "pascal": "ArrowUp02Icon"
+    },
+    {
+      "name": "arrow-up-down",
+      "pascal": "ArrowUpDownIcon"
+    },
+    {
+      "name": "arrow-up-left-01",
+      "pascal": "ArrowUpLeft01Icon"
+    },
+    {
+      "name": "arrow-up-right-01",
+      "pascal": "ArrowUpRight01Icon"
+    },
+    {
+      "name": "arrow-up-right-stack",
+      "pascal": "ArrowUpRightStackIcon"
+    },
+    {
+      "name": "arrow-vertical",
+      "pascal": "ArrowVerticalIcon"
+    },
+    {
+      "name": "at",
+      "pascal": "AtIcon"
+    },
+    {
+      "name": "atm-02",
+      "pascal": "Atm02Icon"
+    },
+    {
+      "name": "attachment",
+      "pascal": "AttachmentIcon"
+    },
+    {
+      "name": "attachment-01",
+      "pascal": "Attachment01Icon"
+    },
+    {
+      "name": "audio-wave-01",
+      "pascal": "AudioWave01Icon"
+    },
+    {
+      "name": "bank",
+      "pascal": "BankIcon"
+    },
+    {
+      "name": "battery-charging-01",
+      "pascal": "BatteryCharging01Icon"
+    },
+    {
+      "name": "battery-empty",
+      "pascal": "BatteryEmptyIcon"
+    },
+    {
+      "name": "battery-full",
+      "pascal": "BatteryFullIcon"
+    },
+    {
+      "name": "battery-low",
+      "pascal": "BatteryLowIcon"
+    },
+    {
+      "name": "bluetooth",
+      "pascal": "BluetoothIcon"
+    },
+    {
+      "name": "bluetooth-not-connected",
+      "pascal": "BluetoothNotConnectedIcon"
+    },
+    {
+      "name": "bluetooth-square",
+      "pascal": "BluetoothSquareIcon"
+    },
+    {
+      "name": "book-open-01",
+      "pascal": "BookOpen01Icon"
+    },
+    {
+      "name": "book-open-02",
+      "pascal": "BookOpen02Icon"
+    },
+    {
+      "name": "bookmark-02",
+      "pascal": "Bookmark02Icon"
+    },
+    {
+      "name": "bookmark-03",
+      "pascal": "Bookmark03Icon"
+    },
+    {
+      "name": "border-horizontal",
+      "pascal": "BorderHorizontalIcon"
+    },
+    {
+      "name": "border-left-02",
+      "pascal": "BorderLeft02Icon"
+    },
+    {
+      "name": "border-none-01",
+      "pascal": "BorderNone01Icon"
+    },
+    {
+      "name": "border-right-02",
+      "pascal": "BorderRight02Icon"
+    },
+    {
+      "name": "border-vertical",
+      "pascal": "BorderVerticalIcon"
+    },
+    {
+      "name": "bubble-chat",
+      "pascal": "BubbleChatIcon"
+    },
+    {
+      "name": "bubble-chat-question",
+      "pascal": "BubbleChatQuestionIcon"
+    },
+    {
+      "name": "bug-02",
+      "pascal": "Bug02Icon"
+    },
+    {
+      "name": "bulb",
+      "pascal": "BulbIcon"
+    },
+    {
+      "name": "calculate",
+      "pascal": "CalculateIcon"
+    },
+    {
+      "name": "calculator-01",
+      "pascal": "Calculator01Icon"
+    },
+    {
+      "name": "calendar-03",
+      "pascal": "Calendar03Icon"
+    },
+    {
+      "name": "calendar-04",
+      "pascal": "Calendar04Icon"
+    },
+    {
+      "name": "calendar-05",
+      "pascal": "Calendar05Icon"
+    },
+    {
+      "name": "calendar-add-01",
+      "pascal": "CalendarAdd01Icon"
+    },
+    {
+      "name": "calendar-check-out-01",
+      "pascal": "CalendarCheckOut01Icon"
+    },
+    {
+      "name": "calendar-sync",
+      "pascal": "CalendarSyncIcon"
+    },
+    {
+      "name": "call",
+      "pascal": "CallIcon"
+    },
+    {
+      "name": "call-add",
+      "pascal": "CallAddIcon"
+    },
+    {
+      "name": "call-disabled",
+      "pascal": "CallDisabledIcon"
+    },
+    {
+      "name": "call-end-02",
+      "pascal": "CallEnd02Icon"
+    },
+    {
+      "name": "call-incoming-02",
+      "pascal": "CallIncoming02Icon"
+    },
+    {
+      "name": "call-missed-04",
+      "pascal": "CallMissed04Icon"
+    },
+    {
+      "name": "call-outgoing-02",
+      "pascal": "CallOutgoing02Icon"
+    },
+    {
+      "name": "call-ringing-01",
+      "pascal": "CallRinging01Icon"
+    },
+    {
+      "name": "camera-01",
+      "pascal": "Camera01Icon"
+    },
+    {
+      "name": "camera-microphone-02",
+      "pascal": "CameraMicrophone02Icon"
+    },
+    {
+      "name": "cancel-01",
+      "pascal": "Cancel01Icon"
+    },
+    {
+      "name": "cancel-circle",
+      "pascal": "CancelCircleIcon"
+    },
+    {
+      "name": "cancel-square",
+      "pascal": "CancelSquareIcon"
+    },
+    {
+      "name": "carousel-horizontal-02",
+      "pascal": "CarouselHorizontal02Icon"
+    },
+    {
+      "name": "carousel-vertical",
+      "pascal": "CarouselVerticalIcon"
+    },
+    {
+      "name": "chart-01",
+      "pascal": "Chart01Icon"
+    },
+    {
+      "name": "chart-02",
+      "pascal": "Chart02Icon"
+    },
+    {
+      "name": "chart-03",
+      "pascal": "Chart03Icon"
+    },
+    {
+      "name": "chart-analysis",
+      "pascal": "ChartAnalysisIcon"
+    },
+    {
+      "name": "chart-bubble-02",
+      "pascal": "ChartBubble02Icon"
+    },
+    {
+      "name": "chart-candle",
+      "pascal": "ChartCandleIcon"
+    },
+    {
+      "name": "chart-line-data-02",
+      "pascal": "ChartLineData02Icon"
+    },
+    {
+      "name": "check-list",
+      "pascal": "CheckListIcon"
+    },
+    {
+      "name": "check-unread-04",
+      "pascal": "CheckUnread04Icon"
+    },
+    {
+      "name": "checkmark-badge-02",
+      "pascal": "CheckmarkBadge02Icon"
+    },
+    {
+      "name": "checkmark-circle-02",
+      "pascal": "CheckmarkCircle02Icon"
+    },
+    {
+      "name": "checkmark-square-02",
+      "pascal": "CheckmarkSquare02Icon"
+    },
+    {
+      "name": "chevron-double-close",
+      "pascal": "ChevronDoubleCloseIcon"
+    },
+    {
+      "name": "circle-arrow-down-02",
+      "pascal": "CircleArrowDown02Icon"
+    },
+    {
+      "name": "circle-arrow-left-right",
+      "pascal": "CircleArrowLeftRightIcon"
+    },
+    {
+      "name": "circle-arrow-move-up-right",
+      "pascal": "CircleArrowMoveUpRightIcon"
+    },
+    {
+      "name": "circle-arrow-up-02",
+      "pascal": "CircleArrowUp02Icon"
+    },
+    {
+      "name": "circle-arrow-up-down",
+      "pascal": "CircleArrowUpDownIcon"
+    },
+    {
+      "name": "circle-arrow-up-right",
+      "pascal": "CircleArrowUpRightIcon"
+    },
+    {
+      "name": "circle-lock-check-02",
+      "pascal": "CircleLockCheck02Icon"
+    },
+    {
+      "name": "circle-unlock-01",
+      "pascal": "CircleUnlock01Icon"
+    },
+    {
+      "name": "clock-01",
+      "pascal": "Clock01Icon"
+    },
+    {
+      "name": "clock-02",
+      "pascal": "Clock02Icon"
+    },
+    {
+      "name": "clock-add",
+      "pascal": "ClockAddIcon"
+    },
+    {
+      "name": "cloud",
+      "pascal": "CloudIcon"
+    },
+    {
+      "name": "cloud-download",
+      "pascal": "CloudDownloadIcon"
+    },
+    {
+      "name": "cloud-saving-done-01",
+      "pascal": "CloudSavingDone01Icon"
+    },
+    {
+      "name": "cloud-upload",
+      "pascal": "CloudUploadIcon"
+    },
+    {
+      "name": "coins-02",
+      "pascal": "Coins02Icon"
+    },
+    {
+      "name": "comment-01",
+      "pascal": "Comment01Icon"
+    },
+    {
+      "name": "comment-add-02",
+      "pascal": "CommentAdd02Icon"
+    },
+    {
+      "name": "computer-remove",
+      "pascal": "ComputerRemoveIcon"
+    },
+    {
+      "name": "conference",
+      "pascal": "ConferenceIcon"
+    },
+    {
+      "name": "configuration-01",
+      "pascal": "Configuration01Icon"
+    },
+    {
+      "name": "contact",
+      "pascal": "ContactIcon"
+    },
+    {
+      "name": "contact-book",
+      "pascal": "ContactBookIcon"
+    },
+    {
+      "name": "copy-02",
+      "pascal": "Copy02Icon"
+    },
+    {
+      "name": "copyright",
+      "pascal": "CopyrightIcon"
+    },
+    {
+      "name": "credit-card",
+      "pascal": "CreditCardIcon"
+    },
+    {
+      "name": "cursor-rectangle-selection-01",
+      "pascal": "CursorRectangleSelection01Icon"
+    },
+    {
+      "name": "dashboard-square-02",
+      "pascal": "DashboardSquare02Icon"
+    },
+    {
+      "name": "dashboard-square-add",
+      "pascal": "DashboardSquareAddIcon"
+    },
+    {
+      "name": "dashed-line-circle",
+      "pascal": "DashedLineCircleIcon"
+    },
+    {
+      "name": "delete-01",
+      "pascal": "Delete01Icon"
+    },
+    {
+      "name": "delete-02",
+      "pascal": "Delete02Icon"
+    },
+    {
+      "name": "delete-04",
+      "pascal": "Delete04Icon"
+    },
+    {
+      "name": "delete-throw",
+      "pascal": "DeleteThrowIcon"
+    },
+    {
+      "name": "delivery-box-02",
+      "pascal": "DeliveryBox02Icon"
+    },
+    {
+      "name": "device-access",
+      "pascal": "DeviceAccessIcon"
+    },
+    {
+      "name": "dialpad-square-02",
+      "pascal": "DialpadSquare02Icon"
+    },
+    {
+      "name": "disability-01",
+      "pascal": "Disability01Icon"
+    },
+    {
+      "name": "disability-02",
+      "pascal": "Disability02Icon"
+    },
+    {
+      "name": "discover-circle",
+      "pascal": "DiscoverCircleIcon"
+    },
+    {
+      "name": "document-code",
+      "pascal": "DocumentCodeIcon"
+    },
+    {
+      "name": "dollar-01",
+      "pascal": "Dollar01Icon"
+    },
+    {
+      "name": "dollar-circle",
+      "pascal": "DollarCircleIcon"
+    },
+    {
+      "name": "dollar-square",
+      "pascal": "DollarSquareIcon"
+    },
+    {
+      "name": "download-03",
+      "pascal": "Download03Icon"
+    },
+    {
+      "name": "download-04",
+      "pascal": "Download04Icon"
+    },
+    {
+      "name": "drag-drop-vertical",
+      "pascal": "DragDropVerticalIcon"
+    },
+    {
+      "name": "eco-power",
+      "pascal": "EcoPowerIcon"
+    },
+    {
+      "name": "edge-style",
+      "pascal": "EdgeStyleIcon"
+    },
+    {
+      "name": "edit-off",
+      "pascal": "EditOffIcon"
+    },
+    {
+      "name": "electricity-stack",
+      "pascal": "ElectricityStackIcon"
+    },
+    {
+      "name": "energy",
+      "pascal": "EnergyIcon"
+    },
+    {
+      "name": "energy-ellipse",
+      "pascal": "EnergyEllipseIcon"
+    },
+    {
+      "name": "eraser-01",
+      "pascal": "Eraser01Icon"
+    },
+    {
+      "name": "estimate-02",
+      "pascal": "Estimate02Icon"
+    },
+    {
+      "name": "euro",
+      "pascal": "EuroIcon"
+    },
+    {
+      "name": "favourite",
+      "pascal": "FavouriteIcon"
+    },
+    {
+      "name": "file-02",
+      "pascal": "File02Icon"
+    },
+    {
+      "name": "file-attachment",
+      "pascal": "FileAttachmentIcon"
+    },
+    {
+      "name": "file-download",
+      "pascal": "FileDownloadIcon"
+    },
+    {
+      "name": "file-empty-01",
+      "pascal": "FileEmpty01Icon"
+    },
+    {
+      "name": "file-search",
+      "pascal": "FileSearchIcon"
+    },
+    {
+      "name": "file-upload",
+      "pascal": "FileUploadIcon"
+    },
+    {
+      "name": "file-validation",
+      "pascal": "FileValidationIcon"
+    },
+    {
+      "name": "file-view",
+      "pascal": "FileViewIcon"
+    },
+    {
+      "name": "film-02",
+      "pascal": "Film02Icon"
+    },
+    {
+      "name": "filter",
+      "pascal": "FilterIcon"
+    },
+    {
+      "name": "filter-mail-circle",
+      "pascal": "FilterMailCircleIcon"
+    },
+    {
+      "name": "finger-access",
+      "pascal": "FingerAccessIcon"
+    },
+    {
+      "name": "first-aid-kit",
+      "pascal": "FirstAidKitIcon"
+    },
+    {
+      "name": "flag-02",
+      "pascal": "Flag02Icon"
+    },
+    {
+      "name": "flashlight",
+      "pascal": "FlashlightIcon"
+    },
+    {
+      "name": "floppy-disk",
+      "pascal": "FloppyDiskIcon"
+    },
+    {
+      "name": "folder-add",
+      "pascal": "FolderAddIcon"
+    },
+    {
+      "name": "folder-details",
+      "pascal": "FolderDetailsIcon"
+    },
+    {
+      "name": "folder-export",
+      "pascal": "FolderExportIcon"
+    },
+    {
+      "name": "folder-file-storage",
+      "pascal": "FolderFileStorageIcon"
+    },
+    {
+      "name": "folder-shared-01",
+      "pascal": "FolderShared01Icon"
+    },
+    {
+      "name": "folder-upload",
+      "pascal": "FolderUploadIcon"
+    },
+    {
+      "name": "forward-01",
+      "pascal": "Forward01Icon"
+    },
+    {
+      "name": "full-screen",
+      "pascal": "FullscreenIcon"
+    },
+    {
+      "name": "gif-01",
+      "pascal": "Gif01Icon"
+    },
+    {
+      "name": "gift-card",
+      "pascal": "GiftCardIcon"
+    },
+    {
+      "name": "gift-card-02",
+      "pascal": "GiftCard02Icon"
+    },
+    {
+      "name": "global-search",
+      "pascal": "GlobalSearchIcon"
+    },
+    {
+      "name": "gold-buy",
+      "pascal": "GoldBuyIcon"
+    },
+    {
+      "name": "gold-sell",
+      "pascal": "GoldSellIcon"
+    },
+    {
+      "name": "google-doc",
+      "pascal": "GoogleDocIcon"
+    },
+    {
+      "name": "gps-01",
+      "pascal": "Gps01Icon"
+    },
+    {
+      "name": "gps-02",
+      "pascal": "Gps02Icon"
+    },
+    {
+      "name": "gps-off-01",
+      "pascal": "GpsOff01Icon"
+    },
+    {
+      "name": "grid-02",
+      "pascal": "Grid02Icon"
+    },
+    {
+      "name": "headset",
+      "pascal": "HeadsetIcon"
+    },
+    {
+      "name": "help-circle",
+      "pascal": "HelpCircleIcon"
+    },
+    {
+      "name": "help-square",
+      "pascal": "HelpSquareIcon"
+    },
+    {
+      "name": "hierarchy-square-05",
+      "pascal": "HierarchySquare05Icon"
+    },
+    {
+      "name": "hold-03",
+      "pascal": "Hold03Icon"
+    },
+    {
+      "name": "home-11",
+      "pascal": "Home11Icon"
+    },
+    {
+      "name": "hotspot",
+      "pascal": "HotspotIcon"
+    },
+    {
+      "name": "hotspot-offline",
+      "pascal": "HotspotOfflineIcon"
+    },
+    {
+      "name": "hourglass",
+      "pascal": "HourglassIcon"
+    },
+    {
+      "name": "hourglass-off",
+      "pascal": "HourglassOffIcon"
+    },
+    {
+      "name": "id",
+      "pascal": "IdIcon"
+    },
+    {
+      "name": "identity-card",
+      "pascal": "IdentityCardIcon"
+    },
+    {
+      "name": "image-02",
+      "pascal": "Image02Icon"
+    },
+    {
+      "name": "image-03",
+      "pascal": "Image03Icon"
+    },
+    {
+      "name": "image-add-02",
+      "pascal": "ImageAdd02Icon"
+    },
+    {
+      "name": "inbox",
+      "pascal": "InboxIcon"
+    },
+    {
+      "name": "inbox-download",
+      "pascal": "InboxDownloadIcon"
+    },
+    {
+      "name": "inbox-unread",
+      "pascal": "InboxUnreadIcon"
+    },
+    {
+      "name": "information-circle",
+      "pascal": "InformationCircleIcon"
+    },
+    {
+      "name": "information-square",
+      "pascal": "InformationSquareIcon"
+    },
+    {
+      "name": "internet",
+      "pascal": "InternetIcon"
+    },
+    {
+      "name": "internet-antenna-01",
+      "pascal": "InternetAntenna01Icon"
+    },
+    {
+      "name": "invoice-01",
+      "pascal": "Invoice01Icon"
+    },
+    {
+      "name": "key-02",
+      "pascal": "Key02Icon"
+    },
+    {
+      "name": "label",
+      "pascal": "LabelIcon"
+    },
+    {
+      "name": "label-important",
+      "pascal": "LabelImportantIcon"
+    },
+    {
+      "name": "language-skill",
+      "pascal": "LanguageSkillIcon"
+    },
+    {
+      "name": "laptop-cloud",
+      "pascal": "LaptopCloudIcon"
+    },
+    {
+      "name": "laptop-phone-sync",
+      "pascal": "LaptopPhoneSyncIcon"
+    },
+    {
+      "name": "layout-03",
+      "pascal": "Layout03Icon"
+    },
+    {
+      "name": "layout-3-column",
+      "pascal": "LayoutThreeColumnIcon"
+    },
+    {
+      "name": "layout-grid",
+      "pascal": "LayoutGridIcon"
+    },
+    {
+      "name": "left-to-right-list-bullet",
+      "pascal": "LeftToRightListBulletIcon"
+    },
+    {
+      "name": "left-to-right-list-number",
+      "pascal": "LeftToRightListNumberIcon"
+    },
+    {
+      "name": "left-to-right-list-star",
+      "pascal": "LeftToRightListStarIcon"
+    },
+    {
+      "name": "legal-02",
+      "pascal": "Legal02Icon"
+    },
+    {
+      "name": "license",
+      "pascal": "LicenseIcon"
+    },
+    {
+      "name": "link-05",
+      "pascal": "Link05Icon"
+    },
+    {
+      "name": "link-square-01",
+      "pascal": "LinkSquare01Icon"
+    },
+    {
+      "name": "list-view",
+      "pascal": "ListViewIcon"
+    },
+    {
+      "name": "live-streaming-02",
+      "pascal": "LiveStreaming02Icon"
+    },
+    {
+      "name": "location-06",
+      "pascal": "Location06Icon"
+    },
+    {
+      "name": "location-offline-01",
+      "pascal": "LocationOffline01Icon"
+    },
+    {
+      "name": "login-02",
+      "pascal": "Login02Icon"
+    },
+    {
+      "name": "login-square-02",
+      "pascal": "LoginSquare02Icon"
+    },
+    {
+      "name": "logout-01",
+      "pascal": "Logout01Icon"
+    },
+    {
+      "name": "logout-02",
+      "pascal": "Logout02Icon"
+    },
+    {
+      "name": "loyalty-card",
+      "pascal": "LoyaltyCardIcon"
+    },
+    {
+      "name": "mail-01",
+      "pascal": "Mail01Icon"
+    },
+    {
+      "name": "mail-account-01",
+      "pascal": "MailAccount01Icon"
+    },
+    {
+      "name": "mail-edit-02",
+      "pascal": "MailEdit02Icon"
+    },
+    {
+      "name": "mail-minus-02",
+      "pascal": "MailMinus02Icon"
+    },
+    {
+      "name": "mail-reply-all-01",
+      "pascal": "MailReplyAll01Icon"
+    },
+    {
+      "name": "mail-send-01",
+      "pascal": "MailSend01Icon"
+    },
+    {
+      "name": "mail-validation-01",
+      "pascal": "MailValidation01Icon"
+    },
+    {
+      "name": "medal-02",
+      "pascal": "Medal02Icon"
+    },
+    {
+      "name": "megaphone-03",
+      "pascal": "Megaphone03Icon"
+    },
+    {
+      "name": "menu-01",
+      "pascal": "Menu01Icon"
+    },
+    {
+      "name": "menu-03",
+      "pascal": "Menu03Icon"
+    },
+    {
+      "name": "menu-07",
+      "pascal": "Menu07Icon"
+    },
+    {
+      "name": "menu-08",
+      "pascal": "Menu08Icon"
+    },
+    {
+      "name": "menu-09",
+      "pascal": "Menu09Icon"
+    },
+    {
+      "name": "menu-square",
+      "pascal": "MenuSquareIcon"
+    },
+    {
+      "name": "message-02",
+      "pascal": "Message02Icon"
+    },
+    {
+      "name": "message-blocked",
+      "pascal": "MessageBlockedIcon"
+    },
+    {
+      "name": "message-done-02",
+      "pascal": "MessageDone02Icon"
+    },
+    {
+      "name": "message-multiple-01",
+      "pascal": "MessageMultiple01Icon"
+    },
+    {
+      "name": "message-notification-02",
+      "pascal": "MessageNotification02Icon"
+    },
+    {
+      "name": "mic-01",
+      "pascal": "Mic01Icon"
+    },
+    {
+      "name": "microscope",
+      "pascal": "MicroscopeIcon"
+    },
+    {
+      "name": "microsoft",
+      "pascal": "MicrosoftIcon"
+    },
+    {
+      "name": "minus-sign",
+      "pascal": "MinusSignIcon"
+    },
+    {
+      "name": "mobile-programming-02",
+      "pascal": "MobileProgramming02Icon"
+    },
+    {
+      "name": "mobile-security",
+      "pascal": "MobileSecurityIcon"
+    },
+    {
+      "name": "money-02",
+      "pascal": "Money02Icon"
+    },
+    {
+      "name": "money-lock",
+      "pascal": "MoneyLockIcon"
+    },
+    {
+      "name": "money-not-found-02",
+      "pascal": "MoneyNotFound02Icon"
+    },
+    {
+      "name": "moon-02",
+      "pascal": "Moon02Icon"
+    },
+    {
+      "name": "more",
+      "pascal": "MoreIcon"
+    },
+    {
+      "name": "more-02",
+      "pascal": "More02Icon"
+    },
+    {
+      "name": "more-horizontal",
+      "pascal": "MoreHorizontalIcon"
+    },
+    {
+      "name": "more-horizontal-circle-02",
+      "pascal": "MoreHorizontalCircle02Icon"
+    },
+    {
+      "name": "more-vertical",
+      "pascal": "MoreVerticalIcon"
+    },
+    {
+      "name": "mute",
+      "pascal": "MuteIcon"
+    },
+    {
+      "name": "next",
+      "pascal": "NextIcon"
+    },
+    {
+      "name": "next-week",
+      "pascal": "NextWeekIcon"
+    },
+    {
+      "name": "note-add",
+      "pascal": "NoteAddIcon"
+    },
+    {
+      "name": "notification-01",
+      "pascal": "Notification01Icon"
+    },
+    {
+      "name": "notification-02",
+      "pascal": "Notification02Icon"
+    },
+    {
+      "name": "options-call",
+      "pascal": "OptionsCallIcon"
+    },
+    {
+      "name": "paint-brush-02",
+      "pascal": "PaintBrush02Icon"
+    },
+    {
+      "name": "paragraph-spacing",
+      "pascal": "ParagraphSpacingIcon"
+    },
+    {
+      "name": "parking-area-square",
+      "pascal": "ParkingAreaSquareIcon"
+    },
+    {
+      "name": "pathfinder-minus-back",
+      "pascal": "PathfinderMinusBackIcon"
+    },
+    {
+      "name": "pathfinder-minus-front",
+      "pascal": "PathfinderMinusFrontIcon"
+    },
+    {
+      "name": "pause-circle",
+      "pascal": "PauseCircleIcon"
+    },
+    {
+      "name": "payoneer",
+      "pascal": "PayoneerIcon"
+    },
+    {
+      "name": "pdf-02",
+      "pascal": "Pdf02Icon"
+    },
+    {
+      "name": "pen-01",
+      "pascal": "Pen01Icon"
+    },
+    {
+      "name": "percent",
+      "pascal": "PercentIcon"
+    },
+    {
+      "name": "phone-off-02",
+      "pascal": "PhoneOff02Icon"
+    },
+    {
+      "name": "picture-in-picture-on",
+      "pascal": "PictureInPictureOnIcon"
+    },
+    {
+      "name": "pie-chart-01",
+      "pascal": "PieChart01Icon"
+    },
+    {
+      "name": "pie-chart-03",
+      "pascal": "PieChart03Icon"
+    },
+    {
+      "name": "pin-02",
+      "pascal": "Pin02Icon"
+    },
+    {
+      "name": "play-circle",
+      "pascal": "PlayCircleIcon"
+    },
+    {
+      "name": "plus-sign-circle",
+      "pascal": "PlusSignCircleIcon"
+    },
+    {
+      "name": "power-socket-01",
+      "pascal": "PowerSocket01Icon"
+    },
+    {
+      "name": "preference-horizontal",
+      "pascal": "PreferenceHorizontalIcon"
+    },
+    {
+      "name": "printer",
+      "pascal": "PrinterIcon"
+    },
+    {
+      "name": "printer-off",
+      "pascal": "PrinterOffIcon"
+    },
+    {
+      "name": "puzzle",
+      "pascal": "PuzzleIcon"
+    },
+    {
+      "name": "qr-code",
+      "pascal": "QrCodeIcon"
+    },
+    {
+      "name": "qr-code-01",
+      "pascal": "QrCode01Icon"
+    },
+    {
+      "name": "quote-down",
+      "pascal": "QuoteDownIcon"
+    },
+    {
+      "name": "radar-03",
+      "pascal": "Radar03Icon"
+    },
+    {
+      "name": "radio-button",
+      "pascal": "RadioButtonIcon"
+    },
+    {
+      "name": "redo",
+      "pascal": "RedoIcon"
+    },
+    {
+      "name": "redo-03",
+      "pascal": "Redo03Icon"
+    },
+    {
+      "name": "reload",
+      "pascal": "ReloadIcon"
+    },
+    {
+      "name": "remote-control",
+      "pascal": "RemoteControlIcon"
+    },
+    {
+      "name": "remove-circle",
+      "pascal": "RemoveCircleIcon"
+    },
+    {
+      "name": "remove-square",
+      "pascal": "RemoveSquareIcon"
+    },
+    {
+      "name": "restaurant-02",
+      "pascal": "Restaurant02Icon"
+    },
+    {
+      "name": "right-to-left-list-number",
+      "pascal": "RightToLeftListNumberIcon"
+    },
+    {
+      "name": "rss",
+      "pascal": "RssIcon"
+    },
+    {
+      "name": "safe-box",
+      "pascal": "SafeBoxIcon"
+    },
+    {
+      "name": "scissor",
+      "pascal": "ScissorIcon"
+    },
+    {
+      "name": "screen-add-to-home",
+      "pascal": "ScreenAddToHomeIcon"
+    },
+    {
+      "name": "screen-lock-rotation",
+      "pascal": "ScreenLockRotationIcon"
+    },
+    {
+      "name": "screen-rotation",
+      "pascal": "ScreenRotationIcon"
+    },
+    {
+      "name": "sd-card",
+      "pascal": "SdCardIcon"
+    },
+    {
+      "name": "search-add",
+      "pascal": "SearchAddIcon"
+    },
+    {
+      "name": "search-minus",
+      "pascal": "SearchMinusIcon"
+    },
+    {
+      "name": "search-remove",
+      "pascal": "SearchRemoveIcon"
+    },
+    {
+      "name": "search-replace",
+      "pascal": "SearchReplaceIcon"
+    },
+    {
+      "name": "seat-selector",
+      "pascal": "SeatSelectorIcon"
+    },
+    {
+      "name": "security-warning",
+      "pascal": "SecurityWarningIcon"
+    },
+    {
+      "name": "send-to-mobile",
+      "pascal": "SendToMobileIcon"
+    },
+    {
+      "name": "sent",
+      "pascal": "SentIcon"
+    },
+    {
+      "name": "server-stack-02",
+      "pascal": "ServerStack02Icon"
+    },
+    {
+      "name": "settings-01",
+      "pascal": "Settings01Icon"
+    },
+    {
+      "name": "shapes-01",
+      "pascal": "Shapes01Icon"
+    },
+    {
+      "name": "share-08",
+      "pascal": "Share08Icon"
+    },
+    {
+      "name": "share-knowledge",
+      "pascal": "ShareKnowledgeIcon"
+    },
+    {
+      "name": "shield-01",
+      "pascal": "Shield01Icon"
+    },
+    {
+      "name": "shield-user",
+      "pascal": "ShieldUserIcon"
+    },
+    {
+      "name": "shopping-basket-01",
+      "pascal": "ShoppingBasket01Icon"
+    },
+    {
+      "name": "shopping-basket-03",
+      "pascal": "ShoppingBasket03Icon"
+    },
+    {
+      "name": "shopping-cart-01",
+      "pascal": "ShoppingCart01Icon"
+    },
+    {
+      "name": "shopping-cart-add-01",
+      "pascal": "ShoppingCartAdd01Icon"
+    },
+    {
+      "name": "shopping-cart-remove-02",
+      "pascal": "ShoppingCartRemove02Icon"
+    },
+    {
+      "name": "shrink-dot",
+      "pascal": "ShrinkDotIcon"
+    },
+    {
+      "name": "shut-down",
+      "pascal": "ShutDownIcon"
+    },
+    {
+      "name": "shutterstock",
+      "pascal": "ShutterstockIcon"
+    },
+    {
+      "name": "sidebar-right",
+      "pascal": "SidebarRightIcon"
+    },
+    {
+      "name": "sidebar-top",
+      "pascal": "SidebarTopIcon"
+    },
+    {
+      "name": "signal-low-02",
+      "pascal": "SignalLow02Icon"
+    },
+    {
+      "name": "signal-no-01",
+      "pascal": "SignalNo01Icon"
+    },
+    {
+      "name": "signal-no-02",
+      "pascal": "SignalNo02Icon"
+    },
+    {
+      "name": "signal_cellular_connected_no_internet_0_bar",
+      "pascal": "NoSignalIcon"
+    },
+    {
+      "name": "smart-phone-01",
+      "pascal": "SmartPhone01Icon"
+    },
+    {
+      "name": "smart-phone-04",
+      "pascal": "SmartPhone04Icon"
+    },
+    {
+      "name": "smart-phone-landscape",
+      "pascal": "SmartPhoneLandscapeIcon"
+    },
+    {
+      "name": "smile",
+      "pascal": "SmileIcon"
+    },
+    {
+      "name": "sofa-01",
+      "pascal": "Sofa01Icon"
+    },
+    {
+      "name": "solid-line-01",
+      "pascal": "SolidLine01Icon"
+    },
+    {
+      "name": "source-code",
+      "pascal": "SourceCodeIcon"
+    },
+    {
+      "name": "square",
+      "pascal": "SquareIcon"
+    },
+    {
+      "name": "square-01",
+      "pascal": "Square01Icon"
+    },
+    {
+      "name": "square-f",
+      "pascal": "SquareFIcon"
+    },
+    {
+      "name": "square-lock-02",
+      "pascal": "SquareLock02Icon"
+    },
+    {
+      "name": "stamp",
+      "pascal": "StampIcon"
+    },
+    {
+      "name": "star",
+      "pascal": "StarIcon"
+    },
+    {
+      "name": "star-circle",
+      "pascal": "StarCircleIcon"
+    },
+    {
+      "name": "sticky-note-03",
+      "pascal": "StickyNote03Icon"
+    },
+    {
+      "name": "stop-watch",
+      "pascal": "StopWatchIcon"
+    },
+    {
+      "name": "store-04",
+      "pascal": "Store04Icon"
+    },
+    {
+      "name": "summation-01",
+      "pascal": "Summation01Icon"
+    },
+    {
+      "name": "sun-01",
+      "pascal": "Sun01Icon"
+    },
+    {
+      "name": "swipe-up-07",
+      "pascal": "SwipeUp07Icon"
+    },
+    {
+      "name": "tablet-connected-usb",
+      "pascal": "TabletConnectedUsbIcon"
+    },
+    {
+      "name": "tag-01",
+      "pascal": "Tag01Icon"
+    },
+    {
+      "name": "tap-04",
+      "pascal": "Tap04Icon"
+    },
+    {
+      "name": "task-01",
+      "pascal": "Task01Icon"
+    },
+    {
+      "name": "task-done-01",
+      "pascal": "TaskDone01Icon"
+    },
+    {
+      "name": "task-remove-01",
+      "pascal": "TaskRemove01Icon"
+    },
+    {
+      "name": "temperature",
+      "pascal": "TemperatureIcon"
+    },
+    {
+      "name": "text",
+      "pascal": "TextIcon"
+    },
+    {
+      "name": "text-align-center",
+      "pascal": "TextAlignCenterIcon"
+    },
+    {
+      "name": "text-align-justify-center",
+      "pascal": "TextAlignJustifyCenterIcon"
+    },
+    {
+      "name": "text-align-left",
+      "pascal": "TextAlignLeftIcon"
+    },
+    {
+      "name": "text-align-right",
+      "pascal": "TextAlignRightIcon"
+    },
+    {
+      "name": "text-bold",
+      "pascal": "TextBoldIcon"
+    },
+    {
+      "name": "text-check",
+      "pascal": "TextCheckIcon"
+    },
+    {
+      "name": "text-clear",
+      "pascal": "TextClearIcon"
+    },
+    {
+      "name": "text-creation",
+      "pascal": "TextCreationIcon"
+    },
+    {
+      "name": "text-font",
+      "pascal": "TextFontIcon"
+    },
+    {
+      "name": "text-indent",
+      "pascal": "TextIndentIcon"
+    },
+    {
+      "name": "text-italic",
+      "pascal": "TextItalicIcon"
+    },
+    {
+      "name": "text-smallcaps",
+      "pascal": "TextSmallcapsIcon"
+    },
+    {
+      "name": "text-strikethrough",
+      "pascal": "TextStrikethroughIcon"
+    },
+    {
+      "name": "text-underline",
+      "pascal": "TextUnderlineIcon"
+    },
+    {
+      "name": "text-wrap",
+      "pascal": "TextWrapIcon"
+    },
+    {
+      "name": "thumbs-down",
+      "pascal": "ThumbsDownIcon"
+    },
+    {
+      "name": "thumbs-up",
+      "pascal": "ThumbsUpIcon"
+    },
+    {
+      "name": "thumbs-up-down",
+      "pascal": "ThumbsUpDownIcon"
+    },
+    {
+      "name": "tick-02",
+      "pascal": "Tick02Icon"
+    },
+    {
+      "name": "tick-double-02",
+      "pascal": "TickDouble02Icon"
+    },
+    {
+      "name": "ticket-01",
+      "pascal": "Ticket01Icon"
+    },
+    {
+      "name": "ticket-02",
+      "pascal": "Ticket02Icon"
+    },
+    {
+      "name": "time-quarter-pass",
+      "pascal": "TimeQuarterPassIcon"
+    },
+    {
+      "name": "trade-down",
+      "pascal": "TradeDownIcon"
+    },
+    {
+      "name": "traffic-jam-01",
+      "pascal": "TrafficJam01Icon"
+    },
+    {
+      "name": "translation",
+      "pascal": "TranslationIcon"
+    },
+    {
+      "name": "triangle",
+      "pascal": "TriangleIcon"
+    },
+    {
+      "name": "unavailable",
+      "pascal": "UnavailableIcon"
+    },
+    {
+      "name": "undo",
+      "pascal": "UndoIcon"
+    },
+    {
+      "name": "undo-03",
+      "pascal": "Undo03Icon"
+    },
+    {
+      "name": "unfold-less",
+      "pascal": "UnfoldLessIcon"
+    },
+    {
+      "name": "unfold-more",
+      "pascal": "UnfoldMoreIcon"
+    },
+    {
+      "name": "unfold-more-down",
+      "pascal": "UnfoldMoreDownIcon"
+    },
+    {
+      "name": "unfold-more-up",
+      "pascal": "UnfoldMoreUpIcon"
+    },
+    {
+      "name": "upload-02",
+      "pascal": "Upload02Icon"
+    },
+    {
+      "name": "upload-04",
+      "pascal": "Upload04Icon"
+    },
+    {
+      "name": "usb",
+      "pascal": "UsbIcon"
+    },
+    {
+      "name": "user",
+      "pascal": "UserIcon"
+    },
+    {
+      "name": "user-check-01",
+      "pascal": "UserCheck01Icon"
+    },
+    {
+      "name": "user-circle",
+      "pascal": "UserCircleIcon"
+    },
+    {
+      "name": "user-full-view",
+      "pascal": "UserFullViewIcon"
+    },
+    {
+      "name": "user-multiple",
+      "pascal": "UserMultipleIcon"
+    },
+    {
+      "name": "user-search-01",
+      "pascal": "UserSearch01Icon"
+    },
+    {
+      "name": "video-01",
+      "pascal": "Video01Icon"
+    },
+    {
+      "name": "view",
+      "pascal": "ViewIcon"
+    },
+    {
+      "name": "view-agenda",
+      "pascal": "ViewAgendaIcon"
+    },
+    {
+      "name": "view-off",
+      "pascal": "ViewOffIcon"
+    },
+    {
+      "name": "view-off-slash",
+      "pascal": "ViewOffSlashIcon"
+    },
+    {
+      "name": "volume-high",
+      "pascal": "VolumeHighIcon"
+    },
+    {
+      "name": "volume-low",
+      "pascal": "VolumeLowIcon"
+    },
+    {
+      "name": "volume-mute-01",
+      "pascal": "VolumeMute01Icon"
+    },
+    {
+      "name": "volume-off",
+      "pascal": "VolumeOffIcon"
+    },
+    {
+      "name": "wallet-04",
+      "pascal": "Wallet04Icon"
+    },
+    {
+      "name": "web-design-01",
+      "pascal": "WebDesign01Icon"
+    },
+    {
+      "name": "whatsapp",
+      "pascal": "WhatsappIcon"
+    },
+    {
+      "name": "wifi-circle",
+      "pascal": "WifiCircleIcon"
+    },
+    {
+      "name": "wifi-error-02",
+      "pascal": "WifiError02Icon"
+    },
+    {
+      "name": "wifi-lock",
+      "pascal": "WifiLockIcon"
+    },
+    {
+      "name": "wifi-no-signal",
+      "pascal": "WifiNoSignalIcon"
+    },
+    {
+      "name": "wifi-off-02",
+      "pascal": "WifiOff02Icon"
+    },
+    {
+      "name": "work",
+      "pascal": "WorkIcon"
+    },
+    {
+      "name": "wrench-01",
+      "pascal": "Wrench01Icon"
+    },
+    {
+      "name": "zap",
+      "pascal": "ZapIcon"
+    }
+  ],
+  "missing": []
+}

@@ -1,0 +1,33 @@
+{
+  "_doc": "Second batch added to the spot-hero category — from Mint Illustrations Library file RconsMlkjX3frOjBDfvFKQ → 'images- 1:1' section (node 9503:5050). 411×300 wide illustrations. The 'location' frame is renamed to 'location_2' to avoid collision with the existing 172×172 spot-hero 'location'. The mode=mode3 variant on bank_verification is skipped (toggle is binary).",
+  "fileKey": "RconsMlkjX3frOjBDfvFKQ",
+  "category": "spot-hero",
+  "items": [
+    { "name": "download_app",                     "light": "9503:5053",  "dark": "9503:5078"  },
+    { "name": "bank_verification",                "light": "9503:5103",  "dark": "9503:5138"  },
+    { "name": "account_closing",                  "light": "9503:5168",  "dark": "9503:5204"  },
+    { "name": "debit_card_delivery",              "light": "9503:5377",  "dark": "9503:5429"  },
+    { "name": "credit_cibil_score_tracker",       "light": "9503:5707",  "dark": "9503:5887"  },
+    { "name": "empty_no_sips",                    "light": "9503:7403",  "dark": "9503:7506"  },
+    { "name": "cancelled_sip",                    "light": "9503:7610",  "dark": "9503:7704"  },
+    { "name": "location_2",                       "light": "9503:7799",  "dark": "9503:7868"  },
+    { "name": "safe_exit",                        "light": "9503:9497",  "dark": "9503:9583"  },
+    { "name": "safe_money",                       "light": "9503:9670",  "dark": "9503:9816"  },
+    { "name": "error",                            "light": "9503:11237", "dark": "9503:11205" },
+    { "name": "freeze_account",                   "light": "9503:11273", "dark": "9503:11324" },
+    { "name": "view_analysis",                    "light": "9614:5612",  "dark": "9614:5613"  },
+    { "name": "terminal_select_option",           "light": "9941:1238",  "dark": "9941:1237"  },
+    { "name": "empty",                            "light": "10604:342",  "dark": "10604:343"  },
+    { "name": "delete",                           "light": "10759:1510", "dark": "10759:1509" },
+    { "name": "select_ipo",                       "light": "10944:1193", "dark": "10944:1182" },
+    { "name": "link_upi_payment",                 "light": "9503:5239",  "dark": "9503:5308"  },
+    { "name": "pledge_money",                     "light": "9503:5485",  "dark": "9503:5595"  },
+    { "name": "ddpi",                             "light": "9503:8971",  "dark": "9503:9140"  },
+    { "name": "autopay",                          "light": "9503:6066",  "dark": "9503:6735"  },
+    { "name": "add_contract",                     "light": "9503:7940",  "dark": "9503:7997"  },
+    { "name": "pay_rewards",                      "light": "9503:8055",  "dark": "9503:8448"  },
+    { "name": "email_phone_identity_verification","light": "9503:8844",  "dark": "9503:8907"  },
+    { "name": "verify_sign",                      "light": "9503:9310",  "dark": "9503:9331"  },
+    { "name": "selfie_verification",              "light": "9503:9353",  "dark": "9503:9425"  }
+  ]
+}

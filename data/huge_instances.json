@@ -1,0 +1,7373 @@
+[
+  {
+    "id": "7592:31262",
+    "name": "activity-circle",
+    "x": 1.1004303814843297e-06,
+    "y": 0.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31263",
+    "name": "activity-circle",
+    "x": 73.0,
+    "y": 0.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31264",
+    "name": "qr-code",
+    "x": 1.1004303814843297e-06,
+    "y": 64.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31265",
+    "name": "qr-code",
+    "x": 73.0,
+    "y": 64.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31266",
+    "name": "qr-code-01",
+    "x": 1.1004303814843297e-06,
+    "y": 128.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31267",
+    "name": "qr-code-01",
+    "x": 73.0,
+    "y": 128.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31268",
+    "name": "more-02",
+    "x": 1.1004303814843297e-06,
+    "y": 192.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31269",
+    "name": "more-02",
+    "x": 73.0,
+    "y": 192.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31270",
+    "name": "menu-09",
+    "x": 1.1004303814843297e-06,
+    "y": 256.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31271",
+    "name": "menu-09",
+    "x": 73.0,
+    "y": 256.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31272",
+    "name": "dashboard-square-add",
+    "x": 1.1004303814843297e-06,
+    "y": 320.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31273",
+    "name": "dashboard-square-add",
+    "x": 73.0,
+    "y": 320.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31274",
+    "name": "link-05",
+    "x": 1.1004303814843297e-06,
+    "y": 384.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31275",
+    "name": "link-05",
+    "x": 73.0,
+    "y": 384.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31276",
+    "name": "license",
+    "x": 1.1004303814843297e-06,
+    "y": 448.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31277",
+    "name": "license",
+    "x": 73.0,
+    "y": 448.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31278",
+    "name": "invoice-01",
+    "x": 1.1004303814843297e-06,
+    "y": 512.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31279",
+    "name": "invoice-01",
+    "x": 73.0,
+    "y": 512.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31280",
+    "name": "favourite",
+    "x": 1.1004303814843297e-06,
+    "y": 576.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31281",
+    "name": "favourite",
+    "x": 73.0,
+    "y": 576.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31282",
+    "name": "mds_ic_huge_product_unfold_more",
+    "x": 24.000001907348633,
+    "y": 640.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31283",
+    "name": "mds_ic_huge_product_unfold_more",
+    "x": 97.0,
+    "y": 640.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31284",
+    "name": "puzzle",
+    "x": 1.1004303814843297e-06,
+    "y": 704.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31285",
+    "name": "puzzle",
+    "x": 73.0,
+    "y": 704.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31286",
+    "name": "laptop-phone-sync",
+    "x": 1.1004303814843297e-06,
+    "y": 768.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31287",
+    "name": "laptop-phone-sync",
+    "x": 73.0,
+    "y": 768.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31288",
+    "name": "chart-02",
+    "x": 1.1004303814843297e-06,
+    "y": 832.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31289",
+    "name": "chart-02",
+    "x": 73.0,
+    "y": 832.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31290",
+    "name": "arrow-up-right-stack",
+    "x": 1.1004303814843297e-06,
+    "y": 896.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31291",
+    "name": "arrow-up-right-stack",
+    "x": 73.0,
+    "y": 896.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31292",
+    "name": "headset",
+    "x": 1.1004303814843297e-06,
+    "y": 960.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31293",
+    "name": "headset",
+    "x": 73.0,
+    "y": 960.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31294",
+    "name": "user-multiple",
+    "x": 1.1004303814843297e-06,
+    "y": 1024.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31295",
+    "name": "user-multiple",
+    "x": 73.0,
+    "y": 1024.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31296",
+    "name": "restaurant-02",
+    "x": 1.1004303814843297e-06,
+    "y": 1088.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31297",
+    "name": "restaurant-02",
+    "x": 73.0,
+    "y": 1088.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31298",
+    "name": "alarm-clock",
+    "x": 1.1004303814843297e-06,
+    "y": 1152.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31299",
+    "name": "alarm-clock",
+    "x": 73.0,
+    "y": 1152.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31300",
+    "name": "flag-02",
+    "x": 1.1004303814843297e-06,
+    "y": 1216.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31301",
+    "name": "flag-02",
+    "x": 73.0,
+    "y": 1216.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31302",
+    "name": "moon-02",
+    "x": 1.1004303814843297e-06,
+    "y": 1280.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31303",
+    "name": "moon-02",
+    "x": 73.0,
+    "y": 1280.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31304",
+    "name": "parking-area-square",
+    "x": 1.1004303814843297e-06,
+    "y": 1344.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31305",
+    "name": "parking-area-square",
+    "x": 73.0,
+    "y": 1344.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31306",
+    "name": "options-call",
+    "x": 1.1004303814843297e-06,
+    "y": 1408.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31307",
+    "name": "options-call",
+    "x": 73.0,
+    "y": 1408.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31308",
+    "name": "square-f",
+    "x": 1.1004303814843297e-06,
+    "y": 1472.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31309",
+    "name": "square-f",
+    "x": 73.0,
+    "y": 1472.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31310",
+    "name": "money-lock",
+    "x": 1.1004303814843297e-06,
+    "y": 1536.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31311",
+    "name": "money-lock",
+    "x": 73.0,
+    "y": 1536.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31312",
+    "name": "stamp",
+    "x": 1.1004303814843297e-06,
+    "y": 1600.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31313",
+    "name": "stamp",
+    "x": 73.0,
+    "y": 1600.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31314",
+    "name": "attachment",
+    "x": 1.1004303814843297e-06,
+    "y": 1664.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31315",
+    "name": "attachment",
+    "x": 73.0,
+    "y": 1664.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31316",
+    "name": "cloud",
+    "x": 1.1004303814843297e-06,
+    "y": 1728.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31317",
+    "name": "cloud",
+    "x": 73.0,
+    "y": 1728.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31318",
+    "name": "cloud-saving-done-01",
+    "x": 1.1004303814843297e-06,
+    "y": 1792.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31319",
+    "name": "cloud-saving-done-01",
+    "x": 73.0,
+    "y": 1792.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31320",
+    "name": "cloud-download",
+    "x": 1.1004303814843297e-06,
+    "y": 1856.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31321",
+    "name": "cloud-download",
+    "x": 73.0,
+    "y": 1856.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31322",
+    "name": "cloud-upload",
+    "x": 1.1004303814843297e-06,
+    "y": 1920.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31323",
+    "name": "cloud-upload",
+    "x": 73.0,
+    "y": 1920.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31324",
+    "name": "folder-add",
+    "x": 1.1004303814843297e-06,
+    "y": 1984.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31325",
+    "name": "folder-add",
+    "x": 73.0,
+    "y": 1984.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31326",
+    "name": "folder-export",
+    "x": 1.1004303814843297e-06,
+    "y": 2048.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31327",
+    "name": "folder-export",
+    "x": 73.0,
+    "y": 2048.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31328",
+    "name": "folder-upload",
+    "x": 1.1004303814843297e-06,
+    "y": 2112.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31329",
+    "name": "folder-upload",
+    "x": 73.0,
+    "y": 2112.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31330",
+    "name": "upload-02",
+    "x": 1.1004303814843297e-06,
+    "y": 2176.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31331",
+    "name": "upload-02",
+    "x": 73.0,
+    "y": 2176.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31332",
+    "name": "folder-shared-01",
+    "x": 1.1004303814843297e-06,
+    "y": 2240.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31333",
+    "name": "folder-shared-01",
+    "x": 73.0,
+    "y": 2240.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31334",
+    "name": "microsoft",
+    "x": 1.1004303814843297e-06,
+    "y": 2304.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31335",
+    "name": "microsoft",
+    "x": 73.0,
+    "y": 2304.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31336",
+    "name": "dollar-square",
+    "x": 1.1004303814843297e-06,
+    "y": 2368.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31337",
+    "name": "dollar-square",
+    "x": 73.0,
+    "y": 2368.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31338",
+    "name": "file-upload",
+    "x": 1.1004303814843297e-06,
+    "y": 2432.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31339",
+    "name": "file-upload",
+    "x": 73.0,
+    "y": 2432.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31340",
+    "name": "folder-file-storage",
+    "x": 1.1004303814843297e-06,
+    "y": 2496.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31341",
+    "name": "folder-file-storage",
+    "x": 73.0,
+    "y": 2496.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31342",
+    "name": "file-02",
+    "x": 0.0,
+    "y": 2560.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31343",
+    "name": "file-02",
+    "x": 73.0,
+    "y": 2560.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31344",
+    "name": "folder-details",
+    "x": 0.0,
+    "y": 2624.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31345",
+    "name": "folder-details",
+    "x": 73.0,
+    "y": 2624.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31346",
+    "name": "more",
+    "x": 0.0,
+    "y": 2688.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31347",
+    "name": "more",
+    "x": 73.0,
+    "y": 2688.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31348",
+    "name": "screen-add-to-home",
+    "x": 0.0,
+    "y": 2752.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31349",
+    "name": "screen-add-to-home",
+    "x": 73.0,
+    "y": 2752.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31350",
+    "name": "battery-low",
+    "x": 0.0,
+    "y": 2816.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31351",
+    "name": "battery-low",
+    "x": 73.0,
+    "y": 2816.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31352",
+    "name": "battery-charging-01",
+    "x": 0.0,
+    "y": 2880.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31353",
+    "name": "battery-charging-01",
+    "x": 73.0,
+    "y": 2880.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31354",
+    "name": "battery-empty",
+    "x": 0.0,
+    "y": 2944.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31355",
+    "name": "battery-empty",
+    "x": 73.0,
+    "y": 2944.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31356",
+    "name": "battery-full",
+    "x": 0.0,
+    "y": 3008.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31357",
+    "name": "battery-full",
+    "x": 73.0,
+    "y": 3008.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31358",
+    "name": "bluetooth-square",
+    "x": 0.0,
+    "y": 3072.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31359",
+    "name": "bluetooth-square",
+    "x": 73.0,
+    "y": 3072.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31360",
+    "name": "bluetooth",
+    "x": 0.0,
+    "y": 3136.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31361",
+    "name": "bluetooth",
+    "x": 73.0,
+    "y": 3136.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31362",
+    "name": "bluetooth-not-connected",
+    "x": 0.0,
+    "y": 3200.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31363",
+    "name": "bluetooth-not-connected",
+    "x": 73.0,
+    "y": 3200.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31364",
+    "name": "sun-01",
+    "x": 0.0,
+    "y": 3264.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31365",
+    "name": "sun-01",
+    "x": 73.0,
+    "y": 3264.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31366",
+    "name": "mobile-programming-02",
+    "x": 0.0,
+    "y": 3328.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31367",
+    "name": "mobile-programming-02",
+    "x": 73.0,
+    "y": 3328.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31368",
+    "name": "laptop-phone-sync",
+    "x": 0.0,
+    "y": 3392.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31369",
+    "name": "laptop-phone-sync",
+    "x": 73.0,
+    "y": 3392.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31370",
+    "name": "temperature",
+    "x": 0.0,
+    "y": 3456.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31371",
+    "name": "temperature",
+    "x": 73.0,
+    "y": 3456.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31372",
+    "name": "gps-01",
+    "x": 0.0,
+    "y": 3520.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31373",
+    "name": "gps-01",
+    "x": 73.0,
+    "y": 3520.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31374",
+    "name": "audio-wave-01",
+    "x": 0.0,
+    "y": 3584.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31375",
+    "name": "audio-wave-01",
+    "x": 73.0,
+    "y": 3584.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31376",
+    "name": "gps-off-01",
+    "x": 0.0,
+    "y": 3648.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31377",
+    "name": "gps-off-01",
+    "x": 73.0,
+    "y": 3648.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31378",
+    "name": "gps-02",
+    "x": 0.0,
+    "y": 3712.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31379",
+    "name": "gps-02",
+    "x": 73.0,
+    "y": 3712.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31380",
+    "name": "phone-off-02",
+    "x": 0.0,
+    "y": 3776.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31381",
+    "name": "phone-off-02",
+    "x": 73.0,
+    "y": 3776.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31382",
+    "name": "mobile-security",
+    "x": 0.0,
+    "y": 3840.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31383",
+    "name": "mobile-security",
+    "x": 73.0,
+    "y": 3840.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31384",
+    "name": "safe-box",
+    "x": 0.0,
+    "y": 3904.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31385",
+    "name": "safe-box",
+    "x": 73.0,
+    "y": 3904.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31386",
+    "name": "chart-candle",
+    "x": 0.0,
+    "y": 3968.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31387",
+    "name": "chart-candle",
+    "x": 73.0,
+    "y": 3968.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31388",
+    "name": "activity-05",
+    "x": 0.0,
+    "y": 4032.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31389",
+    "name": "activity-05",
+    "x": 73.0,
+    "y": 4032.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31390",
+    "name": "mds_ic_huge_product_unlisted_icon",
+    "x": 0.0,
+    "y": 4096.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31391",
+    "name": "mds_ic_huge_product_unlisted_icon",
+    "x": 73.0,
+    "y": 4096.0,
+    "section": "icon-mapping-1"
+  },
+  {
+    "id": "7592:31897",
+    "name": "signal_cellular_connected_no_internet_0_bar",
+    "x": 2.75,
+    "y": 512.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31950",
+    "name": "device-access",
+    "x": 0.0,
+    "y": 0.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31951",
+    "name": "device-access",
+    "x": 82.0,
+    "y": 0.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31952",
+    "name": "screen-lock-rotation",
+    "x": 0.0,
+    "y": 64.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31953",
+    "name": "screen-lock-rotation",
+    "x": 82.0,
+    "y": 64.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31954",
+    "name": "screen-rotation",
+    "x": 0.0,
+    "y": 128.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31955",
+    "name": "screen-rotation",
+    "x": 82.0,
+    "y": 128.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31956",
+    "name": "global-search",
+    "x": 0.0,
+    "y": 192.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31957",
+    "name": "global-search",
+    "x": 82.0,
+    "y": 192.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31958",
+    "name": "sd-card",
+    "x": 0.0,
+    "y": 256.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31959",
+    "name": "sd-card",
+    "x": 82.0,
+    "y": 256.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31960",
+    "name": "send-to-mobile",
+    "x": 0.0,
+    "y": 320.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31961",
+    "name": "send-to-mobile",
+    "x": 82.0,
+    "y": 320.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31962",
+    "name": "laptop-cloud",
+    "x": 0.0,
+    "y": 384.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31963",
+    "name": "laptop-cloud",
+    "x": 82.0,
+    "y": 384.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31964",
+    "name": "signal-low-02",
+    "x": 0.0,
+    "y": 448.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31965",
+    "name": "signal-low-02",
+    "x": 82.0,
+    "y": 448.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31966",
+    "name": "signal-no-02",
+    "x": 0.0,
+    "y": 512.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31967",
+    "name": "signal-no-02",
+    "x": 82.0,
+    "y": 512.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31968",
+    "name": "signal-no-01",
+    "x": 0.0,
+    "y": 576.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31969",
+    "name": "signal-no-01",
+    "x": 82.0,
+    "y": 576.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31970",
+    "name": "menu-square",
+    "x": 0.0,
+    "y": 640.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31971",
+    "name": "menu-square",
+    "x": 82.0,
+    "y": 640.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31972",
+    "name": "hotspot",
+    "x": 0.0,
+    "y": 704.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31973",
+    "name": "hotspot",
+    "x": 82.0,
+    "y": 704.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31974",
+    "name": "wifi-no-signal",
+    "x": 0.0,
+    "y": 768.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31975",
+    "name": "wifi-no-signal",
+    "x": 82.0,
+    "y": 768.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31976",
+    "name": "wifi-lock",
+    "x": 0.0,
+    "y": 832.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31977",
+    "name": "wifi-lock",
+    "x": 82.0,
+    "y": 832.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31978",
+    "name": "wifi-off-02",
+    "x": 0.0,
+    "y": 896.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31979",
+    "name": "wifi-off-02",
+    "x": 82.0,
+    "y": 896.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31980",
+    "name": "tablet-connected-usb",
+    "x": 0.0,
+    "y": 960.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31981",
+    "name": "tablet-connected-usb",
+    "x": 82.0,
+    "y": 960.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31982",
+    "name": "image-02",
+    "x": 0.0,
+    "y": 1024.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31983",
+    "name": "image-02",
+    "x": 82.0,
+    "y": 1024.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31984",
+    "name": "smart-phone-01",
+    "x": 0.0,
+    "y": 1088.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31985",
+    "name": "smart-phone-01",
+    "x": 82.0,
+    "y": 1088.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31986",
+    "name": "smart-phone-landscape",
+    "x": 0.0,
+    "y": 1152.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31987",
+    "name": "smart-phone-landscape",
+    "x": 82.0,
+    "y": 1152.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31988",
+    "name": "add-square",
+    "x": 0.0,
+    "y": 1216.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31989",
+    "name": "add-square",
+    "x": 82.0,
+    "y": 1216.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31990",
+    "name": "link-05",
+    "x": 0.0,
+    "y": 1280.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31991",
+    "name": "link-05",
+    "x": 82.0,
+    "y": 1280.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31992",
+    "name": "delivery-box-02",
+    "x": 0.0,
+    "y": 1344.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31993",
+    "name": "delivery-box-02",
+    "x": 82.0,
+    "y": 1344.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31994",
+    "name": "eraser-01",
+    "x": 24.0,
+    "y": 1432.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31995",
+    "name": "eraser-01",
+    "x": 106.0,
+    "y": 1432.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31996",
+    "name": "apple-reminder",
+    "x": 0.0,
+    "y": 1472.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31997",
+    "name": "apple-reminder",
+    "x": 82.0,
+    "y": 1472.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31998",
+    "name": "microscope",
+    "x": 0.0,
+    "y": 1536.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:31999",
+    "name": "microscope",
+    "x": 82.0,
+    "y": 1536.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32000",
+    "name": "energy",
+    "x": 0.0,
+    "y": 1600.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32001",
+    "name": "energy",
+    "x": 82.0,
+    "y": 1600.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32002",
+    "name": "scissor",
+    "x": 24.0,
+    "y": 1688.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32003",
+    "name": "scissor",
+    "x": 106.0,
+    "y": 1688.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32004",
+    "name": "task-01",
+    "x": 0.0,
+    "y": 1728.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32005",
+    "name": "task-01",
+    "x": 82.0,
+    "y": 1728.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32006",
+    "name": "delete-02",
+    "x": 0.0,
+    "y": 1792.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32007",
+    "name": "delete-02",
+    "x": 82.0,
+    "y": 1792.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32008",
+    "name": "mail-edit-02",
+    "x": 0.0,
+    "y": 1856.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32009",
+    "name": "mail-edit-02",
+    "x": 82.0,
+    "y": 1856.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32010",
+    "name": "text-font",
+    "x": 0.0,
+    "y": 1920.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32011",
+    "name": "text-font",
+    "x": 82.0,
+    "y": 1920.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32012",
+    "name": "user-check-01",
+    "x": 0.0,
+    "y": 1984.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32013",
+    "name": "user-check-01",
+    "x": 82.0,
+    "y": 1984.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32014",
+    "name": "inbox",
+    "x": 0.0,
+    "y": 2048.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32015",
+    "name": "inbox",
+    "x": 82.0,
+    "y": 2048.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32016",
+    "name": "delivery-box-02",
+    "x": 0.0,
+    "y": 2112.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32017",
+    "name": "delivery-box-02",
+    "x": 82.0,
+    "y": 2112.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32018",
+    "name": "inbox-download",
+    "x": 0.0,
+    "y": 2176.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32019",
+    "name": "inbox-download",
+    "x": 82.0,
+    "y": 2176.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32020",
+    "name": "next-week",
+    "x": 0.0,
+    "y": 2240.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32021",
+    "name": "next-week",
+    "x": 82.0,
+    "y": 2240.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32022",
+    "name": "pin-02",
+    "x": 0.0,
+    "y": 2304.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32023",
+    "name": "pin-02",
+    "x": 82.0,
+    "y": 2304.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32024",
+    "name": "redo-03",
+    "x": 0.0,
+    "y": 2368.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32025",
+    "name": "redo-03",
+    "x": 82.0,
+    "y": 2368.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32026",
+    "name": "apple-reminder",
+    "x": 0.0,
+    "y": 2432.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32027",
+    "name": "apple-reminder",
+    "x": 82.0,
+    "y": 2432.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32028",
+    "name": "mail-reply-all-01",
+    "x": 0.0,
+    "y": 2496.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32029",
+    "name": "mail-reply-all-01",
+    "x": 82.0,
+    "y": 2496.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32030",
+    "name": "floppy-disk",
+    "x": 0.0,
+    "y": 2560.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32031",
+    "name": "floppy-disk",
+    "x": 82.0,
+    "y": 2560.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32032",
+    "name": "shield-01",
+    "x": 0.0,
+    "y": 2624.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32033",
+    "name": "shield-01",
+    "x": 82.0,
+    "y": 2624.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32034",
+    "name": "live-streaming-02",
+    "x": 0.0,
+    "y": 2688.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32035",
+    "name": "live-streaming-02",
+    "x": 82.0,
+    "y": 2688.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32036",
+    "name": "calculate",
+    "x": 0.0,
+    "y": 2752.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32037",
+    "name": "calculate",
+    "x": 82.0,
+    "y": 2752.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32038",
+    "name": "grid-02",
+    "x": 0.0,
+    "y": 2816.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32039",
+    "name": "grid-02",
+    "x": 82.0,
+    "y": 2816.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32040",
+    "name": "undo-03",
+    "x": 0.0,
+    "y": 2880.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32041",
+    "name": "undo-03",
+    "x": 82.0,
+    "y": 2880.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32042",
+    "name": "approximately-equal",
+    "x": 0.0,
+    "y": 2944.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32043",
+    "name": "approximately-equal",
+    "x": 82.0,
+    "y": 2944.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32044",
+    "name": "sofa-01",
+    "x": 0.0,
+    "y": 3008.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32045",
+    "name": "sofa-01",
+    "x": 82.0,
+    "y": 3008.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32046",
+    "name": "menu-03",
+    "x": 0.0,
+    "y": 3072.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32047",
+    "name": "menu-03",
+    "x": 82.0,
+    "y": 3072.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32048",
+    "name": "text-indent",
+    "x": 0.0,
+    "y": 3136.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32049",
+    "name": "text-indent",
+    "x": 82.0,
+    "y": 3136.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32050",
+    "name": "text",
+    "x": 0.0,
+    "y": 3200.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32051",
+    "name": "text",
+    "x": 82.0,
+    "y": 3200.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32052",
+    "name": "comment-add-02",
+    "x": 0.0,
+    "y": 3264.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32053",
+    "name": "comment-add-02",
+    "x": 82.0,
+    "y": 3264.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32054",
+    "name": "attachment-01",
+    "x": 0.0,
+    "y": 3328.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32055",
+    "name": "attachment-01",
+    "x": 82.0,
+    "y": 3328.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32056",
+    "name": "dollar-01",
+    "x": 0.0,
+    "y": 3392.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32057",
+    "name": "dollar-01",
+    "x": 82.0,
+    "y": 3392.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32058",
+    "name": "border-horizontal",
+    "x": 0.0,
+    "y": 3456.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32059",
+    "name": "border-horizontal",
+    "x": 82.0,
+    "y": 3456.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32060",
+    "name": "border-none-01",
+    "x": 0.0,
+    "y": 3520.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32061",
+    "name": "border-none-01",
+    "x": 82.0,
+    "y": 3520.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32062",
+    "name": "border-left-02",
+    "x": 0.0,
+    "y": 3584.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32063",
+    "name": "border-left-02",
+    "x": 82.0,
+    "y": 3584.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32064",
+    "name": "border-right-02",
+    "x": 0.0,
+    "y": 3648.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32065",
+    "name": "border-right-02",
+    "x": 82.0,
+    "y": 3648.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32066",
+    "name": "logout-01",
+    "x": 0.0,
+    "y": 3712.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32067",
+    "name": "logout-01",
+    "x": 82.0,
+    "y": 3712.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32068",
+    "name": "filter-mail-circle",
+    "x": 0.0,
+    "y": 3776.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32069",
+    "name": "filter-mail-circle",
+    "x": 82.0,
+    "y": 3776.0,
+    "section": "icon-mapping-2"
+  },
+  {
+    "id": "7592:32135",
+    "name": "border-left-02",
+    "x": 0.0,
+    "y": 0.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32136",
+    "name": "border-left-02",
+    "x": 80.0,
+    "y": 0.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32137",
+    "name": "layout-grid",
+    "x": 0.0,
+    "y": 64.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32138",
+    "name": "layout-grid",
+    "x": 80.0,
+    "y": 64.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32139",
+    "name": "border-vertical",
+    "x": 0.0,
+    "y": 128.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32140",
+    "name": "border-vertical",
+    "x": 80.0,
+    "y": 128.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32141",
+    "name": "chart-bubble-02",
+    "x": 0.0,
+    "y": 192.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32142",
+    "name": "chart-bubble-02",
+    "x": 80.0,
+    "y": 192.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32143",
+    "name": "text-align-center",
+    "x": 0.0,
+    "y": 256.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32144",
+    "name": "text-align-center",
+    "x": 80.0,
+    "y": 256.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32145",
+    "name": "text-align-justify-center",
+    "x": 0.0,
+    "y": 320.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32146",
+    "name": "text-align-justify-center",
+    "x": 80.0,
+    "y": 320.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32147",
+    "name": "text-align-left",
+    "x": 0.0,
+    "y": 384.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32148",
+    "name": "text-align-left",
+    "x": 80.0,
+    "y": 384.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32149",
+    "name": "text-align-right",
+    "x": 0.0,
+    "y": 448.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32150",
+    "name": "text-align-right",
+    "x": 80.0,
+    "y": 448.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32151",
+    "name": "text-bold",
+    "x": 0.0,
+    "y": 512.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32152",
+    "name": "text-bold",
+    "x": 80.0,
+    "y": 512.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32153",
+    "name": "text-clear",
+    "x": 0.0,
+    "y": 576.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32154",
+    "name": "text-clear",
+    "x": 80.0,
+    "y": 576.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32157",
+    "name": "text-indent",
+    "x": 0.0,
+    "y": 704.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32158",
+    "name": "text-indent",
+    "x": 80.0,
+    "y": 704.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32159",
+    "name": "text-italic",
+    "x": 0.0,
+    "y": 768.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32160",
+    "name": "text-italic",
+    "x": 80.0,
+    "y": 768.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32161",
+    "name": "left-to-right-list-bullet",
+    "x": 0.0,
+    "y": 832.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32162",
+    "name": "left-to-right-list-bullet",
+    "x": 80.0,
+    "y": 832.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32163",
+    "name": "right-to-left-list-number",
+    "x": 0.0,
+    "y": 896.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32164",
+    "name": "right-to-left-list-number",
+    "x": 80.0,
+    "y": 896.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32165",
+    "name": "left-to-right-list-number",
+    "x": 0.0,
+    "y": 960.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32166",
+    "name": "left-to-right-list-number",
+    "x": 80.0,
+    "y": 960.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32167",
+    "name": "paint-brush-02",
+    "x": 0.0,
+    "y": 1024.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32168",
+    "name": "paint-brush-02",
+    "x": 80.0,
+    "y": 1024.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32169",
+    "name": "quote-down",
+    "x": 0.0,
+    "y": 1088.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32170",
+    "name": "quote-down",
+    "x": 80.0,
+    "y": 1088.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32171",
+    "name": "text-creation",
+    "x": 0.0,
+    "y": 1152.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32172",
+    "name": "text-creation",
+    "x": 80.0,
+    "y": 1152.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32173",
+    "name": "text-smallcaps",
+    "x": 0.0,
+    "y": 1216.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32174",
+    "name": "text-smallcaps",
+    "x": 80.0,
+    "y": 1216.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32175",
+    "name": "text-strikethrough",
+    "x": 0.0,
+    "y": 1280.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32176",
+    "name": "text-strikethrough",
+    "x": 80.0,
+    "y": 1280.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32177",
+    "name": "text-underline",
+    "x": 0.0,
+    "y": 1344.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32178",
+    "name": "text-underline",
+    "x": 80.0,
+    "y": 1344.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32179",
+    "name": "summation-01",
+    "x": 0.0,
+    "y": 1408.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32180",
+    "name": "summation-01",
+    "x": 80.0,
+    "y": 1408.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32181",
+    "name": "arrow-vertical",
+    "x": 0.0,
+    "y": 1472.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32182",
+    "name": "arrow-vertical",
+    "x": 80.0,
+    "y": 1472.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32183",
+    "name": "flashlight",
+    "x": 0.0,
+    "y": 1536.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32184",
+    "name": "flashlight",
+    "x": 80.0,
+    "y": 1536.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32185",
+    "name": "solid-line-01",
+    "x": 0.0,
+    "y": 1600.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32186",
+    "name": "solid-line-01",
+    "x": 80.0,
+    "y": 1600.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32187",
+    "name": "analytics-01",
+    "x": 0.0,
+    "y": 1664.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32188",
+    "name": "analytics-01",
+    "x": 80.0,
+    "y": 1664.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32189",
+    "name": "file-empty-01",
+    "x": 0.0,
+    "y": 1728.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32190",
+    "name": "file-empty-01",
+    "x": 80.0,
+    "y": 1728.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32191",
+    "name": "smile",
+    "x": 0.0,
+    "y": 1792.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32192",
+    "name": "smile",
+    "x": 80.0,
+    "y": 1792.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32193",
+    "name": "image-03",
+    "x": 0.0,
+    "y": 1856.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32194",
+    "name": "image-03",
+    "x": 80.0,
+    "y": 1856.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32195",
+    "name": "pen-01",
+    "x": 0.0,
+    "y": 1920.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32196",
+    "name": "pen-01",
+    "x": 80.0,
+    "y": 1920.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32197",
+    "name": "dollar-circle",
+    "x": 0.0,
+    "y": 1984.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32198",
+    "name": "dollar-circle",
+    "x": 80.0,
+    "y": 1984.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32199",
+    "name": "money-not-found-02",
+    "x": 0.0,
+    "y": 2048.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32200",
+    "name": "money-not-found-02",
+    "x": 80.0,
+    "y": 2048.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32201",
+    "name": "pie-chart-03",
+    "x": 0.0,
+    "y": 2112.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32202",
+    "name": "pie-chart-03",
+    "x": 80.0,
+    "y": 2112.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32203",
+    "name": "note-add",
+    "x": 0.0,
+    "y": 2176.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32204",
+    "name": "note-add",
+    "x": 80.0,
+    "y": 2176.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32205",
+    "name": "chart-bubble-02",
+    "x": 0.0,
+    "y": 2240.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32206",
+    "name": "chart-bubble-02",
+    "x": 80.0,
+    "y": 2240.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32207",
+    "name": "chart-03",
+    "x": 0.0,
+    "y": 2304.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32208",
+    "name": "chart-03",
+    "x": 80.0,
+    "y": 2304.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32209",
+    "name": "text-strikethrough",
+    "x": 0.0,
+    "y": 2368.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32210",
+    "name": "text-strikethrough",
+    "x": 80.0,
+    "y": 2368.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32211",
+    "name": "square-01",
+    "x": 0.0,
+    "y": 2432.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32212",
+    "name": "square-01",
+    "x": 80.0,
+    "y": 2432.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32213",
+    "name": "text-smallcaps",
+    "x": 0.0,
+    "y": 2496.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32214",
+    "name": "text-smallcaps",
+    "x": 80.0,
+    "y": 2496.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32215",
+    "name": "text",
+    "x": 0.0,
+    "y": 2560.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32216",
+    "name": "text",
+    "x": 80.0,
+    "y": 2560.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32217",
+    "name": "text-wrap",
+    "x": 0.0,
+    "y": 2624.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32218",
+    "name": "text-wrap",
+    "x": 80.0,
+    "y": 2624.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32219",
+    "name": "user-full-view",
+    "x": 0.0,
+    "y": 2688.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32220",
+    "name": "user-full-view",
+    "x": 80.0,
+    "y": 2688.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32221",
+    "name": "disability-01",
+    "x": 0.0,
+    "y": 2752.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32222",
+    "name": "disability-01",
+    "x": 80.0,
+    "y": 2752.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32223",
+    "name": "disability-02",
+    "x": 0.0,
+    "y": 2816.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32224",
+    "name": "disability-02",
+    "x": 80.0,
+    "y": 2816.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32225",
+    "name": "user-circle",
+    "x": 0.0,
+    "y": 2880.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32226",
+    "name": "user-circle",
+    "x": 80.0,
+    "y": 2880.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32227",
+    "name": "shopping-cart-add-01",
+    "x": 0.0,
+    "y": 2944.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32228",
+    "name": "shopping-cart-add-01",
+    "x": 80.0,
+    "y": 2944.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32229",
+    "name": "add-circle",
+    "x": 0.0,
+    "y": 3008.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32230",
+    "name": "add-circle",
+    "x": 80.0,
+    "y": 3008.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32231",
+    "name": "shield-user",
+    "x": 0.0,
+    "y": 3072.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32232",
+    "name": "shield-user",
+    "x": 80.0,
+    "y": 3072.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32233",
+    "name": "inbox",
+    "x": 0.0,
+    "y": 3136.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32234",
+    "name": "inbox",
+    "x": 80.0,
+    "y": 3136.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32235",
+    "name": "analytics-01",
+    "x": 0.0,
+    "y": 3200.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32236",
+    "name": "analytics-01",
+    "x": 80.0,
+    "y": 3200.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32237",
+    "name": "anchor",
+    "x": 0.0,
+    "y": 3264.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32238",
+    "name": "anchor",
+    "x": 80.0,
+    "y": 3264.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32239",
+    "name": "api",
+    "x": 0.0,
+    "y": 3328.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32240",
+    "name": "api",
+    "x": 80.0,
+    "y": 3328.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32241",
+    "name": "circle-arrow-up-02",
+    "x": 0.0,
+    "y": 3392.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32242",
+    "name": "circle-arrow-up-02",
+    "x": 80.0,
+    "y": 3392.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32243",
+    "name": "circle-arrow-down-02",
+    "x": 0.0,
+    "y": 3456.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32244",
+    "name": "circle-arrow-down-02",
+    "x": 80.0,
+    "y": 3456.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32245",
+    "name": "shutterstock",
+    "x": 0.0,
+    "y": 3520.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32246",
+    "name": "shutterstock",
+    "x": 80.0,
+    "y": 3520.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32247",
+    "name": "chart-01",
+    "x": 0.0,
+    "y": 3584.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32248",
+    "name": "chart-01",
+    "x": 80.0,
+    "y": 3584.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32249",
+    "name": "task-01",
+    "x": 0.0,
+    "y": 3648.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32250",
+    "name": "task-01",
+    "x": 80.0,
+    "y": 3648.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32251",
+    "name": "id",
+    "x": 0.0,
+    "y": 3712.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32252",
+    "name": "id",
+    "x": 80.0,
+    "y": 3712.0,
+    "section": "icon-mapping-3"
+  },
+  {
+    "id": "7592:32331",
+    "name": "task-remove-01",
+    "x": 1.049076672643423e-06,
+    "y": 0.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32332",
+    "name": "task-remove-01",
+    "x": 88.0,
+    "y": 0.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32333",
+    "name": "task-done-01",
+    "x": 1.049076672643423e-06,
+    "y": 64.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32334",
+    "name": "task-done-01",
+    "x": 88.0,
+    "y": 64.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32335",
+    "name": "reload",
+    "x": 1.049076672643423e-06,
+    "y": 128.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32336",
+    "name": "reload",
+    "x": 88.0,
+    "y": 128.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32337",
+    "name": "cloud-upload",
+    "x": 1.049076672643423e-06,
+    "y": 192.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32338",
+    "name": "cloud-upload",
+    "x": 88.0,
+    "y": 192.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32339",
+    "name": "layout-03",
+    "x": 1.049076672643423e-06,
+    "y": 256.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32340",
+    "name": "layout-03",
+    "x": 88.0,
+    "y": 256.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32341",
+    "name": "bookmark-03",
+    "x": 1.049076672643423e-06,
+    "y": 320.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32342",
+    "name": "bookmark-03",
+    "x": 88.0,
+    "y": 320.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32343",
+    "name": "all-bookmark",
+    "x": 1.049076672643423e-06,
+    "y": 384.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32344",
+    "name": "all-bookmark",
+    "x": 88.0,
+    "y": 384.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32345",
+    "name": "ticket-01",
+    "x": 1.049076672643423e-06,
+    "y": 448.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32346",
+    "name": "ticket-01",
+    "x": 88.0,
+    "y": 448.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32347",
+    "name": "bug-02",
+    "x": 1.049076672643423e-06,
+    "y": 512.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32348",
+    "name": "bug-02",
+    "x": 88.0,
+    "y": 512.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32349",
+    "name": "wrench-01",
+    "x": 1.049076672643423e-06,
+    "y": 576.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32350",
+    "name": "wrench-01",
+    "x": 88.0,
+    "y": 576.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32351",
+    "name": "configuration-01",
+    "x": 1.049076672643423e-06,
+    "y": 640.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32352",
+    "name": "configuration-01",
+    "x": 88.0,
+    "y": 640.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32353",
+    "name": "calendar-04",
+    "x": 1.049076672643423e-06,
+    "y": 704.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32354",
+    "name": "calendar-04",
+    "x": 88.0,
+    "y": 704.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32355",
+    "name": "carousel-vertical",
+    "x": 1.049076672643423e-06,
+    "y": 768.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32356",
+    "name": "carousel-vertical",
+    "x": 88.0,
+    "y": 768.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32357",
+    "name": "image-add-02",
+    "x": 1.049076672643423e-06,
+    "y": 832.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32358",
+    "name": "image-add-02",
+    "x": 88.0,
+    "y": 832.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32359",
+    "name": "gift-card-02",
+    "x": 1.049076672643423e-06,
+    "y": 896.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32360",
+    "name": "gift-card-02",
+    "x": 88.0,
+    "y": 896.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32361",
+    "name": "triangle",
+    "x": 1.049076672643423e-06,
+    "y": 960.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32362",
+    "name": "triangle",
+    "x": 88.0,
+    "y": 960.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32363",
+    "name": "book-open-02",
+    "x": 1.049076672643423e-06,
+    "y": 1024.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32364",
+    "name": "book-open-02",
+    "x": 88.0,
+    "y": 1024.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32365",
+    "name": "notification-02",
+    "x": 1.049076672643423e-06,
+    "y": 1088.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32366",
+    "name": "notification-02",
+    "x": 88.0,
+    "y": 1088.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32367",
+    "name": "arrow-shrink-02",
+    "x": 1.049076672643423e-06,
+    "y": 1152.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32368",
+    "name": "arrow-shrink-02",
+    "x": 88.0,
+    "y": 1152.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32369",
+    "name": "source-code",
+    "x": 1.049076672643423e-06,
+    "y": 1216.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32370",
+    "name": "source-code",
+    "x": 88.0,
+    "y": 1216.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32371",
+    "name": "message-multiple-01",
+    "x": 1.049076672643423e-06,
+    "y": 1280.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32372",
+    "name": "message-multiple-01",
+    "x": 88.0,
+    "y": 1280.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32373",
+    "name": "traffic-jam-01",
+    "x": 1.049076672643423e-06,
+    "y": 1344.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32374",
+    "name": "traffic-jam-01",
+    "x": 88.0,
+    "y": 1344.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32375",
+    "name": "arrow-left-right",
+    "x": 1.049076672643423e-06,
+    "y": 1408.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32376",
+    "name": "arrow-left-right",
+    "x": 88.0,
+    "y": 1408.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32377",
+    "name": "arrow-shrink",
+    "x": 1.049076672643423e-06,
+    "y": 1472.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32378",
+    "name": "arrow-shrink",
+    "x": 88.0,
+    "y": 1472.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32379",
+    "name": "wifi-circle",
+    "x": 24.000001907348633,
+    "y": 1536.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32380",
+    "name": "wifi-circle",
+    "x": 112.0,
+    "y": 1536.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32381",
+    "name": "contact-book",
+    "x": 1.049076672643423e-06,
+    "y": 1600.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32382",
+    "name": "contact-book",
+    "x": 88.0,
+    "y": 1600.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32383",
+    "name": "bubble-chat-question",
+    "x": 1.049076672643423e-06,
+    "y": 1664.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32384",
+    "name": "bubble-chat-question",
+    "x": 88.0,
+    "y": 1664.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32385",
+    "name": "copyright",
+    "x": 1.049076672643423e-06,
+    "y": 1728.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32386",
+    "name": "copyright",
+    "x": 88.0,
+    "y": 1728.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32387",
+    "name": "cancel-circle",
+    "x": 1.049076672643423e-06,
+    "y": 1792.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32388",
+    "name": "cancel-circle",
+    "x": 88.0,
+    "y": 1792.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32389",
+    "name": "dashboard-square-02",
+    "x": 1.049076672643423e-06,
+    "y": 1856.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32390",
+    "name": "dashboard-square-02",
+    "x": 88.0,
+    "y": 1856.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32391",
+    "name": "delete-04",
+    "x": 1.049076672643423e-06,
+    "y": 1920.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32392",
+    "name": "delete-04",
+    "x": 88.0,
+    "y": 1920.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32393",
+    "name": "delete-01",
+    "x": 1.049076672643423e-06,
+    "y": 1984.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32394",
+    "name": "delete-01",
+    "x": 88.0,
+    "y": 1984.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32395",
+    "name": "cancel-square",
+    "x": 1.049076672643423e-06,
+    "y": 2048.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32396",
+    "name": "cancel-square",
+    "x": 88.0,
+    "y": 2048.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32397",
+    "name": "server-stack-02",
+    "x": 1.049076672643423e-06,
+    "y": 2112.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32398",
+    "name": "server-stack-02",
+    "x": 88.0,
+    "y": 2112.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32399",
+    "name": "check-unread-04",
+    "x": 1.049076672643423e-06,
+    "y": 2176.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32400",
+    "name": "check-unread-04",
+    "x": 88.0,
+    "y": 2176.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32401",
+    "name": "tick-double-02",
+    "x": 1.049076672643423e-06,
+    "y": 2240.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32402",
+    "name": "tick-double-02",
+    "x": 88.0,
+    "y": 2240.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32403",
+    "name": "tick-02",
+    "x": 1.049076672643423e-06,
+    "y": 2304.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32404",
+    "name": "tick-02",
+    "x": 88.0,
+    "y": 2304.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32405",
+    "name": "drag-drop-vertical",
+    "x": 1.049076672643423e-06,
+    "y": 2368.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32406",
+    "name": "drag-drop-vertical",
+    "x": 88.0,
+    "y": 2368.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32407",
+    "name": "eco-power",
+    "x": 1.049076672643423e-06,
+    "y": 2432.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32408",
+    "name": "eco-power",
+    "x": 88.0,
+    "y": 2432.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32409",
+    "name": "edit-off",
+    "x": 1.049076672643423e-06,
+    "y": 2496.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32410",
+    "name": "edit-off",
+    "x": 88.0,
+    "y": 2496.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32411",
+    "name": "euro",
+    "x": 1.049076672643423e-06,
+    "y": 2560.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32412",
+    "name": "euro",
+    "x": 88.0,
+    "y": 2560.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32413",
+    "name": "calendar-05",
+    "x": 1.049076672643423e-06,
+    "y": 2624.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32414",
+    "name": "calendar-05",
+    "x": 88.0,
+    "y": 2624.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32415",
+    "name": "seat-selector",
+    "x": 1.049076672643423e-06,
+    "y": 2688.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32416",
+    "name": "seat-selector",
+    "x": 88.0,
+    "y": 2688.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32417",
+    "name": "paragraph-spacing",
+    "x": 1.049076672643423e-06,
+    "y": 2752.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32418",
+    "name": "paragraph-spacing",
+    "x": 88.0,
+    "y": 2752.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32419",
+    "name": "puzzle",
+    "x": 1.049076672643423e-06,
+    "y": 2816.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32420",
+    "name": "puzzle",
+    "x": 88.0,
+    "y": 2816.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32421",
+    "name": "mute",
+    "x": 1.049076672643423e-06,
+    "y": 2880.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32422",
+    "name": "mute",
+    "x": 88.0,
+    "y": 2880.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32423",
+    "name": "text-check",
+    "x": 1.049076672643423e-06,
+    "y": 2944.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32424",
+    "name": "text-check",
+    "x": 88.0,
+    "y": 2944.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32425",
+    "name": "thumbs-up-down",
+    "x": 1.049076672643423e-06,
+    "y": 3008.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32426",
+    "name": "thumbs-up-down",
+    "x": 88.0,
+    "y": 3008.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32427",
+    "name": "file-attachment",
+    "x": 1.049076672643423e-06,
+    "y": 3072.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32428",
+    "name": "file-attachment",
+    "x": 88.0,
+    "y": 3072.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32429",
+    "name": "filter",
+    "x": 1.049076672643423e-06,
+    "y": 3136.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32430",
+    "name": "filter",
+    "x": 88.0,
+    "y": 3136.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32431",
+    "name": "file-search",
+    "x": 1.049076672643423e-06,
+    "y": 3200.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32432",
+    "name": "file-search",
+    "x": 88.0,
+    "y": 3200.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32433",
+    "name": "search-replace",
+    "x": 1.049076672643423e-06,
+    "y": 3264.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32434",
+    "name": "search-replace",
+    "x": 88.0,
+    "y": 3264.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32435",
+    "name": "full-screen",
+    "x": 1.049076672643423e-06,
+    "y": 3328.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32436",
+    "name": "full-screen",
+    "x": 88.0,
+    "y": 3328.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32437",
+    "name": "pathfinder-minus-front",
+    "x": 1.049076672643423e-06,
+    "y": 3392.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32438",
+    "name": "pathfinder-minus-front",
+    "x": 88.0,
+    "y": 3392.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32439",
+    "name": "pathfinder-minus-back",
+    "x": 1.049076672643423e-06,
+    "y": 3456.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32440",
+    "name": "pathfinder-minus-back",
+    "x": 88.0,
+    "y": 3456.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32441",
+    "name": "legal-02",
+    "x": 1.049076672643423e-06,
+    "y": 3520.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32442",
+    "name": "legal-02",
+    "x": 88.0,
+    "y": 3520.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32443",
+    "name": "download-04",
+    "x": 1.049076672643423e-06,
+    "y": 3584.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32444",
+    "name": "download-04",
+    "x": 88.0,
+    "y": 3584.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32445",
+    "name": "gif-01",
+    "x": 1.049076672643423e-06,
+    "y": 3648.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32446",
+    "name": "gif-01",
+    "x": 88.0,
+    "y": 3648.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32447",
+    "name": "check-list",
+    "x": 1.049076672643423e-06,
+    "y": 3712.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32448",
+    "name": "check-list",
+    "x": 88.0,
+    "y": 3712.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32449",
+    "name": "more",
+    "x": 1.049076672643423e-06,
+    "y": 3776.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32450",
+    "name": "more",
+    "x": 88.0,
+    "y": 3776.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32451",
+    "name": "help-circle",
+    "x": 1.049076672643423e-06,
+    "y": 3840.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32452",
+    "name": "help-circle",
+    "x": 88.0,
+    "y": 3840.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32453",
+    "name": "cursor-rectangle-selection-01",
+    "x": 1.049076672643423e-06,
+    "y": 3904.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32454",
+    "name": "cursor-rectangle-selection-01",
+    "x": 88.0,
+    "y": 3904.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32455",
+    "name": "time-quarter-pass",
+    "x": 1.049076672643423e-06,
+    "y": 3968.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32456",
+    "name": "time-quarter-pass",
+    "x": 88.0,
+    "y": 3968.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32457",
+    "name": "internet",
+    "x": 1.049076672643423e-06,
+    "y": 4032.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32458",
+    "name": "internet",
+    "x": 88.0,
+    "y": 4032.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32459",
+    "name": "laptop-phone-sync",
+    "x": 1.049076672643423e-06,
+    "y": 4096.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32460",
+    "name": "laptop-phone-sync",
+    "x": 88.0,
+    "y": 4096.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32461",
+    "name": "login-square-02",
+    "x": 1.049076672643423e-06,
+    "y": 4160.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32462",
+    "name": "login-square-02",
+    "x": 88.0,
+    "y": 4160.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32463",
+    "name": "document-code",
+    "x": 1.049076672643423e-06,
+    "y": 4224.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32464",
+    "name": "document-code",
+    "x": 88.0,
+    "y": 4224.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32465",
+    "name": "label",
+    "x": 1.049076672643423e-06,
+    "y": 4288.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32466",
+    "name": "label",
+    "x": 88.0,
+    "y": 4288.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32467",
+    "name": "label-important",
+    "x": 1.049076672643423e-06,
+    "y": 4352.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32468",
+    "name": "label-important",
+    "x": 88.0,
+    "y": 4352.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32469",
+    "name": "language-skill",
+    "x": 1.049076672643423e-06,
+    "y": 4416.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32470",
+    "name": "language-skill",
+    "x": 88.0,
+    "y": 4416.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32471",
+    "name": "bulb",
+    "x": 1.049076672643423e-06,
+    "y": 4480.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32472",
+    "name": "bulb",
+    "x": 88.0,
+    "y": 4480.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32473",
+    "name": "edge-style",
+    "x": 1.049076672643423e-06,
+    "y": 4544.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32474",
+    "name": "edge-style",
+    "x": 88.0,
+    "y": 4544.0,
+    "section": "icon-mapping-4"
+  },
+  {
+    "id": "7592:32536",
+    "name": "list-view",
+    "x": 0.0,
+    "y": 0.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32537",
+    "name": "list-view",
+    "x": 88.0,
+    "y": 0.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32538",
+    "name": "circle-lock-check-02",
+    "x": 0.0,
+    "y": 64.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32539",
+    "name": "circle-lock-check-02",
+    "x": 88.0,
+    "y": 64.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32540",
+    "name": "circle-unlock-01",
+    "x": 0.0,
+    "y": 128.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32541",
+    "name": "circle-unlock-01",
+    "x": 88.0,
+    "y": 128.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32542",
+    "name": "login-02",
+    "x": 0.0,
+    "y": 192.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32543",
+    "name": "login-02",
+    "x": 88.0,
+    "y": 192.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32544",
+    "name": "logout-02",
+    "x": 0.0,
+    "y": 256.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32545",
+    "name": "logout-02",
+    "x": 88.0,
+    "y": 256.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32546",
+    "name": "loyalty-card",
+    "x": 0.0,
+    "y": 320.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32547",
+    "name": "loyalty-card",
+    "x": 88.0,
+    "y": 320.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32548",
+    "name": "inbox-unread",
+    "x": 0.0,
+    "y": 384.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32549",
+    "name": "inbox-unread",
+    "x": 88.0,
+    "y": 384.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32550",
+    "name": "hierarchy-square-05",
+    "x": 0.0,
+    "y": 448.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32551",
+    "name": "hierarchy-square-05",
+    "x": 88.0,
+    "y": 448.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32552",
+    "name": "circle-arrow-move-up-right",
+    "x": 0.0,
+    "y": 512.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32553",
+    "name": "circle-arrow-move-up-right",
+    "x": 88.0,
+    "y": 512.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32554",
+    "name": "note-add",
+    "x": 0.0,
+    "y": 576.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32555",
+    "name": "note-add",
+    "x": 88.0,
+    "y": 576.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32556",
+    "name": "forward-01",
+    "x": 0.0,
+    "y": 640.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32557",
+    "name": "forward-01",
+    "x": 88.0,
+    "y": 640.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32558",
+    "name": "energy-ellipse",
+    "x": 0.0,
+    "y": 704.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32559",
+    "name": "energy-ellipse",
+    "x": 88.0,
+    "y": 704.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32560",
+    "name": "power-socket-01",
+    "x": 0.0,
+    "y": 768.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32561",
+    "name": "power-socket-01",
+    "x": 88.0,
+    "y": 768.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32562",
+    "name": "file-view",
+    "x": 0.0,
+    "y": 832.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32563",
+    "name": "file-view",
+    "x": 88.0,
+    "y": 832.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32564",
+    "name": "hold-03",
+    "x": 0.0,
+    "y": 896.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32565",
+    "name": "hold-03",
+    "x": 88.0,
+    "y": 896.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32566",
+    "name": "more-horizontal-circle-02",
+    "x": 0.0,
+    "y": 960.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32567",
+    "name": "more-horizontal-circle-02",
+    "x": 88.0,
+    "y": 960.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32568",
+    "name": "estimate-02",
+    "x": 0.0,
+    "y": 1024.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32569",
+    "name": "estimate-02",
+    "x": 88.0,
+    "y": 1024.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32570",
+    "name": "camera-microphone-02",
+    "x": 0.0,
+    "y": 1088.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32571",
+    "name": "camera-microphone-02",
+    "x": 88.0,
+    "y": 1088.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32572",
+    "name": "contact",
+    "x": 0.0,
+    "y": 1152.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32573",
+    "name": "contact",
+    "x": 88.0,
+    "y": 1152.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32574",
+    "name": "information-circle",
+    "x": 0.0,
+    "y": 1216.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32575",
+    "name": "information-circle",
+    "x": 88.0,
+    "y": 1216.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32576",
+    "name": "album-02",
+    "x": 0.0,
+    "y": 1280.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32577",
+    "name": "album-02",
+    "x": 88.0,
+    "y": 1280.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32578",
+    "name": "wifi-error-02",
+    "x": 0.0,
+    "y": 1344.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32579",
+    "name": "wifi-error-02",
+    "x": 88.0,
+    "y": 1344.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32580",
+    "name": "picture-in-picture-on",
+    "x": 0.0,
+    "y": 1408.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32581",
+    "name": "picture-in-picture-on",
+    "x": 88.0,
+    "y": 1408.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32582",
+    "name": "file-search",
+    "x": 0.0,
+    "y": 1472.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32583",
+    "name": "file-search",
+    "x": 88.0,
+    "y": 1472.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32584",
+    "name": "file-download",
+    "x": 0.0,
+    "y": 1536.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32585",
+    "name": "file-download",
+    "x": 88.0,
+    "y": 1536.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32586",
+    "name": "shut-down",
+    "x": 0.0,
+    "y": 1600.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32587",
+    "name": "shut-down",
+    "x": 88.0,
+    "y": 1600.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32588",
+    "name": "file-view",
+    "x": 0.0,
+    "y": 1664.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32589",
+    "name": "file-view",
+    "x": 88.0,
+    "y": 1664.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32590",
+    "name": "printer",
+    "x": 0.0,
+    "y": 1728.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32591",
+    "name": "printer",
+    "x": 88.0,
+    "y": 1728.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32592",
+    "name": "security-warning",
+    "x": 0.0,
+    "y": 1792.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32593",
+    "name": "security-warning",
+    "x": 88.0,
+    "y": 1792.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32594",
+    "name": "calendar-add-01",
+    "x": 0.0,
+    "y": 1856.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32595",
+    "name": "calendar-add-01",
+    "x": 88.0,
+    "y": 1856.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32596",
+    "name": "share-knowledge",
+    "x": 0.0,
+    "y": 1920.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32597",
+    "name": "share-knowledge",
+    "x": 88.0,
+    "y": 1920.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32598",
+    "name": "shopping-cart-remove-02",
+    "x": 0.0,
+    "y": 1984.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32599",
+    "name": "shopping-cart-remove-02",
+    "x": 88.0,
+    "y": 1984.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32600",
+    "name": "delete-throw",
+    "x": 0.0,
+    "y": 2048.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32601",
+    "name": "delete-throw",
+    "x": 88.0,
+    "y": 2048.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32602",
+    "name": "reload",
+    "x": 0.0,
+    "y": 2112.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32603",
+    "name": "reload",
+    "x": 88.0,
+    "y": 2112.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32604",
+    "name": "location-06",
+    "x": 0.0,
+    "y": 2176.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32605",
+    "name": "location-06",
+    "x": 88.0,
+    "y": 2176.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32606",
+    "name": "left-to-right-list-star",
+    "x": 0.0,
+    "y": 2240.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32607",
+    "name": "left-to-right-list-star",
+    "x": 88.0,
+    "y": 2240.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32608",
+    "name": "undo",
+    "x": 0.0,
+    "y": 2304.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32609",
+    "name": "undo",
+    "x": 88.0,
+    "y": 2304.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32610",
+    "name": "bluetooth",
+    "x": 0.0,
+    "y": 2368.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32611",
+    "name": "bluetooth",
+    "x": 88.0,
+    "y": 2368.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32612",
+    "name": "chevron-double-close",
+    "x": 0.0,
+    "y": 2432.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32613",
+    "name": "chevron-double-close",
+    "x": 88.0,
+    "y": 2432.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32614",
+    "name": "internet-antenna-01",
+    "x": 0.0,
+    "y": 2496.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32615",
+    "name": "internet-antenna-01",
+    "x": 88.0,
+    "y": 2496.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32616",
+    "name": "usb",
+    "x": 0.0,
+    "y": 2560.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32617",
+    "name": "usb",
+    "x": 88.0,
+    "y": 2560.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32618",
+    "name": "shut-down",
+    "x": 0.0,
+    "y": 2624.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32619",
+    "name": "shut-down",
+    "x": 88.0,
+    "y": 2624.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32620",
+    "name": "remote-control",
+    "x": 0.0,
+    "y": 2688.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32621",
+    "name": "remote-control",
+    "x": 88.0,
+    "y": 2688.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32622",
+    "name": "mic-01",
+    "x": 0.0,
+    "y": 2752.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32623",
+    "name": "mic-01",
+    "x": 88.0,
+    "y": 2752.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32624",
+    "name": "shopping-basket-01",
+    "x": 0.0,
+    "y": 2816.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32625",
+    "name": "shopping-basket-01",
+    "x": 88.0,
+    "y": 2816.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32626",
+    "name": "shopping-basket-03",
+    "x": 0.0,
+    "y": 2880.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32627",
+    "name": "shopping-basket-03",
+    "x": 88.0,
+    "y": 2880.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32628",
+    "name": "ai-generative",
+    "x": 0.0,
+    "y": 2944.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32629",
+    "name": "ai-generative",
+    "x": 88.0,
+    "y": 2944.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32630",
+    "name": "bubble-chat",
+    "x": 0.0,
+    "y": 3008.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32631",
+    "name": "bubble-chat",
+    "x": 88.0,
+    "y": 3008.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32632",
+    "name": "message-blocked",
+    "x": 0.0,
+    "y": 3072.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32633",
+    "name": "message-blocked",
+    "x": 88.0,
+    "y": 3072.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32634",
+    "name": "star-circle",
+    "x": 0.0,
+    "y": 3136.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32635",
+    "name": "star-circle",
+    "x": 88.0,
+    "y": 3136.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32636",
+    "name": "sticky-note-03",
+    "x": 0.0,
+    "y": 3200.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32637",
+    "name": "sticky-note-03",
+    "x": 88.0,
+    "y": 3200.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32638",
+    "name": "store-04",
+    "x": 0.0,
+    "y": 3264.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32639",
+    "name": "store-04",
+    "x": 88.0,
+    "y": 3264.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32640",
+    "name": "arrow-left-right",
+    "x": 0.0,
+    "y": 3328.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32641",
+    "name": "arrow-left-right",
+    "x": 88.0,
+    "y": 3328.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32642",
+    "name": "circle-arrow-left-right",
+    "x": 0.0,
+    "y": 3392.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32643",
+    "name": "circle-arrow-left-right",
+    "x": 88.0,
+    "y": 3392.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32644",
+    "name": "circle-arrow-up-down",
+    "x": 0.0,
+    "y": 3456.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32645",
+    "name": "circle-arrow-up-down",
+    "x": 88.0,
+    "y": 3456.0,
+    "section": "icon-mapping-5"
+  },
+  {
+    "id": "7592:32702",
+    "name": "swipe-up-07",
+    "x": 0.0,
+    "y": 0.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32703",
+    "name": "swipe-up-07",
+    "x": 71.0,
+    "y": 0.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32704",
+    "name": "download-03",
+    "x": 0.0,
+    "y": 64.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32705",
+    "name": "download-03",
+    "x": 71.0,
+    "y": 64.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32706",
+    "name": "sidebar-top",
+    "x": 0.0,
+    "y": 128.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32707",
+    "name": "sidebar-top",
+    "x": 71.0,
+    "y": 128.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32708",
+    "name": "calculator-01",
+    "x": 0.0,
+    "y": 192.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32709",
+    "name": "calculator-01",
+    "x": 71.0,
+    "y": 192.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32710",
+    "name": "film-02",
+    "x": 0.0,
+    "y": 256.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32711",
+    "name": "film-02",
+    "x": 71.0,
+    "y": 256.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32712",
+    "name": "thumbs-up-down",
+    "x": 0.0,
+    "y": 320.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32713",
+    "name": "thumbs-up-down",
+    "x": 71.0,
+    "y": 320.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32714",
+    "name": "coins-02",
+    "x": 0.0,
+    "y": 384.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32715",
+    "name": "coins-02",
+    "x": 71.0,
+    "y": 384.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32716",
+    "name": "tap-04",
+    "x": 0.0,
+    "y": 448.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32717",
+    "name": "tap-04",
+    "x": 71.0,
+    "y": 448.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32718",
+    "name": "flag-02",
+    "x": 0.0,
+    "y": 512.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32719",
+    "name": "flag-02",
+    "x": 71.0,
+    "y": 512.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32720",
+    "name": "radar-03",
+    "x": 0.0,
+    "y": 576.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32721",
+    "name": "radar-03",
+    "x": 71.0,
+    "y": 576.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32722",
+    "name": "translation",
+    "x": 0.0,
+    "y": 640.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32723",
+    "name": "translation",
+    "x": 71.0,
+    "y": 640.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32724",
+    "name": "trade-down",
+    "x": 0.0,
+    "y": 704.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32725",
+    "name": "trade-down",
+    "x": 71.0,
+    "y": 704.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32726",
+    "name": "carousel-horizontal-02",
+    "x": 0.0,
+    "y": 768.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32727",
+    "name": "carousel-horizontal-02",
+    "x": 71.0,
+    "y": 768.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32728",
+    "name": "layout-3-column",
+    "x": 0.0,
+    "y": 832.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32729",
+    "name": "layout-3-column",
+    "x": 71.0,
+    "y": 832.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32730",
+    "name": "menu-07",
+    "x": 0.0,
+    "y": 896.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32731",
+    "name": "menu-07",
+    "x": 71.0,
+    "y": 896.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32732",
+    "name": "3-d-view",
+    "x": 0.0,
+    "y": 960.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32733",
+    "name": "3-d-view",
+    "x": 71.0,
+    "y": 960.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32734",
+    "name": "list-view",
+    "x": 0.0,
+    "y": 1024.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32735",
+    "name": "list-view",
+    "x": 71.0,
+    "y": 1024.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32736",
+    "name": "sidebar-right",
+    "x": 0.0,
+    "y": 1088.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32737",
+    "name": "sidebar-right",
+    "x": 71.0,
+    "y": 1088.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32738",
+    "name": "view-agenda",
+    "x": 0.0,
+    "y": 1152.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32739",
+    "name": "view-agenda",
+    "x": 71.0,
+    "y": 1152.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32740",
+    "name": "work",
+    "x": 0.0,
+    "y": 1216.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32741",
+    "name": "work",
+    "x": 71.0,
+    "y": 1216.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32742",
+    "name": "search-minus",
+    "x": 0.0,
+    "y": 1280.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32743",
+    "name": "search-minus",
+    "x": 71.0,
+    "y": 1280.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32744",
+    "name": "search-add",
+    "x": 0.0,
+    "y": 1344.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32745",
+    "name": "search-add",
+    "x": 71.0,
+    "y": 1344.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32746",
+    "name": "search-remove",
+    "x": 0.0,
+    "y": 1408.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32747",
+    "name": "search-remove",
+    "x": 71.0,
+    "y": 1408.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32748",
+    "name": "notification-02",
+    "x": 0.0,
+    "y": 1472.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32749",
+    "name": "notification-02",
+    "x": 71.0,
+    "y": 1472.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32750",
+    "name": "pin-02",
+    "x": 0.0,
+    "y": 1536.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32751",
+    "name": "pin-02",
+    "x": 71.0,
+    "y": 1536.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "8166:29751",
+    "name": "mds_ic_huge_expand",
+    "x": 0.0,
+    "y": 1600.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "8166:29755",
+    "name": "mds_ic_huge_expand",
+    "x": 71.0,
+    "y": 1600.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32754",
+    "name": "arrow-shrink-02",
+    "x": 0.0,
+    "y": 1664.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32755",
+    "name": "arrow-shrink-02",
+    "x": 71.0,
+    "y": 1664.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32756",
+    "name": "camera-01",
+    "x": 0.0,
+    "y": 1728.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32757",
+    "name": "camera-01",
+    "x": 71.0,
+    "y": 1728.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32758",
+    "name": "video-01",
+    "x": 0.0,
+    "y": 1792.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32759",
+    "name": "video-01",
+    "x": 71.0,
+    "y": 1792.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32760",
+    "name": "printer",
+    "x": 0.0,
+    "y": 1856.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32761",
+    "name": "printer",
+    "x": 71.0,
+    "y": 1856.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32762",
+    "name": "pause-circle",
+    "x": 0.0,
+    "y": 1920.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32763",
+    "name": "pause-circle",
+    "x": 71.0,
+    "y": 1920.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32764",
+    "name": "play-circle",
+    "x": 0.0,
+    "y": 1984.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32765",
+    "name": "play-circle",
+    "x": 71.0,
+    "y": 1984.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32766",
+    "name": "image-02",
+    "x": 0.0,
+    "y": 2048.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32767",
+    "name": "image-02",
+    "x": 71.0,
+    "y": 2048.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32768",
+    "name": "pdf-02",
+    "x": 0.0,
+    "y": 2112.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32769",
+    "name": "pdf-02",
+    "x": 71.0,
+    "y": 2112.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32770",
+    "name": "google-doc",
+    "x": 0.0,
+    "y": 2176.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32771",
+    "name": "google-doc",
+    "x": 71.0,
+    "y": 2176.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32772",
+    "name": "volume-off",
+    "x": 0.0,
+    "y": 2240.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32773",
+    "name": "volume-off",
+    "x": 71.0,
+    "y": 2240.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32774",
+    "name": "volume-high",
+    "x": 0.0,
+    "y": 2304.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32775",
+    "name": "volume-high",
+    "x": 71.0,
+    "y": 2304.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32776",
+    "name": "volume-low",
+    "x": 0.0,
+    "y": 2368.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32777",
+    "name": "volume-low",
+    "x": 71.0,
+    "y": 2368.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32778",
+    "name": "volume-mute-01",
+    "x": 0.0,
+    "y": 2432.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32779",
+    "name": "volume-mute-01",
+    "x": 71.0,
+    "y": 2432.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32780",
+    "name": "next",
+    "x": 0.0,
+    "y": 2496.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32781",
+    "name": "next",
+    "x": 71.0,
+    "y": 2496.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32782",
+    "name": "at",
+    "x": 0.0,
+    "y": 2560.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32783",
+    "name": "at",
+    "x": 71.0,
+    "y": 2560.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32784",
+    "name": "call-end-02",
+    "x": 0.0,
+    "y": 2624.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32785",
+    "name": "call-end-02",
+    "x": 71.0,
+    "y": 2624.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32786",
+    "name": "call-missed-04",
+    "x": 0.0,
+    "y": 2688.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32787",
+    "name": "call-missed-04",
+    "x": 71.0,
+    "y": 2688.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32788",
+    "name": "cancel-square",
+    "x": 0.0,
+    "y": 2752.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32789",
+    "name": "cancel-square",
+    "x": 71.0,
+    "y": 2752.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32790",
+    "name": "bubble-chat",
+    "x": 0.0,
+    "y": 2816.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32791",
+    "name": "bubble-chat",
+    "x": 71.0,
+    "y": 2816.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32792",
+    "name": "comment-01",
+    "x": 0.0,
+    "y": 2880.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32793",
+    "name": "comment-01",
+    "x": 71.0,
+    "y": 2880.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32794",
+    "name": "conference",
+    "x": 0.0,
+    "y": 2944.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32795",
+    "name": "conference",
+    "x": 71.0,
+    "y": 2944.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32796",
+    "name": "mail-account-01",
+    "x": 0.0,
+    "y": 3008.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32797",
+    "name": "mail-account-01",
+    "x": 71.0,
+    "y": 3008.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32798",
+    "name": "computer-remove",
+    "x": 0.0,
+    "y": 3072.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32799",
+    "name": "computer-remove",
+    "x": 71.0,
+    "y": 3072.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32800",
+    "name": "dialpad-square-02",
+    "x": 0.0,
+    "y": 3136.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32801",
+    "name": "dialpad-square-02",
+    "x": 71.0,
+    "y": 3136.0,
+    "section": "icon-mapping-6"
+  },
+  {
+    "id": "7592:32865",
+    "name": "mail-send-01",
+    "x": 1.049076672643423e-06,
+    "y": 0.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32866",
+    "name": "mail-send-01",
+    "x": 70.0,
+    "y": 0.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32867",
+    "name": "book-open-01",
+    "x": 1.049076672643423e-06,
+    "y": 64.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32868",
+    "name": "book-open-01",
+    "x": 70.0,
+    "y": 64.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32869",
+    "name": "arrow-up-down",
+    "x": 1.049076672643423e-06,
+    "y": 128.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32870",
+    "name": "arrow-up-down",
+    "x": 70.0,
+    "y": 128.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32871",
+    "name": "help-square",
+    "x": 1.049076672643423e-06,
+    "y": 192.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32872",
+    "name": "help-square",
+    "x": 70.0,
+    "y": 192.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32873",
+    "name": "location-offline-01",
+    "x": 1.049076672643423e-06,
+    "y": 256.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32874",
+    "name": "location-offline-01",
+    "x": 70.0,
+    "y": 256.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32875",
+    "name": "message-done-02",
+    "x": 1.049076672643423e-06,
+    "y": 320.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32876",
+    "name": "message-done-02",
+    "x": 70.0,
+    "y": 320.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32877",
+    "name": "message-notification-02",
+    "x": 1.049076672643423e-06,
+    "y": 384.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32878",
+    "name": "message-notification-02",
+    "x": 70.0,
+    "y": 384.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32879",
+    "name": "mail-validation-01",
+    "x": 1.049076672643423e-06,
+    "y": 448.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32880",
+    "name": "mail-validation-01",
+    "x": 70.0,
+    "y": 448.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32881",
+    "name": "send-to-mobile",
+    "x": 1.049076672643423e-06,
+    "y": 512.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32882",
+    "name": "send-to-mobile",
+    "x": 70.0,
+    "y": 512.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32883",
+    "name": "clock-add",
+    "x": 1.049076672643423e-06,
+    "y": 576.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32884",
+    "name": "clock-add",
+    "x": 70.0,
+    "y": 576.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32885",
+    "name": "user-search-01",
+    "x": 1.049076672643423e-06,
+    "y": 640.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32886",
+    "name": "user-search-01",
+    "x": 70.0,
+    "y": 640.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32887",
+    "name": "smart-phone-04",
+    "x": 1.049076672643423e-06,
+    "y": 704.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32888",
+    "name": "smart-phone-04",
+    "x": 70.0,
+    "y": 704.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32889",
+    "name": "call",
+    "x": 1.049076672643423e-06,
+    "y": 768.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32890",
+    "name": "call",
+    "x": 70.0,
+    "y": 768.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32891",
+    "name": "call-disabled",
+    "x": 1.049076672643423e-06,
+    "y": 832.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32892",
+    "name": "call-disabled",
+    "x": 70.0,
+    "y": 832.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32893",
+    "name": "hotspot-offline",
+    "x": 1.049076672643423e-06,
+    "y": 896.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32894",
+    "name": "hotspot-offline",
+    "x": 70.0,
+    "y": 896.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32895",
+    "name": "printer-off",
+    "x": 1.049076672643423e-06,
+    "y": 960.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32896",
+    "name": "printer-off",
+    "x": 70.0,
+    "y": 960.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32897",
+    "name": "call-add",
+    "x": 1.049076672643423e-06,
+    "y": 1024.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32898",
+    "name": "call-add",
+    "x": 70.0,
+    "y": 1024.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32899",
+    "name": "call-ringing-01",
+    "x": 1.049076672643423e-06,
+    "y": 1088.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32900",
+    "name": "call-ringing-01",
+    "x": 70.0,
+    "y": 1088.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32901",
+    "name": "rss",
+    "x": 1.049076672643423e-06,
+    "y": 1152.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32902",
+    "name": "rss",
+    "x": 70.0,
+    "y": 1152.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32903",
+    "name": "smile",
+    "x": 1.049076672643423e-06,
+    "y": 1216.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32904",
+    "name": "smile",
+    "x": 70.0,
+    "y": 1216.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32905",
+    "name": "smart-phone-04",
+    "x": 1.049076672643423e-06,
+    "y": 1280.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32906",
+    "name": "smart-phone-04",
+    "x": 70.0,
+    "y": 1280.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32907",
+    "name": "mail-minus-02",
+    "x": 1.049076672643423e-06,
+    "y": 1344.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32908",
+    "name": "mail-minus-02",
+    "x": 70.0,
+    "y": 1344.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32909",
+    "name": "call-incoming-02",
+    "x": 1.049076672643423e-06,
+    "y": 1408.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32910",
+    "name": "call-incoming-02",
+    "x": 70.0,
+    "y": 1408.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32911",
+    "name": "call",
+    "x": 1.049076672643423e-06,
+    "y": 1472.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32912",
+    "name": "call",
+    "x": 70.0,
+    "y": 1472.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32913",
+    "name": "call",
+    "x": 1.049076672643423e-06,
+    "y": 1536.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32914",
+    "name": "call",
+    "x": 70.0,
+    "y": 1536.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32915",
+    "name": "mail-01",
+    "x": 1.049076672643423e-06,
+    "y": 1600.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32916",
+    "name": "mail-01",
+    "x": 70.0,
+    "y": 1600.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32917",
+    "name": "message-02",
+    "x": 1.049076672643423e-06,
+    "y": 1664.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32918",
+    "name": "message-02",
+    "x": 70.0,
+    "y": 1664.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32919",
+    "name": "message-multiple-01",
+    "x": 1.049076672643423e-06,
+    "y": 1728.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32920",
+    "name": "message-multiple-01",
+    "x": 70.0,
+    "y": 1728.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32921",
+    "name": "thumbs-up",
+    "x": 1.049076672643423e-06,
+    "y": 1792.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32922",
+    "name": "thumbs-up",
+    "x": 70.0,
+    "y": 1792.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32923",
+    "name": "thumbs-down",
+    "x": 1.049076672643423e-06,
+    "y": 1856.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32924",
+    "name": "thumbs-down",
+    "x": 70.0,
+    "y": 1856.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32925",
+    "name": "star",
+    "x": 1.049076672643423e-06,
+    "y": 1920.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32926",
+    "name": "star",
+    "x": 70.0,
+    "y": 1920.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32927",
+    "name": "information-circle",
+    "x": 1.049076672643423e-06,
+    "y": 1984.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32928",
+    "name": "information-circle",
+    "x": 70.0,
+    "y": 1984.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32929",
+    "name": "alert-02",
+    "x": 1.049076672643423e-06,
+    "y": 2048.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32930",
+    "name": "alert-02",
+    "x": 70.0,
+    "y": 2048.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32931",
+    "name": "alert-circle",
+    "x": 1.049076672643423e-06,
+    "y": 2112.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32932",
+    "name": "alert-circle",
+    "x": 70.0,
+    "y": 2112.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32933",
+    "name": "help-circle",
+    "x": 1.049076672643423e-06,
+    "y": 2176.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32934",
+    "name": "help-circle",
+    "x": 70.0,
+    "y": 2176.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32935",
+    "name": "unavailable",
+    "x": 1.049076672643423e-06,
+    "y": 2240.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32936",
+    "name": "unavailable",
+    "x": 70.0,
+    "y": 2240.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32937",
+    "name": "checkmark-badge-02",
+    "x": 1.049076672643423e-06,
+    "y": 2304.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32938",
+    "name": "checkmark-badge-02",
+    "x": 70.0,
+    "y": 2304.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32939",
+    "name": "file-validation",
+    "x": 1.049076672643423e-06,
+    "y": 2368.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32940",
+    "name": "file-validation",
+    "x": 70.0,
+    "y": 2368.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32941",
+    "name": "notification-01",
+    "x": 1.049076672643423e-06,
+    "y": 2432.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32942",
+    "name": "notification-01",
+    "x": 70.0,
+    "y": 2432.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32943",
+    "name": "share-08",
+    "x": 1.049076672643423e-06,
+    "y": 2496.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32944",
+    "name": "share-08",
+    "x": 70.0,
+    "y": 2496.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32945",
+    "name": "share-08",
+    "x": 1.049076672643423e-06,
+    "y": 2560.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32946",
+    "name": "share-08",
+    "x": 70.0,
+    "y": 2560.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32947",
+    "name": "sent",
+    "x": 1.049076672643423e-06,
+    "y": 2624.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32948",
+    "name": "sent",
+    "x": 70.0,
+    "y": 2624.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32949",
+    "name": "whatsapp",
+    "x": 1.049076672643423e-06,
+    "y": 2688.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32950",
+    "name": "whatsapp",
+    "x": 70.0,
+    "y": 2688.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32951",
+    "name": "mic-01",
+    "x": 1.049076672643423e-06,
+    "y": 2752.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32952",
+    "name": "mic-01",
+    "x": 70.0,
+    "y": 2752.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32953",
+    "name": "bubble-chat",
+    "x": 1.049076672643423e-06,
+    "y": 2816.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32954",
+    "name": "bubble-chat",
+    "x": 70.0,
+    "y": 2816.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32955",
+    "name": "information-square",
+    "x": 1.049076672643423e-06,
+    "y": 2880.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32956",
+    "name": "information-square",
+    "x": 70.0,
+    "y": 2880.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32957",
+    "name": "alert-circle",
+    "x": 1.049076672643423e-06,
+    "y": 2944.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32958",
+    "name": "alert-circle",
+    "x": 70.0,
+    "y": 2944.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32959",
+    "name": "call-outgoing-02",
+    "x": 1.049076672643423e-06,
+    "y": 3008.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32960",
+    "name": "call-outgoing-02",
+    "x": 70.0,
+    "y": 3008.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32961",
+    "name": "view-off",
+    "x": 1.049076672643423e-06,
+    "y": 3072.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32962",
+    "name": "view-off",
+    "x": 70.0,
+    "y": 3072.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32963",
+    "name": "unfold-less",
+    "x": 1.049076672643423e-06,
+    "y": 3160.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32964",
+    "name": "unfold-less",
+    "x": 70.0,
+    "y": 3160.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32965",
+    "name": "arrow-down-01",
+    "x": 1.049076672643423e-06,
+    "y": 3200.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32966",
+    "name": "arrow-down-01",
+    "x": 70.0,
+    "y": 3200.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32967",
+    "name": "arrow-up-01",
+    "x": 1.049076672643423e-06,
+    "y": 3264.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32968",
+    "name": "arrow-up-01",
+    "x": 70.0,
+    "y": 3264.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32969",
+    "name": "unfold-more",
+    "x": 1.049076672643423e-06,
+    "y": 3352.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32970",
+    "name": "unfold-more",
+    "x": 70.0,
+    "y": 3352.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32971",
+    "name": "arrow-down-01",
+    "x": 1.049076672643423e-06,
+    "y": 3392.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32972",
+    "name": "arrow-down-01",
+    "x": 70.0,
+    "y": 3392.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32973",
+    "name": "arrow-up-01",
+    "x": 1.049076672643423e-06,
+    "y": 3456.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32974",
+    "name": "arrow-up-01",
+    "x": 70.0,
+    "y": 3456.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32975",
+    "name": "arrow-left-01",
+    "x": 1.049076672643423e-06,
+    "y": 3520.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32976",
+    "name": "arrow-left-01",
+    "x": 70.0,
+    "y": 3520.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32977",
+    "name": "arrow-right-01",
+    "x": 1.049076672643423e-06,
+    "y": 3584.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:32978",
+    "name": "arrow-right-01",
+    "x": 70.0,
+    "y": 3584.0,
+    "section": "icon-mapping-7"
+  },
+  {
+    "id": "7592:33045",
+    "name": "arrow-left-right",
+    "x": 1.049076672643423e-06,
+    "y": 0.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33046",
+    "name": "arrow-left-right",
+    "x": 77.0,
+    "y": 0.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33047",
+    "name": "unfold-more-up",
+    "x": 1.049076672643423e-06,
+    "y": 64.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33048",
+    "name": "unfold-more-up",
+    "x": 77.0,
+    "y": 64.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33049",
+    "name": "unfold-more-down",
+    "x": 1.049076672643423e-06,
+    "y": 128.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33050",
+    "name": "unfold-more-down",
+    "x": 77.0,
+    "y": 128.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33051",
+    "name": "unfold-more",
+    "x": 1.049076672643423e-06,
+    "y": 192.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33052",
+    "name": "unfold-more",
+    "x": 77.0,
+    "y": 192.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33053",
+    "name": "link-square-01",
+    "x": 1.049076672643423e-06,
+    "y": 256.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33054",
+    "name": "link-square-01",
+    "x": 77.0,
+    "y": 256.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33055",
+    "name": "shut-down",
+    "x": 1.049076672643423e-06,
+    "y": 320.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33056",
+    "name": "shut-down",
+    "x": 77.0,
+    "y": 320.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33057",
+    "name": "clock-01",
+    "x": 1.049076672643423e-06,
+    "y": 384.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33058",
+    "name": "clock-01",
+    "x": 77.0,
+    "y": 384.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33059",
+    "name": "clock-02",
+    "x": 1.049076672643423e-06,
+    "y": 448.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33060",
+    "name": "clock-02",
+    "x": 77.0,
+    "y": 448.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33061",
+    "name": "reload",
+    "x": 1.049076672643423e-06,
+    "y": 512.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33062",
+    "name": "reload",
+    "x": 77.0,
+    "y": 512.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33063",
+    "name": "redo",
+    "x": 1.049076672643423e-06,
+    "y": 576.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33064",
+    "name": "redo",
+    "x": 77.0,
+    "y": 576.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33065",
+    "name": "more-horizontal",
+    "x": 1.049076672643423e-06,
+    "y": 640.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33066",
+    "name": "more-horizontal",
+    "x": 77.0,
+    "y": 640.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33067",
+    "name": "more-vertical",
+    "x": 1.049076672643423e-06,
+    "y": 704.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33068",
+    "name": "more-vertical",
+    "x": 77.0,
+    "y": 704.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33069",
+    "name": "left-to-right-list-bullet",
+    "x": 1.049076672643423e-06,
+    "y": 768.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33070",
+    "name": "left-to-right-list-bullet",
+    "x": 77.0,
+    "y": 768.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33071",
+    "name": "full-screen",
+    "x": 1.049076672643423e-06,
+    "y": 832.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33072",
+    "name": "full-screen",
+    "x": 77.0,
+    "y": 832.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33073",
+    "name": "discover-circle",
+    "x": 1.049076672643423e-06,
+    "y": 896.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33074",
+    "name": "discover-circle",
+    "x": 77.0,
+    "y": 896.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33075",
+    "name": "home-11",
+    "x": 1.049076672643423e-06,
+    "y": 960.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33076",
+    "name": "home-11",
+    "x": 77.0,
+    "y": 960.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33079",
+    "name": "arrow-up-02",
+    "x": 1.049076672643423e-06,
+    "y": 1088.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33080",
+    "name": "arrow-up-02",
+    "x": 77.0,
+    "y": 1088.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33081",
+    "name": "arrow-left-01",
+    "x": 1.049076672643423e-06,
+    "y": 1152.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33082",
+    "name": "arrow-left-01",
+    "x": 77.0,
+    "y": 1152.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33083",
+    "name": "arrow-right-02",
+    "x": 1.049076672643423e-06,
+    "y": 1216.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33084",
+    "name": "arrow-right-02",
+    "x": 77.0,
+    "y": 1216.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33085",
+    "name": "arrow-down-02",
+    "x": 1.049076672643423e-06,
+    "y": 1280.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33086",
+    "name": "arrow-down-02",
+    "x": 77.0,
+    "y": 1280.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33087",
+    "name": "arrow-up-right-01",
+    "x": 1.049076672643423e-06,
+    "y": 1344.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33088",
+    "name": "arrow-up-right-01",
+    "x": 77.0,
+    "y": 1344.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33089",
+    "name": "arrow-down-right-01",
+    "x": 1.049076672643423e-06,
+    "y": 1408.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33090",
+    "name": "arrow-down-right-01",
+    "x": 77.0,
+    "y": 1408.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33091",
+    "name": "arrow-up-left-01",
+    "x": 1.049076672643423e-06,
+    "y": 1472.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33092",
+    "name": "arrow-up-left-01",
+    "x": 77.0,
+    "y": 1472.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33093",
+    "name": "arrow-down-left-01",
+    "x": 1.049076672643423e-06,
+    "y": 1536.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33094",
+    "name": "arrow-down-left-01",
+    "x": 77.0,
+    "y": 1536.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33095",
+    "name": "menu-01",
+    "x": 1.049076672643423e-06,
+    "y": 1600.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33096",
+    "name": "menu-01",
+    "x": 77.0,
+    "y": 1600.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33097",
+    "name": "circle-arrow-up-right",
+    "x": 1.049076672643423e-06,
+    "y": 1664.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33098",
+    "name": "circle-arrow-up-right",
+    "x": 77.0,
+    "y": 1664.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33099",
+    "name": "shopping-cart-01",
+    "x": 1.049076672643423e-06,
+    "y": 1728.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33100",
+    "name": "shopping-cart-01",
+    "x": 77.0,
+    "y": 1728.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33101",
+    "name": "calendar-04",
+    "x": 1.049076672643423e-06,
+    "y": 1792.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33102",
+    "name": "calendar-04",
+    "x": 77.0,
+    "y": 1792.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33103",
+    "name": "calendar-03",
+    "x": 1.049076672643423e-06,
+    "y": 1856.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33104",
+    "name": "calendar-03",
+    "x": 77.0,
+    "y": 1856.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33105",
+    "name": "bank",
+    "x": 1.049076672643423e-06,
+    "y": 1920.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33106",
+    "name": "bank",
+    "x": 77.0,
+    "y": 1920.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33107",
+    "name": "bookmark-02",
+    "x": 0.0,
+    "y": 1984.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33108",
+    "name": "bookmark-02",
+    "x": 77.0,
+    "y": 1984.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33109",
+    "name": "square-lock-02",
+    "x": 1.049076672643423e-06,
+    "y": 2048.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33110",
+    "name": "square-lock-02",
+    "x": 77.0,
+    "y": 2048.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33111",
+    "name": "chart-03",
+    "x": 1.049076672643423e-06,
+    "y": 2112.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33112",
+    "name": "chart-03",
+    "x": 77.0,
+    "y": 2112.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33113",
+    "name": "chart-line-data-02",
+    "x": 1.049076672643423e-06,
+    "y": 2176.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33114",
+    "name": "chart-line-data-02",
+    "x": 77.0,
+    "y": 2176.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33115",
+    "name": "ticket-02",
+    "x": 1.049076672643423e-06,
+    "y": 2240.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33116",
+    "name": "ticket-02",
+    "x": 77.0,
+    "y": 2240.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33117",
+    "name": "chart-01",
+    "x": 1.049076672643423e-06,
+    "y": 2304.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33118",
+    "name": "chart-01",
+    "x": 77.0,
+    "y": 2304.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33119",
+    "name": "pie-chart-01",
+    "x": 1.049076672643423e-06,
+    "y": 2368.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33120",
+    "name": "pie-chart-01",
+    "x": 77.0,
+    "y": 2368.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33121",
+    "name": "shapes-01",
+    "x": 1.049076672643423e-06,
+    "y": 2432.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33122",
+    "name": "shapes-01",
+    "x": 77.0,
+    "y": 2432.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33123",
+    "name": "zap",
+    "x": 1.049076672643423e-06,
+    "y": 2496.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33124",
+    "name": "zap",
+    "x": 77.0,
+    "y": 2496.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33125",
+    "name": "finger-access",
+    "x": 1.049076672643423e-06,
+    "y": 2560.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33126",
+    "name": "finger-access",
+    "x": 77.0,
+    "y": 2560.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33127",
+    "name": "tag-01",
+    "x": 1.049076672643423e-06,
+    "y": 2624.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33128",
+    "name": "tag-01",
+    "x": 77.0,
+    "y": 2624.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33129",
+    "name": "gift-card",
+    "x": 1.049076672643423e-06,
+    "y": 2688.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33130",
+    "name": "gift-card",
+    "x": 77.0,
+    "y": 2688.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33131",
+    "name": "location-06",
+    "x": 1.049076672643423e-06,
+    "y": 2752.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33132",
+    "name": "location-06",
+    "x": 77.0,
+    "y": 2752.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33133",
+    "name": "delete-02",
+    "x": 1.049076672643423e-06,
+    "y": 2816.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33134",
+    "name": "delete-02",
+    "x": 77.0,
+    "y": 2816.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33135",
+    "name": "first-aid-kit",
+    "x": 1.049076672643423e-06,
+    "y": 2880.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33136",
+    "name": "first-aid-kit",
+    "x": 77.0,
+    "y": 2880.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33137",
+    "name": "moon-02",
+    "x": 1.049076672643423e-06,
+    "y": 2944.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33138",
+    "name": "moon-02",
+    "x": 77.0,
+    "y": 2944.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33139",
+    "name": "web-design-01",
+    "x": 1.049076672643423e-06,
+    "y": 3008.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33140",
+    "name": "web-design-01",
+    "x": 77.0,
+    "y": 3008.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33141",
+    "name": "smart-phone-01",
+    "x": 1.049076672643423e-06,
+    "y": 3072.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33142",
+    "name": "smart-phone-01",
+    "x": 77.0,
+    "y": 3072.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33143",
+    "name": "smart-phone-01",
+    "x": 1.049076672643423e-06,
+    "y": 3136.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33144",
+    "name": "smart-phone-01",
+    "x": 77.0,
+    "y": 3136.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33145",
+    "name": "ai-beautify",
+    "x": 1.049076672643423e-06,
+    "y": 3200.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33146",
+    "name": "ai-beautify",
+    "x": 77.0,
+    "y": 3200.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33147",
+    "name": "hourglass-off",
+    "x": 1.049076672643423e-06,
+    "y": 3264.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33148",
+    "name": "hourglass-off",
+    "x": 77.0,
+    "y": 3264.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33149",
+    "name": "credit-card",
+    "x": 1.049076672643423e-06,
+    "y": 3328.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33150",
+    "name": "credit-card",
+    "x": 77.0,
+    "y": 3328.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33151",
+    "name": "key-02",
+    "x": 1.049076672643423e-06,
+    "y": 3416.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33152",
+    "name": "key-02",
+    "x": 77.0,
+    "y": 3416.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33153",
+    "name": "key-02",
+    "x": 1.049076672643423e-06,
+    "y": 3480.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33154",
+    "name": "key-02",
+    "x": 77.0,
+    "y": 3480.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33155",
+    "name": "hourglass",
+    "x": 24.000001907348633,
+    "y": 3544.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33156",
+    "name": "hourglass",
+    "x": 101.0,
+    "y": 3544.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33157",
+    "name": "stop-watch",
+    "x": 1.049076672643423e-06,
+    "y": 3584.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33158",
+    "name": "stop-watch",
+    "x": 77.0,
+    "y": 3584.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33159",
+    "name": "megaphone-03",
+    "x": 1.049076672643423e-06,
+    "y": 3648.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33160",
+    "name": "megaphone-03",
+    "x": 77.0,
+    "y": 3648.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33161",
+    "name": "atm-02",
+    "x": 1.049076672643423e-06,
+    "y": 3712.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33162",
+    "name": "atm-02",
+    "x": 77.0,
+    "y": 3712.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33163",
+    "name": "money-02",
+    "x": 1.049076672643423e-06,
+    "y": 3776.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33164",
+    "name": "money-02",
+    "x": 77.0,
+    "y": 3776.0,
+    "section": "icon-mapping-8"
+  },
+  {
+    "id": "7592:33220",
+    "name": "square",
+    "x": 0.0,
+    "y": 0.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33221",
+    "name": "square",
+    "x": 86.0,
+    "y": 0.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33222",
+    "name": "remove-square",
+    "x": 0.0,
+    "y": 64.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33223",
+    "name": "remove-square",
+    "x": 86.0,
+    "y": 64.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33224",
+    "name": "checkmark-square-02",
+    "x": 0.0,
+    "y": 128.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33225",
+    "name": "checkmark-square-02",
+    "x": 86.0,
+    "y": 128.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33226",
+    "name": "payoneer",
+    "x": 0.0,
+    "y": 192.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33227",
+    "name": "payoneer",
+    "x": 86.0,
+    "y": 192.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33228",
+    "name": "radio-button",
+    "x": 0.0,
+    "y": 256.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33229",
+    "name": "radio-button",
+    "x": 86.0,
+    "y": 256.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33230",
+    "name": "checkmark-circle-02",
+    "x": 0.0,
+    "y": 320.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33231",
+    "name": "checkmark-circle-02",
+    "x": 86.0,
+    "y": 320.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33232",
+    "name": "plus-sign-circle",
+    "x": 0.0,
+    "y": 384.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33233",
+    "name": "plus-sign-circle",
+    "x": 86.0,
+    "y": 384.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33234",
+    "name": "cancel-circle",
+    "x": 0.0,
+    "y": 448.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33235",
+    "name": "cancel-circle",
+    "x": 86.0,
+    "y": 448.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33236",
+    "name": "remove-circle",
+    "x": 0.0,
+    "y": 512.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33237",
+    "name": "remove-circle",
+    "x": 86.0,
+    "y": 512.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33238",
+    "name": "add-01",
+    "x": 0.0,
+    "y": 576.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33239",
+    "name": "add-01",
+    "x": 86.0,
+    "y": 576.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33240",
+    "name": "tick-02",
+    "x": 0.0,
+    "y": 640.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33241",
+    "name": "tick-02",
+    "x": 86.0,
+    "y": 640.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33242",
+    "name": "user-circle",
+    "x": 0.0,
+    "y": 704.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33243",
+    "name": "user-circle",
+    "x": 86.0,
+    "y": 704.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33244",
+    "name": "cancel-01",
+    "x": 0.0,
+    "y": 768.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33245",
+    "name": "cancel-01",
+    "x": 86.0,
+    "y": 768.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33246",
+    "name": "minus-sign",
+    "x": 0.0,
+    "y": 832.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33247",
+    "name": "minus-sign",
+    "x": 86.0,
+    "y": 832.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33248",
+    "name": "pen-01",
+    "x": 0.0,
+    "y": 896.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33249",
+    "name": "pen-01",
+    "x": 86.0,
+    "y": 896.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33250",
+    "name": "copy-02",
+    "x": 0.0,
+    "y": 960.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33251",
+    "name": "copy-02",
+    "x": 86.0,
+    "y": 960.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33252",
+    "name": "preference-horizontal",
+    "x": 0.0,
+    "y": 1024.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33253",
+    "name": "preference-horizontal",
+    "x": 86.0,
+    "y": 1024.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33254",
+    "name": "menu-08",
+    "x": 0.0,
+    "y": 1088.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33255",
+    "name": "menu-08",
+    "x": 86.0,
+    "y": 1088.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33256",
+    "name": "view",
+    "x": 0.0,
+    "y": 1152.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33257",
+    "name": "view",
+    "x": 86.0,
+    "y": 1152.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33258",
+    "name": "view-off-slash",
+    "x": 0.0,
+    "y": 1216.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33259",
+    "name": "view-off-slash",
+    "x": 86.0,
+    "y": 1216.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33260",
+    "name": "user",
+    "x": 0.0,
+    "y": 1280.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33261",
+    "name": "user",
+    "x": 86.0,
+    "y": 1280.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33262",
+    "name": "attachment-01",
+    "x": 0.0,
+    "y": 1344.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33263",
+    "name": "attachment-01",
+    "x": 86.0,
+    "y": 1344.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33264",
+    "name": "settings-01",
+    "x": 0.0,
+    "y": 1408.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33265",
+    "name": "settings-01",
+    "x": 86.0,
+    "y": 1408.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33266",
+    "name": "percent",
+    "x": 0.0,
+    "y": 1472.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33267",
+    "name": "percent",
+    "x": 86.0,
+    "y": 1472.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33268",
+    "name": "upload-04",
+    "x": 0.0,
+    "y": 1536.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33269",
+    "name": "upload-04",
+    "x": 86.0,
+    "y": 1536.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33270",
+    "name": "download-04",
+    "x": 0.0,
+    "y": 1600.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33271",
+    "name": "download-04",
+    "x": 86.0,
+    "y": 1600.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33272",
+    "name": "identity-card",
+    "x": 0.0,
+    "y": 1664.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33273",
+    "name": "identity-card",
+    "x": 86.0,
+    "y": 1664.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33274",
+    "name": "mds_ic_huge_product_stocks_sip",
+    "x": 0.0,
+    "y": 1728.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33275",
+    "name": "mds_ic_huge_product_stocks_sip",
+    "x": 86.0,
+    "y": 1728.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33276",
+    "name": "mds_ic_huge_product_dll",
+    "x": 0.0,
+    "y": 1792.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33277",
+    "name": "mds_ic_huge_product_dll",
+    "x": 86.0,
+    "y": 1792.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33278",
+    "name": "dollar-square",
+    "x": 0.0,
+    "y": 1856.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33279",
+    "name": "dollar-square",
+    "x": 86.0,
+    "y": 1856.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33280",
+    "name": "wallet-04",
+    "x": 0.0,
+    "y": 1920.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33281",
+    "name": "wallet-04",
+    "x": 86.0,
+    "y": 1920.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33282",
+    "name": "gold-sell",
+    "x": 0.0,
+    "y": 1984.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33283",
+    "name": "gold-sell",
+    "x": 86.0,
+    "y": 1984.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33284",
+    "name": "gold-buy",
+    "x": 0.0,
+    "y": 2048.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33285",
+    "name": "gold-buy",
+    "x": 86.0,
+    "y": 2048.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33286",
+    "name": "activity-spark",
+    "x": 0.0,
+    "y": 2112.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33287",
+    "name": "activity-spark",
+    "x": 86.0,
+    "y": 2112.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7697:28436",
+    "name": "shopping-basket-01",
+    "x": 0.0,
+    "y": 2176.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33289",
+    "name": "shopping-basket-01",
+    "x": 86.0,
+    "y": 2176.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33290",
+    "name": "adjust-position",
+    "x": 0.0,
+    "y": 2240.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33291",
+    "name": "adjust-position",
+    "x": 86.0,
+    "y": 2240.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33292",
+    "name": "chart-analysis",
+    "x": 0.0,
+    "y": 2304.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33293",
+    "name": "chart-analysis",
+    "x": 86.0,
+    "y": 2304.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33294",
+    "name": "shrink-dot",
+    "x": 0.0,
+    "y": 2368.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33295",
+    "name": "shrink-dot",
+    "x": 86.0,
+    "y": 2368.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33296",
+    "name": "dashed-line-circle",
+    "x": 0.0,
+    "y": 2432.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33297",
+    "name": "dashed-line-circle",
+    "x": 86.0,
+    "y": 2432.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33298",
+    "name": "medal-02",
+    "x": 0.0,
+    "y": 2496.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33299",
+    "name": "medal-02",
+    "x": 86.0,
+    "y": 2496.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33300",
+    "name": "calendar-sync",
+    "x": 0.0,
+    "y": 2560.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33301",
+    "name": "calendar-sync",
+    "x": 86.0,
+    "y": 2560.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33302",
+    "name": "calendar-check-out-01",
+    "x": 0.0,
+    "y": 2624.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33303",
+    "name": "calendar-check-out-01",
+    "x": 86.0,
+    "y": 2624.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33304",
+    "name": "mds_ic_huge_product_bonds",
+    "x": 0.0,
+    "y": 2688.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33305",
+    "name": "mds_ic_huge_product_bonds",
+    "x": 86.0,
+    "y": 2688.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33306",
+    "name": "money-not-found-02",
+    "x": 0.0,
+    "y": 2752.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33307",
+    "name": "money-not-found-02",
+    "x": 86.0,
+    "y": 2752.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33308",
+    "name": "electricity-stack",
+    "x": 0.0,
+    "y": 2816.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33309",
+    "name": "electricity-stack",
+    "x": 86.0,
+    "y": 2816.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33310",
+    "name": "arrow-all-direction",
+    "x": 0.0,
+    "y": 2880.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33311",
+    "name": "arrow-all-direction",
+    "x": 86.0,
+    "y": 2880.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33312",
+    "name": "summation-01",
+    "x": 0.0,
+    "y": 2944.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33313",
+    "name": "summation-01",
+    "x": 86.0,
+    "y": 2944.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33314",
+    "name": "mds_ic_huge_product_sell",
+    "x": 0.0,
+    "y": 3008.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33315",
+    "name": "mds_ic_huge_product_sell",
+    "x": 86.0,
+    "y": 3008.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33316",
+    "name": "mds_ic_huge_product_buy",
+    "x": 0.0,
+    "y": 3072.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "7592:33317",
+    "name": "mds_ic_huge_product_buy",
+    "x": 86.0,
+    "y": 3072.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "8455:30062",
+    "name": "payoneer",
+    "x": 0.0,
+    "y": 192.0,
+    "section": "icon-mapping-9"
+  },
+  {
+    "id": "8455:30063",
+    "name": "radio-button",
+    "x": 0.0,
+    "y": 256.0,
+    "section": "icon-mapping-9"
+  }
+]

@@ -1,0 +1,153 @@
+[
+  {
+    "name": "bookmark-02",
+    "standard": {
+      "nodeId": "7592:33107",
+      "url": "https://www.figma.com/api/mcp/asset/26822f5f-b99e-43b1-84d4-49142f6b07e7",
+      "figmaType": "Standard",
+      "place": { "type": "inset", "top": 7.29, "right": 15.63, "bottom": 7.29, "left": 15.63 }
+    },
+    "rounded": {
+      "nodeId": "7592:33108",
+      "url": "https://www.figma.com/api/mcp/asset/e8f29b72-6389-4542-816c-410ad59a740e",
+      "figmaType": "Rounded",
+      "place": { "type": "inset", "top": 5.21, "right": 13.54, "bottom": 5.21, "left": 13.54 }
+    }
+  },
+  {
+    "name": "ticket-01",
+    "standard": {
+      "nodeId": "7592:32345",
+      "url": "https://www.figma.com/api/mcp/asset/29bb071f-73d8-4e00-b5d1-1947c421d5f5",
+      "figmaType": "Standard",
+      "place": { "type": "inset", "top": 13.54, "right": 5.21, "bottom": 13.54, "left": 5.21 }
+    },
+    "rounded": {
+      "nodeId": "7592:32346",
+      "url": "https://www.figma.com/api/mcp/asset/12c3df48-96cb-46ec-802d-0b96cc228cf8",
+      "figmaType": "Rounded",
+      "place": { "type": "inset", "top": 11.46, "right": 5.21, "bottom": 11.46, "left": 5.21 }
+    }
+  },
+  {
+    "name": "bug-02",
+    "standard": {
+      "nodeId": "7592:32347",
+      "url": "https://www.figma.com/api/mcp/asset/c3741542-448a-4356-8c0a-d1d0dda828ac",
+      "figmaType": "Standard",
+      "place": { "type": "inset", "top": 9.38, "right": 9.38, "bottom": 9.37, "left": 9.38 }
+    },
+    "rounded": {
+      "nodeId": "7592:32348",
+      "url": "https://www.figma.com/api/mcp/asset/e0973675-9c5b-46d4-9d94-06943f2cc6ae",
+      "figmaType": "Standard",
+      "_anomaly": "Figma reports type=Standard for both lowX and highX nodes; asset URLs differ so SVG content may still differ. Trusting position rule (highX=Rounded).",
+      "place": { "type": "inset", "top": 9.38, "right": 9.38, "bottom": 9.37, "left": 9.38 }
+    }
+  },
+  {
+    "name": "wrench-01",
+    "standard": {
+      "nodeId": "7592:32349",
+      "url": "https://www.figma.com/api/mcp/asset/fbe12b87-25c3-447c-80d9-8c25eca02357",
+      "figmaType": "Standard",
+      "place": { "type": "inset", "top": 7.29, "right": 7.29, "bottom": 7.29, "left": 7.29 }
+    },
+    "rounded": {
+      "nodeId": "7592:32350",
+      "url": "https://www.figma.com/api/mcp/asset/c8cf7d80-d35f-45ef-a979-a43bc7110ccd",
+      "figmaType": "Rounded",
+      "place": { "type": "inset", "top": 7.29, "right": 9.35, "bottom": 7.28, "left": 5.21 }
+    }
+  },
+  {
+    "name": "calendar-03",
+    "standard": {
+      "nodeId": "7592:33103",
+      "url": "https://www.figma.com/api/mcp/asset/7aaa10a7-5a28-4e81-9f10-0a9f26a4f290",
+      "figmaType": "Standard",
+      "place": { "type": "inset", "top": 5.21, "right": 7.29, "bottom": 5.21, "left": 7.29 }
+    },
+    "rounded": {
+      "nodeId": "7592:33104",
+      "url": "https://www.figma.com/api/mcp/asset/8c519bb8-f9c1-4091-b131-3dd427598658",
+      "figmaType": "Rounded",
+      "place": { "type": "inset", "top": 5.21, "right": 7.29, "bottom": 5.21, "left": 7.29 }
+    }
+  },
+  {
+    "name": "image-add-02",
+    "standard": {
+      "nodeId": "7592:32357",
+      "url": "https://www.figma.com/api/mcp/asset/7c408214-7e69-47cf-a753-4fc04cdc7032",
+      "figmaType": "Standard",
+      "place": { "type": "inset", "top": 7.29, "right": 7.29, "bottom": 7.29, "left": 7.29 }
+    },
+    "rounded": {
+      "nodeId": "7592:32358",
+      "url": "https://www.figma.com/api/mcp/asset/3f59a46b-ff31-459a-ab3d-fb3ea5e089db",
+      "figmaType": "Rounded",
+      "place": { "type": "inset", "top": 5.21, "right": 5.21, "bottom": 5.21, "left": 5.21 }
+    }
+  },
+  {
+    "name": "triangle",
+    "standard": {
+      "nodeId": "7592:32361",
+      "url": "https://www.figma.com/api/mcp/asset/217c84cb-59d5-445f-ab37-065b837075dc",
+      "figmaType": "Standard",
+      "place": { "type": "inset", "top": 18.2, "right": 11.02, "bottom": 9.37, "left": 11.02 }
+    },
+    "rounded": {
+      "nodeId": "7592:32362",
+      "url": "https://www.figma.com/api/mcp/asset/86b29489-458c-4225-a879-0c5dd2bf6350",
+      "figmaType": "Rounded",
+      "place": { "type": "inset", "top": 9.38, "right": 5.21, "bottom": 9.38, "left": 5.21 }
+    }
+  },
+  {
+    "name": "book-open-02",
+    "standard": {
+      "nodeId": "7592:32363",
+      "url": "https://www.figma.com/api/mcp/asset/ebf01010-b9f1-4d1f-afdf-59d20eee301a",
+      "figmaType": "Standard",
+      "place": { "type": "inset", "top": 7.29, "right": 5.21, "bottom": 7.29, "left": 5.21 }
+    },
+    "rounded": {
+      "nodeId": "7592:32364",
+      "url": "https://www.figma.com/api/mcp/asset/4f94d81f-49df-420f-8f02-5d7a04ef4ad8",
+      "figmaType": "Rounded",
+      "place": { "type": "inset", "top": 9.02, "right": 5.21, "bottom": 7.3, "left": 5.21 }
+    }
+  },
+  {
+    "name": "arrow-up-01",
+    "standard": {
+      "nodeId": "7592:32967",
+      "url": "https://www.figma.com/api/mcp/asset/72e6765a-c11f-44bc-91ad-127267a811ed",
+      "figmaType": "Standard",
+      "place": { "type": "inset", "top": 34.38, "right": 21.88, "bottom": 34.37, "left": 21.87 }
+    },
+    "rounded": {
+      "nodeId": "7592:32968",
+      "url": "https://www.figma.com/api/mcp/asset/9ed76b1b-d861-4293-a81a-04a9c86dd293",
+      "figmaType": "Rounded",
+      "place": { "type": "inset", "top": 33.33, "right": 20.83, "bottom": 33.33, "left": 20.83 }
+    }
+  },
+  {
+    "name": "settings-01",
+    "standard": {
+      "nodeId": "7592:33264",
+      "url": "https://www.figma.com/api/mcp/asset/fc2ec29f-61d3-4ee0-92ac-35d2e54c71bb",
+      "figmaType": "Standard",
+      "place": { "type": "inset", "top": 5.21, "right": 6.28, "bottom": 5.21, "left": 6.4 }
+    },
+    "rounded": {
+      "nodeId": "7592:33265",
+      "url": "https://www.figma.com/api/mcp/asset/2a509b9b-bc9c-4d74-b8b1-b37e3334fe4d",
+      "figmaType": "Rounded",
+      "place": { "type": "inset", "top": 5.24, "right": 5.99, "bottom": 5.18, "left": 6.51 }
+    }
+  }
+]

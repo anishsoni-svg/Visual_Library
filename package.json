@@ -1,0 +1,20 @@
+{
+  "name": "groww-huge-icons",
+  "version": "0.01",
+  "description": "Browseable repository of Groww's Huge icon set with SVG / font / JSON downloads",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "extract": "node scripts/extract-svgs.mjs",
+    "fonts": "node scripts/build-fonts.mjs",
+    "manifest": "node scripts/build-manifest.mjs",
+    "build": "npm run extract && npm run fonts && npm run manifest",
+    "serve": "node scripts/serve.mjs",
+    "bump": "node scripts/bump-version.mjs",
+    "keywords": "node scripts/gen-keywords.mjs"
+  },
+  "dependencies": {
+    "@hugeicons/core-free-icons": "^4.1.1",
+    "svgtofont": "^6.5.2"
+  }
+}
