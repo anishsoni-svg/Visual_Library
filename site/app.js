@@ -73,9 +73,9 @@
   const BRANDS = {
     // variant: fixed variant for this brand (null = user can toggle freely)
     // manifest: which icon manifest to load (wealth reuses root manifest.json)
-    groww:  { label: 'Groww · Visual Assets',  color: '#00b386', path: '',        variant: 'standard', manifest: 'manifest.json',       rules: 'rules.md',         rulesLabel: 'Groww_Visual_Assets',  logo: '<svg width="28" height="28" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M24.5943 39.4589C35.342 36.9217 41.9978 26.1522 39.4606 15.405C36.9233 4.65784 26.1533 -1.99773 15.4057 0.539424C4.65804 3.07658 -1.99782 13.8461 0.539447 24.5933C3.07671 35.3404 13.8467 41.996 24.5943 39.4589Z" fill="#5367FF"/><path d="M39.4606 15.405C39.0987 13.8684 38.567 12.4172 37.8925 11.0593L37.888 11.0637L25.2955 22.7043C24.5093 23.4324 23.339 23.5574 22.4143 23.0169L17.0628 19.8812C16.1962 19.3765 15.1107 19.4524 14.3245 20.0733C11.01 22.6953 2.52268 29.409 2.40207 29.5072C6.58766 37.2706 15.5978 41.5851 24.5943 39.4589C35.342 36.9217 41.9978 26.1522 39.4606 15.405Z" fill="#00F3BB"/></svg>' },
-    wealth: { label: 'Wealth · Visual Assets', color: '#4F8EF7', path: 'wealth/', variant: 'rounded',  manifest: 'manifest.json',       rules: 'wealth/rules.md',  rulesLabel: 'Wealth_Visual_Assets' },
-    prime:  { label: 'Prime · Visual Assets',  color: '#A855F7', path: 'prime/',  variant: null,       manifest: 'prime/manifest.json', rules: 'prime/rules.md',   rulesLabel: 'Prime_Visual_Assets' },
+    groww:  { label: 'Groww · Visual Assets',  color: '#00b386', path: '',        variant: 'standard', manifest: 'manifest.json',       logo: '<svg width="28" height="28" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M24.5943 39.4589C35.342 36.9217 41.9978 26.1522 39.4606 15.405C36.9233 4.65784 26.1533 -1.99773 15.4057 0.539424C4.65804 3.07658 -1.99782 13.8461 0.539447 24.5933C3.07671 35.3404 13.8467 41.996 24.5943 39.4589Z" fill="#5367FF"/><path d="M39.4606 15.405C39.0987 13.8684 38.567 12.4172 37.8925 11.0593L37.888 11.0637L25.2955 22.7043C24.5093 23.4324 23.339 23.5574 22.4143 23.0169L17.0628 19.8812C16.1962 19.3765 15.1107 19.4524 14.3245 20.0733C11.01 22.6953 2.52268 29.409 2.40207 29.5072C6.58766 37.2706 15.5978 41.5851 24.5943 39.4589C35.342 36.9217 41.9978 26.1522 39.4606 15.405Z" fill="#00F3BB"/></svg>' },
+    wealth: { label: 'Wealth · Visual Assets', color: '#4F8EF7', path: 'wealth/', variant: 'rounded',  manifest: 'manifest.json' },
+    prime:  { label: 'Prime · Visual Assets',  color: '#A855F7', path: 'prime/',  variant: null,       manifest: 'prime/manifest.json' },
   };
   const VALID_BRANDS = Object.keys(BRANDS);
   let activeBrand = VALID_BRANDS.includes(localStorage.getItem(BRAND_KEY))
@@ -129,11 +129,6 @@
     }
     if (titleEl) titleEl.textContent = brand.label;
 
-    // Update rules download link for this brand
-    const rulesDl    = document.getElementById('rules-dl');
-    const rulesDlLbl = document.getElementById('rules-dl-label');
-    if (rulesDl)    { rulesDl.href = brand.rules; rulesDl.download = `${brand.rulesLabel}.md`; }
-    if (rulesDlLbl) rulesDlLbl.textContent = `${brand.rulesLabel}.md`;
 
     // Lock variant to brand's fixed variant (or keep current if brand allows free toggle)
     if (brand.variant) {
@@ -194,12 +189,6 @@
         applySubView();
         updateCounter();
         updateSearchPlaceholder();
-        // Append version to the rules filename if manifest carries one
-        if (data.version && rulesDl && rulesDlLbl) {
-          const vname = `${brand.rulesLabel}_v${data.version}.md`;
-          rulesDl.download  = vname;
-          rulesDlLbl.textContent = vname;
-        }
       })
       .catch(err => {
         manifest = { icons: [], categories: [], fontFamilies: {}, classNamePrefixes: {} };
@@ -436,12 +425,12 @@
   });
 
   function buildIlluCatCounts() {
-    const cats = { hero: 0, 'spot-hero': 0, spot: 0 };
+    const cats = { hero: 0, 'spot-hero': 0, 'illustrated-icons': 0 };
     for (const i of illustrations) if (cats[i.category] !== undefined) cats[i.category]++;
     for (const [cat, el] of [
       ['hero', $('#illu-count-hero')],
       ['spot-hero', $('#illu-count-spot-hero')],
-      ['spot', $('#illu-count-spot')],
+      ['illustrated-icons', $('#illu-count-illustrated-icons')],
     ]) { if (el) el.textContent = cats[cat] ?? 0; }
   }
 
@@ -632,7 +621,7 @@
       if (copyBtn) {
         e.preventDefault();
         const { light, dark } = illuSources(item);
-        await fetchAndCopySvg(illuMode === 'dark' ? dark : light, copyBtn);
+        await fetchAndCopySvg(illuMode === 'dark' ? dark : light, copyBtn, item.category, `${item.name}-${illuMode}`);
         return;
       }
 
@@ -693,15 +682,15 @@
       if (!btn || !currentIllu) return;
       await downloadIlluPair(currentIllu, btn.dataset.illuViewerDl, btn);
     });
-    // Wire the viewer copy SVG button.
-    const viewerCopyBtn = document.getElementById('illu-viewer-copy-svg');
-    if (viewerCopyBtn) {
-      viewerCopyBtn.addEventListener('click', async () => {
-        if (!currentIllu) return;
-        const { light } = illuSources(currentIllu);
-        await fetchAndCopySvg(light, viewerCopyBtn);
-      });
-    }
+    // Wire the viewer copy SVG buttons (one per mode).
+    illuViewer.root.addEventListener('click', async e => {
+      const btn = e.target.closest('[data-illu-viewer-copy]');
+      if (!btn || !currentIllu) return;
+      const { light, dark } = illuSources(currentIllu);
+      const url = btn.dataset.illuViewerCopy === 'dark' ? dark : light;
+      if (!url) { toast(`No ${btn.dataset.illuViewerCopy} SVG available`); return; }
+      await fetchAndCopySvg(url, btn, currentIllu.category, `${currentIllu.name}-${btn.dataset.illuViewerCopy}`);
+    });
   }
 
   // Build a zip with light + dark variants in the requested format and trigger
@@ -712,21 +701,39 @@
     if (!light || !dark) { toast('Missing light/dark pair'); return; }
     const prevLabel = btn ? btn.textContent : null;
     if (btn) { btn.disabled = true; btn.textContent = '…'; }
+    const lightIsRaster = isPngSource(light);
+    const darkIsRaster  = isPngSource(dark);
     try {
       const zip = new JSZip();
       if (format === 'svg') {
+        if (lightIsRaster || darkIsRaster) {
+          // Source is a raster — no SVG available; download the original PNGs instead.
+          const [lBlob, dBlob] = await Promise.all([
+            fetch(light).then(r => r.blob()),
+            fetch(dark).then(r => r.blob()),
+          ]);
+          zip.file(`${item.name}-light.png`, lBlob);
+          zip.file(`${item.name}-dark.png`, dBlob);
+          const blob = await zip.generateAsync({ type: 'blob' });
+          downloadBlob(`${item.name}-png.zip`, blob);
+          toast(`Downloaded ${item.name} (PNG — SVG not available)`);
+          return;
+        }
         const [lText, dText] = await Promise.all([
           fetch(light).then(r => r.text()),
           fetch(dark).then(r => r.text()),
         ]);
-        zip.file(`${item.name}-light.svg`, lText);
-        zip.file(`${item.name}-dark.svg`, dText);
+        zip.file(`${item.name}-light.svg`, wrapSvgForExport(lText, item.category, `${item.name}-light`));
+        zip.file(`${item.name}-dark.svg`, wrapSvgForExport(dText, item.category, `${item.name}-dark`));
       } else {
         const mime = format === 'webp' ? 'image/webp' : 'image/png';
         const ext = format;
+        const toBlob = (url, isRaster) => isRaster
+          ? rasterUrlToRasterBlob(url, mime, item.category)
+          : svgUrlToRasterBlob(url, mime, item.category);
         const [lBlob, dBlob] = await Promise.all([
-          svgUrlToRasterBlob(light, mime),
-          svgUrlToRasterBlob(dark, mime),
+          toBlob(light, lightIsRaster),
+          toBlob(dark, darkIsRaster),
         ]);
         zip.file(`${item.name}-light.${ext}`, lBlob);
         zip.file(`${item.name}-dark.${ext}`, dBlob);
@@ -742,15 +749,95 @@
     }
   }
 
-  // Render an SVG URL into a raster Blob via canvas. Reads the SVG's intrinsic
-  // viewBox/width to keep aspect ratio and scales to 2× for retina-quality.
-  async function svgUrlToRasterBlob(url, mime) {
-    const text = await fetch(url).then(r => r.text());
-    const { vbW, vbH } = parseSvgSize(text);
-    const scale = 2;
-    const w = Math.round(vbW * scale);
-    const h = Math.round(vbH * scale);
-    const blob = new Blob([text], { type: 'image/svg+xml' });
+  // Returns true when the illustration source is already a raster (PNG/WEBP/JPG).
+  function isPngSource(url) { return url && /\.(png|jpe?g|webp)(\?.*)?$/i.test(url); }
+
+  // Per-category outer export sizes. The internal frame (250 mask + 5px padding) scales proportionally.
+  const ILLU_EXPORT_OUTER = {
+    hero:                 300,
+    'spot-hero':          172,
+    'illustrated-icons':   64,
+  };
+
+  // Derive frame dimensions for a given category, scaled from the 300-outer baseline.
+  function illuExportDims(category) {
+    const outer = ILLU_EXPORT_OUTER[category] || 300;
+    const k = outer / 300;
+    return {
+      outer,
+      maskSize:    250 * k,
+      maskOffset:   25 * k,
+      innerPad:      5 * k,
+      contentSize: 240 * k,
+      contentOff:   30 * k,
+    };
+  }
+
+  // Escape user-supplied text for safe inclusion in SVG content (e.g. <title>).
+  function escapeXml(s) {
+    return String(s)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&apos;');
+  }
+
+  // Wrap an SVG string in the nested outer→mask→artwork export frame, sized per category.
+  // If the source viewBox isn't square, crop to a centered square on the shorter side
+  // so wide/tall empty space doesn't shrink the content.
+  // When `name` is provided, a <title> element is inserted as the first child of the outer
+  // <svg> so design tools (Figma, Sketch) and a11y stacks surface the illustration name.
+  function wrapSvgForExport(svgText, category, name) {
+    const d = illuExportDims(category);
+    const { vbW, vbH } = parseSvgSize(svgText);
+    const sq = Math.min(vbW, vbH);
+    const cropX = (vbW - sq) / 2;
+    const cropY = (vbH - sq) / 2;
+    const inner = svgText
+      .replace(/<svg[^>]*>/, '')
+      .replace(/<\/svg>\s*$/, '');
+    const titleLine = name ? `  <title>${escapeXml(name)}</title>` : null;
+    const idAttr    = name ? ` id="${escapeXml(name)}"` : '';
+    return [
+      `<svg xmlns="http://www.w3.org/2000/svg"${idAttr} width="${d.outer}" height="${d.outer}" viewBox="0 0 ${d.outer} ${d.outer}">`,
+      titleLine,
+      `  <svg x="${d.maskOffset}" y="${d.maskOffset}" width="${d.maskSize}" height="${d.maskSize}" viewBox="0 0 ${d.maskSize} ${d.maskSize}">`,
+      `    <svg x="${d.innerPad}" y="${d.innerPad}" width="${d.contentSize}" height="${d.contentSize}" viewBox="${cropX} ${cropY} ${sq} ${sq}" preserveAspectRatio="xMidYMid meet">`,
+      inner,
+      `    </svg>`,
+      `  </svg>`,
+      `</svg>`,
+    ].filter(Boolean).join('\n');
+  }
+
+  // Render a raster image URL into a target-format Blob via canvas.
+  // Output size scales with category (300/172/64) using the same proportional frame.
+  async function rasterUrlToRasterBlob(url, mime, category) {
+    const d = illuExportDims(category);
+    const img = await new Promise((res, rej) => {
+      const i = new Image();
+      i.onload  = () => res(i);
+      i.onerror = () => rej(new Error(`Failed to load raster image: ${url}`));
+      i.src = url;
+    });
+    const canvas = document.createElement('canvas');
+    canvas.width  = d.outer;
+    canvas.height = d.outer;
+    canvas.getContext('2d').drawImage(img, d.contentOff, d.contentOff, d.contentSize, d.contentSize);
+    return await new Promise((res, rej) => {
+      canvas.toBlob(b => b ? res(b) : rej(new Error('canvas.toBlob returned null')), mime, 0.95);
+    });
+  }
+
+  // Render an SVG URL into a raster Blob via canvas.
+  // Renders the wrapped 300×300 export SVG so the raster matches the SVG download exactly,
+  // including the square-crop aspect-ratio handling.
+  async function svgUrlToRasterBlob(url, mime, category) {
+    const d = illuExportDims(category);
+    const rawText = await fetch(url).then(r => r.text());
+    const wrapped = wrapSvgForExport(rawText, category);
+    const blob = new Blob([wrapped], { type: 'image/svg+xml' });
     const objUrl = URL.createObjectURL(blob);
     try {
       const img = await new Promise((res, rej) => {
@@ -760,10 +847,9 @@
         i.src = objUrl;
       });
       const canvas = document.createElement('canvas');
-      canvas.width = w;
-      canvas.height = h;
-      const ctx = canvas.getContext('2d');
-      ctx.drawImage(img, 0, 0, w, h);
+      canvas.width  = d.outer;
+      canvas.height = d.outer;
+      canvas.getContext('2d').drawImage(img, 0, 0, d.outer, d.outer);
       return await new Promise((res, rej) => {
         canvas.toBlob(b => b ? res(b) : rej(new Error(`canvas.toBlob returned null for ${mime}`)), mime, 0.95);
       });
@@ -876,12 +962,12 @@
   function getUnicode(entry)   { return entry[variant].unicode; }
 
   // Small "copied" bubble that pops up next to `el` for 0.2 seconds.
-  function showCopiedBubble(el) {
+  function showCopiedBubble(el, label = 'Name copied') {
     const r   = el.getBoundingClientRect();
     const vw  = window.innerWidth;
     const bub = document.createElement('div');
     bub.className   = 'copy-bubble';
-    bub.textContent = 'Name copied';
+    bub.textContent = label;
     // Prefer right of button; flip left if too close to viewport edge.
     const spaceRight = vw - r.right;
     if (spaceRight >= 72) {
@@ -903,24 +989,24 @@
 
   // Shared copy-SVG helper used by card hover buttons and illustration viewer.
   // `el` is the button element — it gets a .copied class for visual feedback.
-  async function quickCopySvg(svgText, el) {
+  async function quickCopySvg(svgText, el, label = 'Name copied') {
     try {
       await navigator.clipboard.writeText(svgText);
       el.classList.add('copied');
-      showCopiedBubble(el);
+      showCopiedBubble(el, label);
       setTimeout(() => el.classList.remove('copied'), 1400);
     } catch { toast('Copy failed'); }
   }
 
   // Fetch an SVG file from `url` and copy its text content.
-  async function fetchAndCopySvg(url, el) {
+  async function fetchAndCopySvg(url, el, category, name) {
     const prev = el.innerHTML;
     el.innerHTML = '…';
     try {
       const res  = await fetch(url);
       const text = await res.text();
       if (!text.trim().startsWith('<svg')) throw new Error('not SVG');
-      await navigator.clipboard.writeText(text);
+      await navigator.clipboard.writeText(wrapSvgForExport(text, category, name));
       el.innerHTML = prev;
       el.classList.add('copied');
       showCopiedBubble(el);
@@ -1059,6 +1145,9 @@
         <span class="check" aria-hidden="true"></span>
         <span class="icon">${getSvg(e)}</span>
         <span class="name">${e.name}</span>
+        <span class="card-copy card-copy-svg" role="button" data-card-copy-svg aria-label="Copy SVG markup" title="Copy SVG markup" tabindex="0">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        </span>
         <span class="card-copy" role="button" data-card-copy aria-label="Copy icon name" title="Copy icon name" tabindex="0">
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
         </span>
@@ -1068,7 +1157,16 @@
   }
 
   els.grid.addEventListener('click', async e => {
-    // Card-level copy button — takes priority, swallows the click
+    // Copy SVG markup button
+    const copySvgSpan = e.target.closest('[data-card-copy-svg]');
+    if (copySvgSpan) {
+      e.stopPropagation();
+      const card  = copySvgSpan.closest('.card');
+      const entry = icons.find(i => i.name === card?.dataset.name);
+      if (entry) await quickCopySvg(getSvg(entry), copySvgSpan, 'SVG copied');
+      return;
+    }
+    // Card-level copy name button — takes priority, swallows the click
     const copySpan = e.target.closest('[data-card-copy]');
     if (copySpan) {
       e.stopPropagation();
@@ -1282,7 +1380,10 @@
       zip.file('manifest.json', JSON.stringify(subset, null, 2));
     }
     if (kind === 'font' || kind === 'all') {
-      for (const v of ['rounded', 'standard']) {
+      const brandFontVariants = BRANDS[activeBrand].variant
+        ? [BRANDS[activeBrand].variant]
+        : ['rounded', 'standard'];
+      for (const v of brandFontVariants) {
         const folder = zip.folder(`font/${v}`);
         for (const ext of FONT_FILES) {
           const buf = await fetch(`${FONT_PATH(v)}${ext}`).then(r => r.arrayBuffer());
@@ -1336,8 +1437,13 @@ ${chosen.map(c => '  ' + c.name).join('\n')}
       }
       zip.file('manifest.json', JSON.stringify(trimmed, null, 2));
     }
+    // For font/CSS downloads, use the brand's fixed variant if it has one
+    // (Groww → standard, Wealth → rounded), otherwise use selected variants.
+    const fontVariants = BRANDS[activeBrand].variant
+      ? [BRANDS[activeBrand].variant]
+      : variants;
     if (formats.includes('font')) {
-      for (const v of variants) {
+      for (const v of fontVariants) {
         const folder = zip.folder(`font/${v}`);
         for (const ext of FONT_FILES.filter(x => x !== '.css')) {
           const buf = await fetch(`${FONT_PATH(v)}${ext}`).then(r => r.arrayBuffer());
@@ -1346,7 +1452,7 @@ ${chosen.map(c => '  ' + c.name).join('\n')}
       }
     }
     if (formats.includes('css')) {
-      for (const v of variants) {
+      for (const v of fontVariants) {
         const css = await fetch(`${FONT_PATH(v)}.css`).then(r => r.text());
         zip.file(`groww-huge-${v}.css`, css);
       }

@@ -4,11 +4,68 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Groww · Visual Assets</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="stylesheet" href="fonts/rounded/groww-huge-rounded.css">
 <link rel="stylesheet" href="fonts/standard/groww-huge-standard.css">
+<style>
+  @font-face {
+    font-family: 'Sohne';
+    src: url('fonts/mint-ds/Sohne-Kraftig.otf') format('opentype');
+    font-weight: 500;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'GrowwSans';
+    src: url('fonts/mint-ds/GrowwSans-Regular.otf') format('opentype');
+    font-weight: 400;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'GrowwSans';
+    src: url('fonts/mint-ds/GrowwSans-Medium.otf') format('opentype');
+    font-weight: 500;
+    font-display: swap;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  /* ── Colour tokens — Groww Invest light mode ── */
+  :root {
+    --backgroundPrimary:              #FFFFFF;
+    --backgroundSurfaceZ1:            #FFFFFF;
+    --backgroundSurfaceZ2:            #F7F7F7;
+    --backgroundSecondary:            #F7F7F7;
+    --backgroundTertiary:             #EFF0F1;
+    --backgroundAccent:               #04B488;
+    --backgroundNegative:             #ED5533;
+    --backgroundPositive:             #04B488;
+    --backgroundWarning:              #E7A71E;
+    --backgroundAccentSubtle:         #E9FAF3;
+    --backgroundNegativeSubtle:       #FFF1ED;
+    --backgroundPositiveSubtle:       #E9FAF3;
+    --backgroundWarningSubtle:        #FFF7DE;
+    --backgroundDisabled:             #F7F7F7;
+    --backgroundTransparent:          transparent;
+    --borderPrimary:                  #E7E8E9;
+    --borderAccent:                   #04B488;
+    --borderNegative:                 #ED5533;
+    --borderDisabled:                 #EFF0F1;
+    --borderNeutral:                  #353839;
+    --contentPrimary:                 #353839;
+    --contentSecondary:               #7F8283;
+    --contentTertiary:                #898C8E;
+    --contentDisabled:                #BABBBC;
+    --contentAccent:                  #04B488;
+    --contentPositive:                #04B488;
+    --contentNegative:                #ED5533;
+    --contentWarning:                 #E7A71E;
+    --contentOnColour:                #FFFFFF;
+    --contentOnAccentSubtle:          #00825C;
+    --contentOnPositiveSubtle:        #00825C;
+    --contentOnNegativeSubtle:        #D23A15;
+    --contentOnWarningSubtle:         #A16B00;
+  }
+</style>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body data-section="icons">
@@ -76,10 +133,6 @@
       <button class="variant-btn" data-variant="rounded" role="radio" aria-checked="false">Rounded</button>
       <button class="variant-btn" data-variant="standard" role="radio" aria-checked="true">Standard</button>
     </div>
-    <a id="rules-dl" class="btn btn-ghost rules-dl" href="rules.md" download="Groww_huge_icon.md" title="Download icon usage rules">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16l-4-4h3V4h2v8h3l-4 4z"/><path d="M4 20h16"/></svg>
-      <span id="rules-dl-label">Groww_huge_icon.md</span>
-    </a>
   </div>
 
   <!-- Sub-view switcher: Groww Huge (with Huge All in dropdown) -->
@@ -140,7 +193,7 @@
   <nav class="illu-cats" id="illu-cats" aria-label="Illustration categories">
     <button class="chip" data-illu-cat="hero" aria-pressed="true">Heros<span class="count" id="illu-count-hero">0</span></button>
     <button class="chip" data-illu-cat="spot-hero" aria-pressed="false">Spot Heros<span class="count" id="illu-count-spot-hero">0</span></button>
-    <button class="chip" data-illu-cat="spot" aria-pressed="false">Spots<span class="count" id="illu-count-spot">0</span></button>
+    <button class="chip" data-illu-cat="illustrated-icons" aria-pressed="false">Illustrated Icons<span class="count" id="illu-count-illustrated-icons">0</span></button>
     <button class="illu-mode-global-btn" id="illu-mode-global" aria-pressed="false">
       <svg class="mode-icon-sun" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1.5v1.5M8 13v1.5M14.5 8H13M3 8H1.5M12.6 3.4l-1.06 1.06M4.46 11.54L3.4 12.6M12.6 12.6l-1.06-1.06M4.46 4.46L3.4 3.4"/></svg>
       <svg class="mode-icon-moon" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.5 9.5A5.5 5.5 0 1 1 6.5 2.5a4.5 4.5 0 0 0 7 7z"/></svg>
@@ -283,19 +336,27 @@
     </div>
     <div class="illu-viewer-stage">
       <figure class="illu-viewer-figure illu-viewer-figure-light">
-        <div class="illu-viewer-canvas"><img id="illu-viewer-img-light" alt=""></div>
+        <div class="illu-viewer-canvas">
+          <img id="illu-viewer-img-light" alt="">
+          <button class="illu-viewer-copy-pill" data-illu-viewer-copy="light" title="Copy light-mode SVG markup">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span>Copy SVG</span>
+          </button>
+        </div>
         <figcaption>Light</figcaption>
       </figure>
       <figure class="illu-viewer-figure illu-viewer-figure-dark">
-        <div class="illu-viewer-canvas"><img id="illu-viewer-img-dark" alt=""></div>
+        <div class="illu-viewer-canvas">
+          <img id="illu-viewer-img-dark" alt="">
+          <button class="illu-viewer-copy-pill" data-illu-viewer-copy="dark" title="Copy dark-mode SVG markup">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span>Copy SVG</span>
+          </button>
+        </div>
         <figcaption>Dark</figcaption>
       </figure>
     </div>
     <div class="illu-viewer-foot">
-      <button class="btn btn-ghost" id="illu-viewer-copy-svg" title="Copy light-mode SVG markup">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-        Copy SVG
-      </button>
       <span class="illu-viewer-fmt-label">Download both modes</span>
       <button class="btn btn-soft" data-illu-viewer-dl="svg">SVG</button>
       <button class="btn btn-soft" data-illu-viewer-dl="webp">WEBP</button>
